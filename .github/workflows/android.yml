@@ -1,14 +1,21 @@
 name: Android APK
 # Runs only when asked: from the Actions tab (Run workflow), or by pushing the commit to build to the `build` branch
 # (git push origin main:build). Ordinary pushes to main do not start it.
+# Two jobs:
+#   apk      the debug APK, published on the `apk` branch (not for version tags).
+#   release  a signed Play bundle (.aab) from the upload key in GitHub secrets, on a version tag (git tag v1.0.0 && git push origin v1.0.0)
+#            or a manual run. It does nothing when the secrets are not set, and the bundle is only ever a workflow artifact, never pushed
+#            to a branch. Steps for the owner: tools/release/README.md
 on:
   workflow_dispatch:
   push:
     branches: [build]
+    tags: ['v*']
 permissions:
   contents: write
 jobs:
   apk:
+    if: github.ref_type != 'tag'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -35,3 +42,63 @@ jobs:
           git add -f string-theory.apk
           git commit -q -m "String Theory APK built from $SHA"
           git push -f origin apk
+
+  release:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      UPLOAD_KEYSTORE_B64: ${{ secrets.UPLOAD_KEYSTORE_B64 }}
+      UPLOAD_KEYSTORE_PASSWORD: ${{ secrets.UPLOAD_KEYSTORE_PASSWORD }}
+      UPLOAD_KEY_ALIAS: ${{ secrets.UPLOAD_KEY_ALIAS }}
+      UPLOAD_KEY_PASSWORD: ${{ secrets.UPLOAD_KEY_PASSWORD }}
+    steps:
+      # Secrets cannot be tested in an `if`, so the first step records whether all four are present; every later step follows it.
+      - id: key
+        run: |
+          if [ -n "$UPLOAD_KEYSTORE_B64" ] && [ -n "$UPLOAD_KEYSTORE_PASSWORD" ] && [ -n "$UPLOAD_KEY_ALIAS" ] && [ -n "$UPLOAD_KEY_PASSWORD" ]; then
+            echo "have=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "have=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Release skipped: the four UPLOAD_KEY* secrets are not all set (see tools/release/README.md)."
+          fi
+      - if: steps.key.outputs.have == 'true'
+        uses: actions/checkout@v4
+      - if: steps.key.outputs.have == 'true'
+        uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - if: steps.key.outputs.have == 'true'
+        uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      # A tag must name the version in package.json (v1.0.0 for "version": "1.0.0"), so the bundle is what the tag says.
+      - if: steps.key.outputs.have == 'true' && startsWith(github.ref, 'refs/tags/v')
+        run: |
+          WANT="v$(node -p "require('./package.json').version")"
+          if [ "$GITHUB_REF_NAME" != "$WANT" ]; then echo "::error::Tag $GITHUB_REF_NAME does not match package.json version ($WANT)"; exit 1; fi
+      - if: steps.key.outputs.have == 'true'
+        run: npm ci
+      - if: steps.key.outputs.have == 'true'
+        run: node test/sim.test.js
+      - if: steps.key.outputs.have == 'true'
+        run: node tools/build.js
+      - if: steps.key.outputs.have == 'true'
+        run: npx cap sync android
+      - if: steps.key.outputs.have == 'true'
+        run: echo "$UPLOAD_KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+      # versionCode is this run's number (GITHUB_RUN_NUMBER, read by android/app/build.gradle); versionName is package.json's version.
+      - if: steps.key.outputs.have == 'true'
+        run: ./gradlew bundleRelease --no-daemon
+        working-directory: android
+        env:
+          UPLOAD_KEYSTORE_FILE: ${{ runner.temp }}/upload.jks
+      - if: steps.key.outputs.have == 'true'
+        run: |
+          cp android/app/build/outputs/bundle/release/app-release.aab string-theory.aab
+          jarsigner -verify string-theory.aab | head -3
+          unzip -l string-theory.aab | grep -c '\.so$' || echo "no native libraries (16 KB page size: nothing to align)"
+      - if: steps.key.outputs.have == 'true'
+        uses: actions/upload-artifact@v4
+        with: { name: string-theory-aab, path: string-theory.aab, retention-days: 30 }
+      - if: always() && steps.key.outputs.have == 'true'
+        run: rm -f "$RUNNER_TEMP/upload.jks"

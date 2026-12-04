@@ -59,7 +59,7 @@
 
 /* ---- settings: three short tabs; threads for volume ---- */
 .settings { gap: var(--sp-12); }
-.stabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-4); }
+.stabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--sp-4); }
 .stabs .tabb, .seg .tabb, .shipf .tabb { flex: none; align-items: center; justify-content: center; text-align: center; padding: 0 var(--sp-6); }
 .setlist { display: flex; flex-direction: column; border-top: var(--ln-2) dashed var(--ink); }
 .setrow { display: flex; justify-content: space-between; align-items: center; gap: var(--sp-12); min-height: var(--sp-64); padding: var(--sp-8) var(--sp-2); background: transparent; border: 0; border-bottom: var(--ln) dotted var(--rule); text-align: left; color: var(--ink); }
@@ -144,3 +144,18 @@
   .settings .setrow.slide input { grid-column: 2; grid-row: 1; } .settings .setrow.slide output { grid-column: 3; grid-row: 1; text-align: right; } .settings .setrow.slide > span > span { display: none; }
   .tally > div { min-height: var(--sp-32); padding: var(--sp-2) 0; }
 }
+
+/* Settings > About, and the licences it opens. Plain rows on the paper, like the other settings tabs. */
+.about { display: flex; flex-direction: column; gap: var(--sp-8); padding: var(--sp-8) var(--sp-2); border-bottom: var(--ln) dotted var(--rule); }
+.abname { display: flex; align-items: baseline; justify-content: space-between; gap: var(--sp-12); margin: 0; }
+.abname b { font: 700 var(--t-md)/var(--lh-tight) var(--text); color: var(--ink); }
+.abname span { font-size: var(--t-sm); color: var(--ink-2); }
+.abcred { display: grid; gap: var(--sp-2); margin: 0; }
+.abcred div { display: flex; justify-content: space-between; align-items: baseline; gap: var(--sp-12); }
+.abcred dt { font: 400 var(--t-sm)/var(--lh-snug) var(--text); color: var(--ink-2); }
+.abcred dd { margin: 0; font: 700 var(--t-sm)/var(--lh-snug) var(--text); color: var(--ink); text-align: right; }
+.abnote { margin: 0; font: 400 var(--t-sm)/var(--lh-snug) var(--text); color: var(--ink-2); }
+.lictext { margin: 0; padding: var(--sp-8); overflow: auto; flex: 0 1 auto; min-height: 0; max-height: 52vh; white-space: pre-wrap; overflow-wrap: anywhere; font: 400 var(--t-sm)/var(--lh-snug) var(--mono, monospace); color: var(--ink); background: transparent; border-top: var(--ln-2) dashed var(--ink); border-bottom: var(--ln) dotted var(--rule); }
+.settings.lic .lictext { grid-area: list; }
+.privtext p { margin: 0 0 var(--sp-8); white-space: normal; }
+.privtext { font-family: var(--text); white-space: normal; }

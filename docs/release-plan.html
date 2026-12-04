@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>String Theory · Google Play release plan</title><style>
+:root{--ink:#1c2138;--ink2:#4a5070;--linen:#e9e2d0;--paper:#f3eee1;--madder:#a82a33;--rule:#b9b09a}
+*{box-sizing:border-box}body{margin:0;background:var(--linen);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:820px;margin:0 auto;padding:20px 16px 60px}
+h1{font:400 30px/1.1 ui-monospace,Menlo,Consolas,monospace;margin:8px 0 4px}
+h2{font:400 22px/1.2 ui-monospace,Menlo,Consolas,monospace;margin:40px 0 10px;padding-top:14px;border-top:2px dashed var(--ink)}
+.sub{color:var(--madder);font-weight:700;margin:0 0 8px}.k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+dl{margin:8px 0 0;display:grid;grid-template-columns:170px 1fr}dt,dd{margin:0;padding:8px 0;border-top:1px solid var(--rule)}dt{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);padding-right:10px}
+ol,ul{padding-left:22px}li{margin:7px 0}code{font-size:14px;background:var(--paper);padding:1px 4px}
+.note{border:1.5px dashed var(--ink2);padding:10px 12px;background:var(--paper);margin:14px 0;font-size:15px}
+@media(max-width:520px){dl{grid-template-columns:1fr}dd{border-top:0;padding-top:2px}}
+</style></head><body><main>
+<p class="k">String Theory 1.0.0 · Google Play · December 2026</p>
+<h1>Release plan</h1>
+<p class="sub">The game and the repo are ready. What's left is yours: an account, a key, three choices and a test period.</p>
+<div class="note">Step-by-step commands are in <code>tools/release/README.md</code>. Store text and images are in <code>store/</code>. Play's rules, with sources, were checked on 4 December 2026.</div>
+
+<h2>Already done</h2>
+<dl>
+<dt>Android</dt><dd>Targets Android 16 (API 36), which Play has required since 31 August 2026. Minimum Android 7. No native libraries, so the 16 KB page rule and the 64-bit rule are already met. It is marked as a game, so phones keep portrait and tablets can turn. It handles the new back gesture and edge-to-edge screens. The CI build compiles with every change.</dd>
+<dt>Release build</dt><dd>Pushing a <code>v1.0.0</code> tag builds a signed app bundle (.aab) and leaves it as a download on the workflow run. It is never pushed to a branch. The version is set once, in <code>package.json</code>, and the version code is the build's run number, so it always goes up.</dd>
+<dt>Data</dt><dd>The game makes no network requests and collects nothing. Progress stays on the phone and comes back through Android backup on a new phone.</dd>
+<dt>In the game</dt><dd>About in Settings shows the version, credits, licences and the privacy statement. Game audio pauses for calls and other apps. There is a themed icon for Android 13 and up.</dd>
+<dt>Store listing</dt><dd>The listing text, a 512 px icon and a 1024×500 feature graphic are done. Screenshots: 7 for phones, plus 7-inch and 10-inch tablet sets at 9:16 and a landscape tablet set. Also done: the content-rating answers and a privacy policy page.</dd>
+<dt>Rights</dt><dd>Fonts are OFL and three.js is MIT, both credited in the game. The audio was made on an ElevenLabs Creator plan, which covers commercial use.</dd>
+<dt>Docs</dt><dd>The README, design doc and living docs are current, the finished working notes are archived, and the changelog starts at 1.0.0.</dd>
+</dl>
+
+<h2>Three choices, with my recommendation</h2>
+<dl>
+<dt>Account type</dt><dd><b>An organization account under Rob Lee Media, if the business is registered.</b> It needs a D-U-N-S number (free, takes days to weeks) and the business website, and it skips the 12-tester, 14-day closed test. A personal account is quicker to open but adds that test, about three weeks or more before you can apply for production.</dd>
+<dt>Price</dt><dd><b>Paid, at a modest price.</b> The choice is one-way: a paid game can later be made free, but a free game can never become paid without a new listing. The game has no ads or in-game purchases, so paid is the only way it earns. Paid needs a payments profile and tax details in Play Console. If reach matters more to you than revenue, go free. Just know that free is permanent.</dd>
+<dt>Audience</dt><dd><b>13 and over.</b> The game is fine for children, but listing anyone under 13 brings in Play's Families policy and its extra requirements. Pick 13+, and don't aim the listing at children. The rating questionnaire should come out at about E or E10+ (cartoon violence against insects).</dd>
+</dl>
+
+<h2>Your steps, in order</h2>
+<ol>
+<li><b>Open the developer account</b> ($25, once). For a personal account, also verify an Android phone through the Play Console app.</li>
+<li><b>Host the privacy policy.</b> Put your contact email in place of <code>CONTACT_EMAIL</code> in <code>store/privacy.html</code>. Host it at a public https address: the Rob Lee Media site, or GitHub Pages. Send me the address and I'll set it in the game.</li>
+<li><b>Make the upload key</b> with the one <code>keytool</code> command in <code>tools/release/README.md</code>. Add the four <code>UPLOAD_*</code> secrets in GitHub. Keep the keystore file and its password somewhere safe; Play App Signing holds the real signing key.</li>
+<li><b>Create the app in Play Console:</b> String Theory, game, free or paid. Then fill in App content from <code>store/content-rating.md</code>:
+ <ul>
+ <li>privacy policy URL;</li>
+ <li>Data safety: no data collected;</li>
+ <li>ads: none;</li>
+ <li>content rating;</li>
+ <li>target audience 13+;</li>
+ <li>no financial features.</li>
+ </ul></li>
+<li><b>Fill in the store listing</b> from <code>store/listing.md</code>, with the icon, feature graphic and screenshots from <code>store/</code>. A support email is required.</li>
+<li><b>Tag <code>v1.0.0</code></b> (or run the workflow by hand), download the .aab from the run, and upload it to Internal testing first. Install it on the Pixel 7 and the Tab S6 Lite. On each, check:
+ <ul>
+ <li>"Test this phone" in Settings;</li>
+ <li>a full run;</li>
+ <li>turning the tablet;</li>
+ <li>a phone call during play;</li>
+ <li>backup and restore, with the <code>bmgr</code> steps in the release README.</li>
+ </ul></li>
+<li><b>Personal account only:</b> move the build to Closed testing with at least 12 testers for 14 days in a row, then apply for production. Approval takes about a week.</li>
+<li><b>Production:</b> release to a small share of players first (a staged rollout), watch the pre-launch report and Android vitals, then go to 100%.</li>
+</ol>
+
+<h2>What to watch after launch</h2>
+<ul>
+<li><b>Android 17 target.</b> Play is expected to require API 37 for updates by August 2027 (reported, not yet on Google's own pages). Plan the bump for mid-2027.</li>
+<li><b>Large screens.</b> Reports say Play will want foldable screenshots and stronger large-screen support for games during 2027. The game already turns and resizes on tablets.</li>
+<li><b>Developer verification.</b> Google's new identity check for Android developers goes worldwide in 2027. Register the app in Play Console when it asks.</li>
+<li><b>One known small gap.</b> A short, wide window (split-screen on a Chromebook, about 500–590 px tall) clips one line of item description in the hideout. Phones and tablets are unaffected.</li>
+</ul>
+</main></body></html>

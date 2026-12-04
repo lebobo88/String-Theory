@@ -1,9 +1,11 @@
+> Archived 2026-12-04: working note for a finished stream. Kept for history; the living reference is in docs/README.md.
+
 # Polish pass: who owns what
 
-Approved plan: `docs/polish-plan.html`. One build at the end. No git commands from workstreams; the lead commits.
+Approved plan: `docs/archive/polish-plan.html`. One build at the end. No git commands from workstreams; the lead commits.
 
 Rules for every workstream
-- Read `docs/polish-plan.html`, `DESIGN.md`, `docs/DEPARTURES.md` and this file first.
+- Read `docs/archive/polish-plan.html`, `DESIGN.md`, `docs/DEPARTURES.md` and this file first.
 - Touch only the files you own. For a file owned by someone else, make only small Edit-tool replacements in the spot named below, never rewrite it or run a script over it.
 - Player-facing words are plain. No stock "AI UI" patterns (left-edge accent bars, pill badges).
 - When you depart from DESIGN.md or the art bible, append a line under your own heading at the end of `docs/DEPARTURES.md`.

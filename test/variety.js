@@ -13,7 +13,7 @@
      twists   every wave from stage 2 on has one or two twists
      bonus    each stage's bonus round uses a different figure
      seeds    different seeds give different decks, the same seed gives the same deck
-   How waves are described (the Waves stream's names, see docs/REWORK.md "Waves"): sim.waveSpec(panel, row) -> { formation, entry,
+   How waves are described (the Waves stream's names, see docs/archive/REWORK.md "Waves"): sim.waveSpec(panel, row) -> { formation, entry,
    twists[], preview, fseed }; sim.bonusSpec(panel) -> { kind, figure }; C.FORM / C.ENTRIES / C.TWISTS with `gentle: true` on the
    gentle ones; sim.spec after startStage() holds what was built. If sim.waveSpec does not exist (the game before the rework) every
    wave is the one grid with the one swoop entry, and this prints that: 1 formation, 1 entry.

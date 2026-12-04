@@ -10,7 +10,7 @@
      dry       there is always something worth buying until at least run 40 (coins and gems separately), for a competent and an
                average player. "Nothing left" = no item in the shop can be bought at any price (owned, sealed or locked items do not count).
      exchange  no buy then sell, or sell then buy, through the Coin Exchange returns more than it spent. Skipped cleanly until
-               ST.exchangeQuote exists (spec in docs/REWORK.md: C.EXCH, ST.exchangeQuote, ST.exchange).
+               ST.exchangeQuote exists (spec in docs/archive/REWORK.md: C.EXCH, ST.exchangeQuote, ST.exchange).
      perk      the Coin Exchange perk (sweepings) no longer pays gems on game over without taking coins. Fails until the Economy stream lands.
 
    The model. A bot flies real runs (lib/econ.js: the audit's bot at its skill proxies, "aid" = spare lives and a shield refill per stage:
@@ -69,7 +69,7 @@ function partDry() {
 // =============================================================================================================================
 function partExchange() {
   console.log('\n== COIN EXCHANGE ==');
-  if (typeof ST.exchangeQuote !== 'function') { console.log('SKIP: ST.exchangeQuote does not exist yet (spec: docs/REWORK.md, "Exchange"). Nothing checked.'); return; }
+  if (typeof ST.exchangeQuote !== 'function') { console.log('SKIP: ST.exchangeQuote does not exist yet (spec: docs/archive/REWORK.md, "Exchange"). Nothing checked.'); return; }
   const quote = (p, dir, n, now) => ST.exchangeQuote(p, dir, n, now);
   const fresh = () => { const p = ST.save.freshProfile('bot'); p.exch = { buy: 0, sell: 0, t: 0 }; return p; };
   const rows = [];

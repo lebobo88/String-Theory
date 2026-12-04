@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>String Theory feature graphic</title>
+<!-- 1024x500 Google Play feature graphic. Rendered headless by tools/feature-graphic.py into store/feature-graphic.png.
+     Drawn from the game's own parts: its typeface, palette and the same cross-stitch sprites the game draws. -->
+<style>
+@font-face { font-family: 'Jacquard 24'; src: url('../fonts/jacquard-24-400.woff2') format('woff2'); }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; font-weight: 700; src: url('../fonts/atkinson-next-700.woff2') format('woff2'); }
+html, body { margin: 0; background: #0F1428; }
+#art { position: relative; width: 1024px; height: 500px; overflow: hidden; background: #18203D;
+  background-image: linear-gradient(rgba(140,154,198,.09) 1px, transparent 1px), linear-gradient(90deg, rgba(140,154,198,.09) 1px, transparent 1px); background-size: 8px 8px; }
+#art::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 60% 80% at 32% 50%, rgba(15,20,40,.0) 0%, rgba(15,20,40,.55) 100%); }
+#art::after { content: ''; position: absolute; inset: 10px; border: 3px dashed rgba(227,169,60,.55); }
+#sprites { position: absolute; inset: 0; }
+.name { position: absolute; left: 56px; top: 118px; width: 520px; }
+.name h1 { margin: 0; font: 400 118px/.86 'Jacquard 24', serif; color: #E6DFD0; text-shadow: 0 6px 0 #A82A33; }
+.thr { height: 0; border-top: 4px dashed #A82A33; width: 470px; margin: 30px 0 18px; }
+.name p { margin: 0; font: 700 26px/1.2 'Atkinson Hyperlegible Next', sans-serif; color: #E3A93C; letter-spacing: .02em; }
+</style></head>
+<body><div id="art"><svg id="sprites" width="1024" height="500" viewBox="0 0 1024 500"></svg>
+<div class="name"><h1>String<br>Theory</h1><div class="thr"></div><p>A yarn-stitched arcade shooter</p></div></div>
+<script src="../src/content.js"></script>
+<script>
+const C = ST.content, SP = C.SPRITES, NS = 'http://www.w3.org/2000/svg', svg = document.getElementById('sprites');
+function sprite(id, x, y, cell, flip) {   // cross-stitch cells, drawn as the game's icons are
+  const s = SP[id], g = document.createElementNS(NS, 'g'); let d = {};
+  s.rows.forEach((row, ry) => [...row].forEach((ch, rx) => { if (ch === '.' || !s.pal[ch]) return; const c = s.pal[ch], X = x + (flip ? s.w - 1 - rx : rx) * cell, Y = y + ry * cell, a = cell * .14, b = cell * .86;
+    (d[c] = d[c] || []).push(`M${X} ${Y}h${cell}v${cell}h-${cell}z`, `M${X + a} ${Y + a}L${X + b} ${Y + b}M${X + b} ${Y + a}L${X + a} ${Y + b}`); }));
+  for (const c in d) { const bg = d[c].filter((_, i) => i % 2 === 0).join(''), xs = d[c].filter((_, i) => i % 2).join('');
+    g.innerHTML += `<path d="${bg}" fill="${c}" opacity=".4"/><path d="${xs}" stroke="${c}" stroke-width="${cell * .3}" stroke-linecap="round" fill="none"/>`; }
+  svg.appendChild(g);
+}
+function shot(x, y, h) { const p = document.createElementNS(NS, 'path'); p.setAttribute('d', `M${x} ${y}v${-h}`); p.setAttribute('stroke', '#FFF4D6'); p.setAttribute('stroke-width', 5); p.setAttribute('stroke-linecap', 'round'); p.setAttribute('stroke-dasharray', '12 9'); svg.appendChild(p); }
+function thread(x, y) { const p = document.createElementNS(NS, 'path'); p.setAttribute('d', `M${x} ${y}q14 14 0 28t0 28`); p.setAttribute('stroke', '#A82A33'); p.setAttribute('stroke-width', 5); p.setAttribute('fill', 'none'); p.setAttribute('stroke-linecap', 'round'); svg.appendChild(p); }
+// a formation of moths in rows, the great Lappet above them, and the needle ship below, shooting
+const ids = ['nibbler', 'nibbler', 'casebearer', 'nibbler', 'casebearer'], cell = 4.6;
+ids.forEach((id, i) => sprite(id, 590 + i * 74, 128, cell));
+['casebearer', 'nibbler', 'nibbler', 'casebearer', 'nibbler'].forEach((id, i) => sprite(id, 590 + i * 74, 196, cell));
+sprite('lappet', 676, 24, 3.6);
+shot(842, 340, 70); shot(842, 252, 40); shot(752, 330, 36);
+sprite('sharps', 810, 350, 6.4); thread(842, 350 + 12 * 6.4);
+</script></body></html>

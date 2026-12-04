@@ -1,5 +1,12 @@
 package com.robleemedia.stringtheory;
 
+import android.content.Context;
+import android.content.pm.ActivityInfo;
+import android.content.res.Configuration;
+import android.media.AudioAttributes;
+import android.media.AudioFocusRequest;
+import android.media.AudioManager;
+import android.os.Build;
 import android.os.Bundle;
 import android.view.WindowManager;
 import androidx.activity.OnBackPressedCallback;
@@ -8,11 +15,25 @@ import androidx.core.view.WindowInsetsCompat;
 import androidx.core.view.WindowInsetsControllerCompat;
 import com.getcapacitor.BridgeActivity;
 
-/** Full-screen, portrait, screen kept on while playing. Sound may start without a tap. */
+/** Full-screen, screen kept on while playing. Portrait on phones, free to rotate and resize on large screens. Sound may start without a tap. */
 public class MainActivity extends BridgeActivity {
+    private AudioManager audioManager;
+    private AudioFocusRequest focusRequest;   // API 26+
+
+    /** Android tells us when another app takes the audio for a moment (assistant, navigation prompt) and gives it back. Sound only: play goes on. */
+    private final AudioManager.OnAudioFocusChangeListener focusListener = change -> {
+        if (change == AudioManager.AUDIOFOCUS_GAIN) {
+            runOnUiThread(() -> soundHold(false));
+        } else if (change == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT || change == AudioManager.AUDIOFOCUS_LOSS) {
+            runOnUiThread(() -> soundHold(true));
+        }
+        // AUDIOFOCUS_LOSS_TRANSIENT_CAN_DUCK (a short notification sound): the game keeps playing as it is.
+    };
+
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        applyOrientationPolicy();
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         getBridge().getWebView().getSettings().setMediaPlaybackRequiresUserGesture(false);
         // The game steps 60 times a second. On 90Hz and 120Hz screens ask for 60 so every drawn frame is a new one and the phone runs cooler.
@@ -44,6 +65,58 @@ public class MainActivity extends BridgeActivity {
         });
     }
 
+    /** Phones stay upright. On large screens (sw 600dp and up: tablets, unfolded foldables, ChromeOS) the player may rotate and resize,
+     *  which is what Android 16 and Play's large-screen guidance expect of a game. Re-checked on every configuration change (a fold or unfold).
+     *  The manifest lists the changes this activity handles itself, so the WebView is never recreated and a run in progress is kept. */
+    private void applyOrientationPolicy() {
+        boolean large = getResources().getConfiguration().smallestScreenWidthDp >= 600;
+        setRequestedOrientation(large ? ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED : ActivityInfo.SCREEN_ORIENTATION_PORTRAIT);
+    }
+
+    @Override
+    public void onConfigurationChanged(Configuration newConfig) {
+        super.onConfigurationChanged(newConfig);
+        applyOrientationPolicy();
+    }
+
+    /** Ask for the audio (game usage) so a call, an assistant or other music is told, and so we are told when they take it. */
+    @SuppressWarnings("deprecation")
+    private boolean requestAudioFocus() {
+        if (audioManager == null) audioManager = (AudioManager) getSystemService(Context.AUDIO_SERVICE);
+        if (audioManager == null) return false;
+        int result;
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            if (focusRequest == null) {
+                focusRequest = new AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN)
+                    .setAudioAttributes(new AudioAttributes.Builder()
+                        .setUsage(AudioAttributes.USAGE_GAME)
+                        .setContentType(AudioAttributes.CONTENT_TYPE_MUSIC)
+                        .build())
+                    .setOnAudioFocusChangeListener(focusListener)
+                    .build();
+            }
+            result = audioManager.requestAudioFocus(focusRequest);
+        } else {
+            result = audioManager.requestAudioFocus(focusListener, AudioManager.STREAM_MUSIC, AudioManager.AUDIOFOCUS_GAIN);
+        }
+        return result == AudioManager.AUDIOFOCUS_REQUEST_GRANTED;
+    }
+
+    @SuppressWarnings("deprecation")
+    private void abandonAudioFocus() {
+        if (audioManager == null) return;
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            if (focusRequest != null) audioManager.abandonAudioFocusRequest(focusRequest);
+        } else {
+            audioManager.abandonAudioFocus(focusListener);
+        }
+    }
+
+    /** Stop (true) or bring back (false) the game's music and effects without pausing play. See ST.game.soundHold in src/main.js. */
+    private void soundHold(boolean on) {
+        getBridge().getWebView().evaluateJavascript("(function(){try{window.ST&&ST.game&&ST.game.soundHold&&ST.game.soundHold(" + on + ")}catch(e){}})()", null);
+    }
+
     @Override
     public void onWindowFocusChanged(boolean hasFocus) {
         super.onWindowFocusChanged(hasFocus);
@@ -56,12 +129,14 @@ public class MainActivity extends BridgeActivity {
         getBridge().getWebView().evaluateJavascript("(function(){try{window.ST&&ST.game&&ST.game.sleep&&ST.game.sleep()}catch(e){}})()", null);
         super.onPause();
         getBridge().getWebView().onPause();
+        abandonAudioFocus();
     }
 
     @Override
     public void onResume() {
         super.onResume();
         getBridge().getWebView().onResume();
+        if (requestAudioFocus()) soundHold(false);   // before wake(), so the sound comes back with the game
         getBridge().getWebView().evaluateJavascript("(function(){try{window.ST&&ST.game&&ST.game.wake&&ST.game.wake()}catch(e){}})()", null);
         androidx.core.view.ViewCompat.requestApplyInsets(getBridge().getWebView());
     }
