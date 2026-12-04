@@ -15,6 +15,8 @@ These describe the game as it is now and are kept up to date. Source files cite 
 | `PERF.md` | Quality tiers, the on-phone frame test, calibration, budgets (draw calls, triangles, JavaScript time), and what was changed to meet them. |
 | `progression-plan.html` | The approved combat and progression plan (weapons, bosses, finds, economy, waves). Kept here, not archived, because the balance, boss, economy and variety tests cite its sections. |
 
+- `release-plan.html`: the Google Play release plan: what is done, the owner's choices and steps.
+
 Also at the repo root: `CHANGELOG.md` (what changed per release), `DESIGN.md` (generated design tables), and `tools/release/README.md` (the release steps).
 
 ## Archived
