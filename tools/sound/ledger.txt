@@ -212,3 +212,8 @@ petal_block ftPCsBxThoEtZAfAm5Ka 0.3
 btl_creak ZDM0UyVJpakOKvUwfAz4 0.6
 btl_mothball pHFP9u9xYfMDqc1g8KEB 0.5
 boss_mend YIwka4l2BuG3XfmtYdOz 0.6
+# trailer music (flow EtrDipq3TbcHBCGx7I3X; not in audio/: written byte-exact to /tmp/trailer-music/, no trim, no levelling)
+launch_a MjrkaK2jLMSyxole5DwY 82 stereo
+launch_b oFsbddn54DEHXGmRpJu0 82 stereo
+loop_a L4R3MJhHUIRRFembbLBn 25 stereo
+loop_b teRSw3IOoR9u74q50ARq 25 stereo

@@ -1,0 +1,1878 @@
+{
+ "defaults": {
+  "res": "landscape",
+  "hud": false,
+  "pilot": {},
+  "start": {
+   "profile": {}
+  }
+ },
+ "shots": [
+  {
+   "name": "title-film",
+   "note": "the title film at launch, then the title page",
+   "film": true,
+   "tail": 2.0,
+   "max": 40,
+   "res": "1920x1080",
+   "start": {
+    "kind": "title"
+   }
+  },
+  {
+   "name": "ending-film",
+   "note": "the ending film, then the run-complete page",
+   "film": true,
+   "tail": 4.0,
+   "max": 60,
+   "res": "1920x1080",
+   "start": {
+    "kind": "victory"
+   }
+  },
+  {
+   "name": "boss-greatlappet-entrance",
+   "note": "The Great Lappet: the entrance film (first meeting, the full cut)",
+   "film": true,
+   "tail": 1.0,
+   "max": 40,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 0,
+    "row": 4,
+    "seed": 5
+   }
+  },
+  {
+   "name": "boss-tinea-entrance",
+   "note": "Tinea: the entrance film (first meeting, the full cut)",
+   "film": true,
+   "tail": 1.0,
+   "max": 40,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 1,
+    "row": 4,
+    "seed": 5
+   }
+  },
+  {
+   "name": "boss-greatwick-entrance",
+   "note": "The Great Wick: the entrance film (first meeting, the full cut)",
+   "film": true,
+   "tail": 1.0,
+   "max": 40,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 2,
+    "row": 4,
+    "seed": 5
+   }
+  },
+  {
+   "name": "boss-atlas-entrance",
+   "note": "Atlas: the entrance film (first meeting, the full cut)",
+   "film": true,
+   "tail": 1.0,
+   "max": 40,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 4,
+    "seed": 5
+   }
+  },
+  {
+   "name": "boss-unraveller-entrance",
+   "note": "The Unraveller: the entrance film (first meeting, the full cut)",
+   "film": true,
+   "tail": 1.0,
+   "max": 40,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 4,
+    "row": 4,
+    "seed": 5
+   }
+  },
+  {
+   "name": "boss-beetle-entrance",
+   "note": "The Beetle: the entrance film (first meeting, the full cut)",
+   "film": true,
+   "tail": 1.0,
+   "max": 40,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 5,
+    "row": 4,
+    "seed": 5
+   }
+  },
+  {
+   "name": "boss-empress-entrance",
+   "note": "The Empress: the entrance film (first meeting, the full cut)",
+   "film": true,
+   "tail": 1.0,
+   "max": 40,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 6,
+    "row": 4,
+    "seed": 5
+   }
+  },
+  {
+   "name": "boss-king-entrance",
+   "note": "The King: the entrance film (first meeting, the full cut)",
+   "film": true,
+   "tail": 1.0,
+   "max": 40,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 7,
+    "row": 4,
+    "seed": 5
+   }
+  },
+  {
+   "name": "boss-greatlappet-death",
+   "note": "The Great Lappet: the last hit, then the death film",
+   "film": true,
+   "tail": 1.5,
+   "max": 60,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 0,
+    "row": 4,
+    "seed": 5,
+    "lead": [
+     {
+      "until": {
+       "what": "boss-live"
+      },
+      "max": 60,
+      "skipFilm": true
+     },
+     {
+      "seconds": 1.5
+     }
+    ]
+   },
+   "pilot": {
+    "actions": [
+     {
+      "t": 1.2,
+      "do": "finish"
+     }
+    ]
+   }
+  },
+  {
+   "name": "boss-tinea-death",
+   "note": "Tinea: the last hit, then the death film",
+   "film": true,
+   "tail": 1.5,
+   "max": 60,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 1,
+    "row": 4,
+    "seed": 5,
+    "lead": [
+     {
+      "until": {
+       "what": "boss-live"
+      },
+      "max": 60,
+      "skipFilm": true
+     },
+     {
+      "seconds": 1.5
+     }
+    ]
+   },
+   "pilot": {
+    "actions": [
+     {
+      "t": 1.2,
+      "do": "finish"
+     }
+    ]
+   }
+  },
+  {
+   "name": "boss-greatwick-death",
+   "note": "The Great Wick: the last hit, then the death film",
+   "film": true,
+   "tail": 1.5,
+   "max": 60,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 2,
+    "row": 4,
+    "seed": 5,
+    "lead": [
+     {
+      "until": {
+       "what": "boss-live"
+      },
+      "max": 60,
+      "skipFilm": true
+     },
+     {
+      "seconds": 1.5
+     }
+    ]
+   },
+   "pilot": {
+    "actions": [
+     {
+      "t": 1.2,
+      "do": "finish"
+     }
+    ]
+   }
+  },
+  {
+   "name": "boss-atlas-death",
+   "note": "Atlas: the last hit, then the death film",
+   "film": true,
+   "tail": 1.5,
+   "max": 60,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 4,
+    "seed": 5,
+    "lead": [
+     {
+      "until": {
+       "what": "boss-live"
+      },
+      "max": 60,
+      "skipFilm": true
+     },
+     {
+      "seconds": 1.5
+     }
+    ]
+   },
+   "pilot": {
+    "actions": [
+     {
+      "t": 1.2,
+      "do": "finish"
+     }
+    ]
+   }
+  },
+  {
+   "name": "boss-unraveller-death",
+   "note": "The Unraveller: the last hit, then the death film",
+   "film": true,
+   "tail": 1.5,
+   "max": 60,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 4,
+    "row": 4,
+    "seed": 5,
+    "lead": [
+     {
+      "until": {
+       "what": "boss-live"
+      },
+      "max": 60,
+      "skipFilm": true
+     },
+     {
+      "seconds": 1.5
+     }
+    ]
+   },
+   "pilot": {
+    "actions": [
+     {
+      "t": 1.2,
+      "do": "finish"
+     }
+    ]
+   }
+  },
+  {
+   "name": "boss-beetle-death",
+   "note": "The Beetle: the last hit, then the death film",
+   "film": true,
+   "tail": 1.5,
+   "max": 60,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 5,
+    "row": 4,
+    "seed": 5,
+    "lead": [
+     {
+      "until": {
+       "what": "boss-live"
+      },
+      "max": 60,
+      "skipFilm": true
+     },
+     {
+      "seconds": 1.5
+     }
+    ]
+   },
+   "pilot": {
+    "actions": [
+     {
+      "t": 1.2,
+      "do": "finish"
+     }
+    ]
+   }
+  },
+  {
+   "name": "boss-empress-death",
+   "note": "The Empress: the last hit, then the death film",
+   "film": true,
+   "tail": 1.5,
+   "max": 60,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 6,
+    "row": 4,
+    "seed": 5,
+    "lead": [
+     {
+      "until": {
+       "what": "boss-live"
+      },
+      "max": 60,
+      "skipFilm": true
+     },
+     {
+      "seconds": 1.5
+     }
+    ]
+   },
+   "pilot": {
+    "actions": [
+     {
+      "t": 1.2,
+      "do": "finish"
+     }
+    ]
+   }
+  },
+  {
+   "name": "boss-king-death",
+   "note": "The King: the last hit, then the death film",
+   "film": true,
+   "tail": 1.5,
+   "max": 60,
+   "res": "1920x1080",
+   "start": {
+    "kind": "stage",
+    "panel": 7,
+    "row": 4,
+    "seed": 5,
+    "lead": [
+     {
+      "until": {
+       "what": "boss-live"
+      },
+      "max": 60,
+      "skipFilm": true
+     },
+     {
+      "seconds": 1.5
+     }
+    ]
+   },
+   "pilot": {
+    "actions": [
+     {
+      "t": 1.2,
+      "do": "finish"
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-formation-entry",
+   "note": "stage 1 wave 1 from the first frame: the camera settles, the formation flies in; HUD on, the game's landscape layout",
+   "res": "1920x1080",
+   "hud": true,
+   "duration": 6,
+   "start": {
+    "kind": "stage",
+    "panel": 0,
+    "row": 0,
+    "seed": 5
+   }
+  },
+  {
+   "name": "gameplay-formation-entry-portrait",
+   "note": "the same, upright, clean",
+   "res": "1080x1920",
+   "duration": 5,
+   "start": {
+    "kind": "stage",
+    "panel": 0,
+    "row": 0,
+    "seed": 5
+   }
+  },
+  {
+   "name": "gameplay-dive",
+   "note": "moths peel off the formation and dive",
+   "res": "1080x1920",
+   "duration": 5,
+   "start": {
+    "kind": "stage",
+    "panel": 1,
+    "row": 2,
+    "seed": 5,
+    "lead": [
+     {
+      "until": {
+       "what": "dive",
+       "v": 2
+      },
+      "max": 60
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-dive-wide",
+   "note": "a dive in the widescreen frame, clean",
+   "res": "1920x1080",
+   "duration": 5,
+   "start": {
+    "kind": "stage",
+    "panel": 4,
+    "row": 1,
+    "seed": 5,
+    "lead": [
+     {
+      "until": {
+       "what": "dive",
+       "v": 2
+      },
+      "max": 60
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-stage-1",
+   "note": "stage 1 in flight, clean",
+   "res": "1080x1920",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 0,
+    "row": 0,
+    "seed": 11,
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-stage-2",
+   "note": "stage 2 in flight, clean",
+   "res": "1920x1080",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 1,
+    "row": 0,
+    "seed": 12,
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-stage-3",
+   "note": "stage 3 in flight, clean (timed lead: the formed check failed on this panel)",
+   "res": "1080x1920",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 2,
+    "row": 0,
+    "seed": 13,
+    "lead": [
+     {
+      "seconds": 5.0
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-stage-4",
+   "note": "stage 4 in flight, clean",
+   "res": "1920x1080",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 14,
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-stage-5",
+   "note": "stage 5 in flight, clean",
+   "res": "1080x1920",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 4,
+    "row": 0,
+    "seed": 15,
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-stage-6",
+   "note": "stage 6 in flight, clean",
+   "res": "1920x1080",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 5,
+    "row": 0,
+    "seed": 16,
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-stage-7",
+   "note": "stage 7 in flight, clean",
+   "res": "1080x1920",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 6,
+    "row": 0,
+    "seed": 17,
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-stage-8",
+   "note": "stage 8 in flight, clean",
+   "res": "1920x1080",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 7,
+    "row": 0,
+    "seed": 18,
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "name": "weapon-running",
+   "note": "the running weapon firing at max level, first fork options, no second weapon",
+   "res": "1080x1920",
+   "duration": 3.5,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "lead": "running",
+     "second": null
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "name": "weapon-backstitch",
+   "note": "the backstitch weapon firing at max level, first fork options, no second weapon",
+   "res": "1080x1920",
+   "duration": 3.5,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "lead": "backstitch",
+     "second": null
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "name": "weapon-chain",
+   "note": "the chain weapon firing at max level, first fork options, no second weapon",
+   "res": "1080x1920",
+   "duration": 3.5,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "lead": "chain",
+     "second": null
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "name": "weapon-herringbone",
+   "note": "the herringbone weapon firing at max level, first fork options, no second weapon",
+   "res": "1080x1920",
+   "duration": 3.5,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "lead": "herringbone",
+     "second": null
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "name": "weapon-knot",
+   "note": "the knot weapon firing at max level, first fork options, no second weapon",
+   "res": "1080x1920",
+   "duration": 3.5,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "lead": "knot",
+     "second": null
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "name": "weapon-cross",
+   "note": "the cross weapon firing at max level, first fork options, no second weapon",
+   "res": "1080x1920",
+   "duration": 3.5,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "lead": "cross",
+     "second": null
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "name": "weapon-couching",
+   "note": "the couching weapon firing at max level, first fork options, no second weapon",
+   "res": "1080x1920",
+   "duration": 3.5,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "lead": "couching",
+     "second": null
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "name": "weapon-satin",
+   "note": "the satin weapon firing at max level, first fork options, no second weapon",
+   "res": "1080x1920",
+   "duration": 3.5,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "lead": "satin",
+     "second": null
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "name": "weapon-daisy",
+   "note": "the daisy weapon firing at max level, first fork options, no second weapon",
+   "res": "1080x1920",
+   "duration": 3.5,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "lead": "daisy",
+     "second": null
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "name": "weapon-feather",
+   "note": "the feather weapon firing at max level, first fork options, no second weapon",
+   "res": "1080x1920",
+   "duration": 3.5,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "lead": "feather",
+     "second": null
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "name": "weapon-blanket",
+   "note": "the blanket weapon firing at max level, first fork options, no second weapon",
+   "res": "1080x1920",
+   "duration": 3.5,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "lead": "blanket",
+     "second": null
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "name": "weapon-pins",
+   "note": "the pins weapon firing at max level, first fork options, no second weapon",
+   "res": "1080x1920",
+   "duration": 3.5,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "lead": "pins",
+     "second": null
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "name": "special-sharps",
+   "note": "the sharps ship's special, fired on cue 0.8 s in",
+   "res": "1080x1920",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "needle": "sharps"
+    },
+    "player": {
+     "sp": 1
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   },
+   "pilot": {
+    "special": "never",
+    "actions": [
+     {
+      "t": 0.8,
+      "do": "special"
+     }
+    ]
+   }
+  },
+  {
+   "name": "special-between",
+   "note": "the between ship's special, fired on cue 0.8 s in",
+   "res": "1080x1920",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "needle": "between"
+    },
+    "player": {
+     "sp": 1
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   },
+   "pilot": {
+    "special": "never",
+    "actions": [
+     {
+      "t": 0.8,
+      "do": "special"
+     }
+    ]
+   }
+  },
+  {
+   "name": "special-darner",
+   "note": "the darner ship's special, fired on cue 0.8 s in",
+   "res": "1080x1920",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "needle": "darner"
+    },
+    "player": {
+     "sp": 1
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   },
+   "pilot": {
+    "special": "never",
+    "actions": [
+     {
+      "t": 0.8,
+      "do": "special"
+     }
+    ]
+   }
+  },
+  {
+   "name": "special-chenille",
+   "note": "the chenille ship's special, fired on cue 0.8 s in",
+   "res": "1080x1920",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "needle": "chenille"
+    },
+    "player": {
+     "sp": 1
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   },
+   "pilot": {
+    "special": "never",
+    "actions": [
+     {
+      "t": 0.8,
+      "do": "special"
+     }
+    ]
+   }
+  },
+  {
+   "name": "special-sail",
+   "note": "the sail ship's special, fired on cue 0.8 s in",
+   "res": "1080x1920",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "needle": "sail"
+    },
+    "player": {
+     "sp": 1
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   },
+   "pilot": {
+    "special": "never",
+    "actions": [
+     {
+      "t": 0.8,
+      "do": "special"
+     }
+    ]
+   }
+  },
+  {
+   "name": "special-beading",
+   "note": "the beading ship's special, fired on cue 0.8 s in",
+   "res": "1080x1920",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "needle": "beading"
+    },
+    "player": {
+     "sp": 1
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   },
+   "pilot": {
+    "special": "never",
+    "actions": [
+     {
+      "t": 0.8,
+      "do": "special"
+     }
+    ]
+   }
+  },
+  {
+   "name": "special-quilter",
+   "note": "the quilter ship's special, fired on cue 0.8 s in",
+   "res": "1080x1920",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "needle": "quilter"
+    },
+    "player": {
+     "sp": 1
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   },
+   "pilot": {
+    "special": "never",
+    "actions": [
+     {
+      "t": 0.8,
+      "do": "special"
+     }
+    ]
+   }
+  },
+  {
+   "name": "special-embroidery",
+   "note": "the embroidery ship's special, fired on cue 0.8 s in",
+   "res": "1080x1920",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "needle": "embroidery"
+    },
+    "player": {
+     "sp": 1
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   },
+   "pilot": {
+    "special": "never",
+    "actions": [
+     {
+      "t": 0.8,
+      "do": "special"
+     }
+    ]
+   }
+  },
+  {
+   "name": "special-tapestry",
+   "note": "the tapestry ship's special, fired on cue 0.8 s in",
+   "res": "1080x1920",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 0,
+    "seed": 7,
+    "profile": {
+     "needle": "tapestry"
+    },
+    "player": {
+     "sp": 1
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.3
+     }
+    ]
+   },
+   "pilot": {
+    "special": "never",
+    "actions": [
+     {
+      "t": 0.8,
+      "do": "special"
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-bomb",
+   "note": "a bomb goes off 1.0 s in (bullets cleared, every moth hit)",
+   "res": "1080x1920",
+   "hud": true,
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 4,
+    "row": 1,
+    "seed": 9,
+    "profile": {
+     "lead": "running",
+     "second": null,
+     "levels": {
+      "running": 3
+     },
+     "tempers": false,
+     "perks": false,
+     "charts": false
+    },
+    "player": {
+     "bombs": 3
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.5
+     }
+    ]
+   },
+   "pilot": {
+    "actions": [
+     {
+      "t": 1.0,
+      "do": "bomb"
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-bomb-wide",
+   "note": "a bomb in the widescreen frame, clean",
+   "res": "1920x1080",
+   "duration": 4,
+   "start": {
+    "kind": "stage",
+    "panel": 4,
+    "row": 1,
+    "seed": 9,
+    "profile": {
+     "lead": "running",
+     "second": null,
+     "levels": {
+      "running": 3
+     },
+     "tempers": false,
+     "perks": false,
+     "charts": false
+    },
+    "player": {
+     "bombs": 3
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "formed"
+      },
+      "max": 45
+     },
+     {
+      "seconds": 0.5
+     }
+    ]
+   },
+   "pilot": {
+    "actions": [
+     {
+      "t": 1.0,
+      "do": "bomb"
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-boss-break",
+   "note": "a boss break: special and bomb fill the fray meter, the boss breaks and takes triple damage; HUD on (boss bar)",
+   "res": "1080x1920",
+   "hud": true,
+   "duration": 12,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 4,
+    "seed": 5,
+    "profile": {
+     "lead": "running",
+     "second": "backstitch",
+     "levels": {
+      "running": 3,
+      "backstitch": 3
+     },
+     "tempers": false,
+     "perks": false,
+     "charts": false
+    },
+    "player": {
+     "sp": 1,
+     "bombs": 3
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "boss-live"
+      },
+      "max": 60,
+      "skipFilm": true
+     },
+     {
+      "seconds": 0.5
+     }
+    ]
+   },
+   "pilot": {
+    "breaker": true,
+    "special": "never"
+   }
+  },
+  {
+   "name": "gameplay-boss-break-wide",
+   "note": "a boss break, widescreen, clean",
+   "res": "1920x1080",
+   "duration": 12,
+   "start": {
+    "kind": "stage",
+    "panel": 2,
+    "row": 4,
+    "seed": 5,
+    "profile": {
+     "lead": "running",
+     "second": "backstitch",
+     "levels": {
+      "running": 3,
+      "backstitch": 3
+     },
+     "tempers": false,
+     "perks": false,
+     "charts": false
+    },
+    "player": {
+     "sp": 1,
+     "bombs": 3
+    },
+    "lead": [
+     {
+      "until": {
+       "what": "boss-live"
+      },
+      "max": 60,
+      "skipFilm": true
+     },
+     {
+      "seconds": 0.5
+     }
+    ]
+   },
+   "pilot": {
+    "breaker": true,
+    "special": "never"
+   }
+  },
+  {
+   "name": "gameplay-last-second-save",
+   "note": "the ship flies into a bullet and a bomb inside the last-second window cancels the hit; HUD on",
+   "res": "1080x1920",
+   "hud": true,
+   "duration": 5,
+   "start": {
+    "kind": "stage",
+    "panel": 4,
+    "row": 1,
+    "seed": 5,
+    "profile": {
+     "lead": "running",
+     "second": null,
+     "levels": {
+      "running": 3
+     },
+     "tempers": false,
+     "perks": false,
+     "charts": false
+    },
+    "player": {
+     "bombs": 3
+    },
+    "prep": "sim.armed.thimble = false;",
+    "lead": [
+     {
+      "until": {
+       "what": "eval",
+       "v": "sim.eshots.length > 2"
+      },
+      "max": 60
+     }
+    ]
+   },
+   "pilot": {
+    "god": false,
+    "seek": "bullets",
+    "saveBomb": true,
+    "special": "never"
+   }
+  },
+  {
+   "name": "gameplay-bonus-wave",
+   "note": "the bonus wave: moths fly their figures and never shoot back",
+   "res": "1080x1920",
+   "duration": 9,
+   "start": {
+    "kind": "stage",
+    "panel": 0,
+    "row": 3,
+    "seed": 5,
+    "lead": [
+     {
+      "until": {
+       "what": "trace",
+       "v": 4
+      },
+      "max": 40
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-bonus-wave-wide",
+   "note": "the bonus wave, widescreen, clean",
+   "res": "1920x1080",
+   "duration": 9,
+   "start": {
+    "kind": "stage",
+    "panel": 3,
+    "row": 3,
+    "seed": 5,
+    "lead": [
+     {
+      "until": {
+       "what": "trace",
+       "v": 4
+      },
+      "max": 40
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-captive-rescue",
+   "note": "a captive ship hangs from a spinner: shoot it free and fly as a twin",
+   "res": "1080x1920",
+   "duration": 9,
+   "start": {
+    "kind": "stage",
+    "panel": 2,
+    "row": 2,
+    "seed": 5,
+    "lead": [
+     {
+      "until": {
+       "what": "captive"
+      },
+      "max": 60
+     }
+    ]
+   }
+  },
+  {
+   "name": "gameplay-elite-moth",
+   "note": "the gold-marked elite moth, tougher, drops a prize (lead waits for the elite to appear: the settled check never fired, the bot kills it during entry)",
+   "res": "1080x1920",
+   "duration": 7,
+   "start": {
+    "kind": "stage",
+    "panel": 1,
+    "row": 1,
+    "seed": 5,
+    "lead": [
+     {
+      "until": {
+       "what": "eval",
+       "v": "sim.enemies.some(e => e.elite)"
+      },
+      "max": 60
+     }
+    ]
+   }
+  },
+  {
+   "name": "hideout-weapons",
+   "note": "the hideout Weapons tab: the list, a weapon selected",
+   "res": "1920x1080",
+   "duration": 7,
+   "start": {
+    "kind": "hideout",
+    "tab": "spool",
+    "profile": {
+     "levels": {
+      "running": 9,
+      "backstitch": 7,
+      "chain": 8,
+      "herringbone": 5,
+      "knot": 4,
+      "cross": 6,
+      "couching": 3,
+      "satin": 2,
+      "daisy": 2,
+      "feather": 1
+     },
+     "lead": "running",
+     "second": "backstitch",
+     "dust": 5200,
+     "silk": 140
+    }
+   },
+   "pilot": {
+    "actions": [
+     {
+      "t": 2.0,
+      "ui": [
+       "pick",
+       "chain"
+      ]
+     },
+     {
+      "t": 4.0,
+      "ui": [
+       "pick",
+       "herringbone"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "hideout-weapons-portrait",
+   "note": "the Weapons tab, upright",
+   "res": "1080x1920",
+   "duration": 7,
+   "start": {
+    "kind": "hideout",
+    "tab": "spool",
+    "profile": {
+     "levels": {
+      "running": 9,
+      "backstitch": 7,
+      "chain": 8,
+      "herringbone": 5,
+      "knot": 4,
+      "cross": 6,
+      "couching": 3,
+      "satin": 2,
+      "daisy": 2,
+      "feather": 1
+     },
+     "lead": "running",
+     "second": "backstitch",
+     "dust": 5200,
+     "silk": 140
+    }
+   },
+   "pilot": {
+    "actions": [
+     {
+      "t": 2.0,
+      "ui": [
+       "pick",
+       "chain"
+      ]
+     },
+     {
+      "t": 4.0,
+      "ui": [
+       "pick",
+       "herringbone"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "hideout-forks",
+   "note": "a weapon's forks: opened, then both forks switched",
+   "res": "1920x1080",
+   "duration": 9,
+   "start": {
+    "kind": "hideout",
+    "tab": "spool",
+    "profile": {
+     "levels": {
+      "running": 9,
+      "backstitch": 7,
+      "chain": 8,
+      "herringbone": 5,
+      "knot": 4,
+      "cross": 6,
+      "couching": 3,
+      "satin": 2,
+      "daisy": 2,
+      "feather": 1
+     },
+     "lead": "running",
+     "second": "backstitch",
+     "dust": 5200,
+     "silk": 140
+    }
+   },
+   "pilot": {
+    "actions": [
+     {
+      "t": 0.5,
+      "ui": [
+       "forks",
+       "chain"
+      ]
+     },
+     {
+      "t": 3.5,
+      "ui": [
+       "fork",
+       "chain:0:heavy"
+      ]
+     },
+     {
+      "t": 6.0,
+      "ui": [
+       "fork",
+       "chain:1:loop"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "hideout-forks-portrait",
+   "note": "the forks view, upright",
+   "res": "1080x1920",
+   "duration": 9,
+   "start": {
+    "kind": "hideout",
+    "tab": "spool",
+    "profile": {
+     "levels": {
+      "running": 9,
+      "backstitch": 7,
+      "chain": 8,
+      "herringbone": 5,
+      "knot": 4,
+      "cross": 6,
+      "couching": 3,
+      "satin": 2,
+      "daisy": 2,
+      "feather": 1
+     },
+     "lead": "running",
+     "second": "backstitch",
+     "dust": 5200,
+     "silk": 140
+    }
+   },
+   "pilot": {
+    "actions": [
+     {
+      "t": 0.5,
+      "ui": [
+       "forks",
+       "chain"
+      ]
+     },
+     {
+      "t": 3.5,
+      "ui": [
+       "fork",
+       "chain:0:heavy"
+      ]
+     },
+     {
+      "t": 6.0,
+      "ui": [
+       "fork",
+       "chain:1:loop"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "find-choice",
+   "note": "the find choice sheet: three finds to pick from",
+   "res": "1920x1080",
+   "duration": 5,
+   "start": {
+    "kind": "find",
+    "profile": {}
+   }
+  },
+  {
+   "name": "find-choice-portrait",
+   "note": "the find choice, upright",
+   "res": "1080x1920",
+   "duration": 5,
+   "start": {
+    "kind": "find",
+    "profile": {}
+   }
+  },
+  {
+   "name": "victory-sampler",
+   "note": "the run-complete page with its credits (ending film skipped)",
+   "res": "1920x1080",
+   "duration": 6,
+   "start": {
+    "kind": "victory",
+    "lead": [
+     {
+      "seconds": 1.0,
+      "skipFilm": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "victory-sampler-portrait",
+   "note": "the run-complete page, upright",
+   "res": "1080x1920",
+   "duration": 6,
+   "start": {
+    "kind": "victory",
+    "lead": [
+     {
+      "seconds": 1.0,
+      "skipFilm": true
+     }
+    ]
+   }
+  }
+ ]
+}

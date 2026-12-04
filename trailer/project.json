@@ -1,0 +1,3117 @@
+{
+ "name": "String Theory launch trailer",
+ "fps": "60",
+ "size": [
+  1920,
+  1080
+ ],
+ "style": "base",
+ "dirs": {
+  "fonts": "/home/claude/trailer-out/work/fonts",
+  "gfx_out": "/home/claude/trailer-out/work/gfx",
+  "renders": "/home/claude/trailer-out/work/renders",
+  "tmp": "/home/claude/trailer-out/work/tmp",
+  "qc": "/home/claude/trailer-out/qc"
+ },
+ "brand": {
+  "pack": "string-theory"
+ },
+ "footage": {
+  "dir": "/home/claude/trailer-footage",
+  "audio_dir": "../audio",
+  "sounds": {
+   "fire_backstitch": "fire_double",
+   "dust": "coin",
+   "silk": "gem",
+   "snap": "gameover",
+   "charm": "powerup",
+   "chart": "blueprint",
+   "keeper": "bossdown",
+   "lance": "laser",
+   "burst": "bomb",
+   "phase": "bossphase",
+   "fire_herringbone": "fire_spread",
+   "charge": "laser_charge"
+  },
+  "frames": {
+   "pf": [
+    60,
+    220,
+    960,
+    1600
+   ],
+   "pf_top": [
+    60,
+    220,
+    960,
+    1000
+   ],
+   "film": [
+    205,
+    110,
+    1510,
+    850
+   ],
+   "title_lb": [
+    181,
+    100,
+    1557,
+    876
+   ],
+   "title_name": [
+    440,
+    60,
+    1040,
+    585
+   ]
+  }
+ },
+ "scores": {
+  "launch": {
+   "length": "end",
+   "bpm": 140,
+   "out": "/home/claude/trailer-out/work/score/launch.wav",
+   "source": "composed: /tmp/trailer-music/launch_a.mp3 (copied to work/music); cue times are its measured attacks (10 ms RMS rise)",
+   "cues": {
+    "cold": 0.29,
+    "open": 3.43,
+    "h2": 6.91,
+    "h3": 10.3,
+    "h4": 13.77,
+    "h5": 17.15,
+    "title": 20.75,
+    "h7": 24.03,
+    "wall": 27.54,
+    "w2": 29.79,
+    "w3": 31.29,
+    "w4": 32.36,
+    "w5": 33.22,
+    "acc1": 34.63,
+    "w6": 35.79,
+    "w7": 36.65,
+    "w8": 38.15,
+    "w9": 42.65,
+    "w10": 44.58,
+    "acc2": 47.99,
+    "fall": 51.4,
+    "build": 54.56,
+    "b2": 56.36,
+    "b3": 58.29,
+    "b4": 61.32,
+    "b5": 63.26,
+    "b6": 65.18,
+    "drop": 68.7,
+    "s1": 70.33,
+    "s2": 70.76,
+    "s3": 71.19,
+    "s4": 71.62,
+    "s5": 72.04,
+    "s6": 72.47,
+    "s7": 72.9,
+    "s8": 73.33,
+    "final_hit": 73.65,
+    "slate": 74.3,
+    "end": "slate+3.5"
+   },
+   "layers": [
+    {
+     "id": "score",
+     "role": "music",
+     "file": "/home/claude/trailer-out/work/music/launch_a.mp3",
+     "in": 0.0,
+     "out": 81.84,
+     "at": 0.0,
+     "gain_db": 0,
+     "fade_in": 0.0,
+     "fade_out": 1.4,
+     "note": "composed score, take A (from music_brief.md), used whole; the cues below are its measured attacks"
+    },
+    {
+     "id": "open_boom",
+     "role": "sfx",
+     "file": "../audio/bomb_use.mp3",
+     "on": "open",
+     "hit": 0.0,
+     "gain_db": -9,
+     "note": "the first hit doubled with a bomb"
+    },
+    {
+     "id": "title_pierce",
+     "role": "sfx",
+     "file": "../audio/title_pierce.mp3",
+     "on": "title",
+     "hit": 0.05,
+     "gain_db": -8,
+     "note": "the needle through on the title hit",
+     "through": true
+    },
+    {
+     "id": "title_sub",
+     "role": "sub",
+     "synth": "subdrop",
+     "on": "title",
+     "hit": 0.0,
+     "dur": 1.6,
+     "f0": 55,
+     "f1": 27,
+     "gain_db": -10,
+     "through": true
+    },
+    {
+     "id": "wall_sub",
+     "role": "sub",
+     "synth": "subdrop",
+     "on": "wall",
+     "hit": 0.0,
+     "dur": 1.4,
+     "f0": 56,
+     "f1": 28,
+     "gain_db": -10
+    },
+    {
+     "id": "build_riser",
+     "role": "riser",
+     "file": "../audio/sp_basting.mp3",
+     "in": 0.0,
+     "out": 1.0,
+     "reverse": true,
+     "end_on": "build",
+     "gain_db": -10,
+     "fade_in": 0.5,
+     "note": "the game's needle-streak sound reversed, out of the breather's silence into the build"
+    },
+    {
+     "id": "build_sub",
+     "role": "sub",
+     "synth": "subdrop",
+     "on": "build",
+     "hit": 0.0,
+     "dur": 1.4,
+     "f0": 56,
+     "f1": 28,
+     "gain_db": -9
+    },
+    {
+     "id": "final_sub",
+     "role": "sub",
+     "synth": "subdrop",
+     "on": "final_hit",
+     "hit": 0.0,
+     "dur": 1.3,
+     "f0": 50,
+     "f1": 25,
+     "gain_db": -6,
+     "through": true
+    },
+    {
+     "id": "final_pierce",
+     "role": "sfx",
+     "file": "../audio/title_pierce.mp3",
+     "on": "final_hit",
+     "hit": 0.05,
+     "gain_db": -6,
+     "note": "the needle goes through",
+     "through": true
+    },
+    {
+     "id": "final_tear",
+     "role": "sfx",
+     "file": "../audio/king_burst.mp3",
+     "on": "final_hit",
+     "hit": 0.02,
+     "gain_db": -10,
+     "through": true
+    }
+   ],
+   "mute": [
+    {
+     "from": "title-0.3",
+     "to": "title",
+     "fade": 0.03
+    }
+   ]
+  },
+  "loop": {
+   "length": "end",
+   "bpm": 160,
+   "out": "/home/claude/trailer-out/work/score/loop.wav",
+   "source": "composed: loop_a.mp3, cut at bar 16 (24.0 s) so the loop point is a downbeat",
+   "cues": {
+    "hook": 0.0,
+    "bar2": 1.5,
+    "b3": 3.0,
+    "b5": 6.0,
+    "sil1": 9.0,
+    "sil2": 10.5,
+    "sil3": 12.0,
+    "t_in": 13.5,
+    "title": 15.0,
+    "kill": 18.0,
+    "k2": 19.5,
+    "mend": 21.0,
+    "end": 24.0
+   },
+   "mute": [
+    {
+     "from": "title-0.3",
+     "to": "title",
+     "fade": 0.04
+    }
+   ],
+   "layers": [
+    {
+     "id": "score",
+     "role": "music",
+     "file": "/home/claude/trailer-out/work/music/loop_a.mp3",
+     "in": 0.0,
+     "out": 24.0,
+     "at": 0.0,
+     "gain_db": 0,
+     "fade_in": 0.0,
+     "fade_out": 0.03,
+     "note": "composed loop, take A, 16 bars at 160 bpm"
+    },
+    {
+     "id": "title_pierce",
+     "role": "sfx",
+     "file": "../audio/title_pierce.mp3",
+     "on": "title",
+     "hit": 0.05,
+     "gain_db": -6,
+     "through": true
+    },
+    {
+     "id": "title_sub",
+     "role": "sub",
+     "synth": "subdrop",
+     "on": "title",
+     "hit": 0.0,
+     "dur": 1.4,
+     "f0": 55,
+     "f1": 27,
+     "gain_db": -8,
+     "through": true
+    },
+    {
+     "id": "kill_tear",
+     "role": "sfx",
+     "file": "../audio/bossdown.mp3",
+     "on": "kill",
+     "hit": 0.03,
+     "gain_db": -9,
+     "through": true
+    },
+    {
+     "id": "kill_sub",
+     "role": "sub",
+     "synth": "subdrop",
+     "on": "kill",
+     "hit": 0.0,
+     "dur": 1.2,
+     "f0": 52,
+     "f1": 26,
+     "gain_db": -8,
+     "through": true
+    }
+   ]
+  }
+ },
+ "cards": {
+  "c_unravel": {
+   "template": "story",
+   "lines": [
+    {
+     "t": "The cloth is unravelling",
+     "size": 5
+    }
+   ],
+   "in_dur": 0.3
+  },
+  "c_needle": {
+   "template": "story",
+   "lines": [
+    {
+     "t": "You are the needle",
+     "size": 5
+    }
+   ],
+   "pos": "high",
+   "in_dur": 0.4
+  },
+  "c_mend": {
+   "template": "story",
+   "lines": [
+    {
+     "t": "Mend it",
+     "size": 8
+    }
+   ],
+   "pos": "high",
+   "in_dur": 0.3
+  },
+  "c_bosses": {
+   "template": "story",
+   "lines": [
+    {
+     "t": "The bosses rise",
+     "size": 5
+    }
+   ],
+   "pos": "low",
+   "in_dur": 0.35
+  },
+  "b_lappet": {
+   "template": "boss",
+   "lines": [
+    {
+     "t": "The Great Lappet",
+     "size": 6
+    }
+   ],
+   "max_w": 0.8
+  },
+  "b_wick": {
+   "template": "boss",
+   "lines": [
+    {
+     "t": "The Great Wick",
+     "size": 6
+    }
+   ],
+   "max_w": 0.8
+  },
+  "b_atlas": {
+   "template": "boss",
+   "lines": [
+    {
+     "t": "The Atlas",
+     "size": 8
+    }
+   ],
+   "max_w": 0.8
+  },
+  "c_eclipse": {
+   "template": "story",
+   "lines": [
+    {
+     "t": "He eclipses the sun",
+     "size": 5
+    }
+   ],
+   "pos": "low",
+   "in_dur": 0.2
+  },
+  "b_king": {
+   "template": "boss",
+   "lines": [
+    {
+     "t": "The Moth King",
+     "size": 7
+    }
+   ],
+   "max_w": 0.8
+  },
+  "slate": {
+   "template": "slate",
+   "lines": [
+    {
+     "t": "String Theory",
+     "size": 8,
+     "adv": 1.1
+    },
+    {
+     "t": "Developed by RLM Cloud",
+     "role": "body",
+     "size": 64,
+     "adv": 0.6
+    },
+    {
+     "t": "On Google Play",
+     "role": "eyebrow",
+     "size": 48
+    }
+   ],
+   "in_dur": 0.8
+  },
+  "slate_play": {
+   "template": "slate",
+   "lines": [
+    {
+     "t": "String Theory",
+     "size": 8,
+     "adv": 1.1
+    },
+    {
+     "t": "Developed by RLM Cloud",
+     "role": "body",
+     "size": 64
+    }
+   ],
+   "in_dur": 0.8
+  },
+  "v_moths": {
+   "template": "v_story",
+   "lines": [
+    {
+     "t": "Moths ate the cloth",
+     "size": 4
+    }
+   ],
+   "anim": "static"
+  },
+  "v_needle": {
+   "template": "v_story",
+   "lines": [
+    {
+     "t": "You are the needle",
+     "size": 4
+    }
+   ]
+  },
+  "v_lappet": {
+   "template": "v_story",
+   "lines": [
+    {
+     "t": "The Great Lappet",
+     "size": 4
+    }
+   ],
+   "anim": "slam",
+   "pos": "center",
+   "safe": [
+    0.16,
+    0.37
+   ]
+  },
+  "v_wick": {
+   "template": "v_story",
+   "lines": [
+    {
+     "t": "The Great Wick",
+     "size": 4
+    }
+   ],
+   "anim": "slam",
+   "pos": "center",
+   "safe": [
+    0.16,
+    0.37
+   ]
+  },
+  "v_king": {
+   "template": "v_story",
+   "lines": [
+    {
+     "t": "The Moth King",
+     "size": 4
+    }
+   ],
+   "anim": "slam",
+   "pos": "center",
+   "safe": [
+    0.16,
+    0.37
+   ]
+  },
+  "v_title": {
+   "template": "v_title",
+   "lines": [
+    {
+     "t": "String",
+     "size": 7
+    },
+    {
+     "t": "Theory",
+     "size": 7
+    }
+   ],
+   "anim": "slam",
+   "rule": true,
+   "gap": 0.15
+  },
+  "v_mend": {
+   "template": "v_story",
+   "lines": [
+    {
+     "t": "Mend the cloth",
+     "size": 4
+    }
+   ]
+  },
+  "thumb_title": {
+   "template": "title",
+   "lines": [
+    {
+     "t": "String",
+     "size": 11
+    },
+    {
+     "t": "Theory",
+     "size": 11
+    }
+   ],
+   "anim": "fade",
+   "rule": false,
+   "gap": 0.05,
+   "max_w": 0.9,
+   "scrim": null
+  },
+  "b_unrav": {
+   "template": "boss",
+   "lines": [
+    {
+     "t": "The Unraveller",
+     "size": 6
+    }
+   ],
+   "max_w": 0.8
+  },
+  "title_slam": {
+   "template": "title",
+   "lines": [
+    {
+     "t": "String Theory",
+     "size": 9
+    }
+   ],
+   "anim": "slam",
+   "rule": true,
+   "max_w": 0.84
+  }
+ },
+ "edits": {
+  "launch": {
+   "size": [
+    1920,
+    1080
+   ],
+   "fps": "60",
+   "score": "launch",
+   "audio": {
+    "score_gain_db": 0,
+    "sfx_gain_db": 0
+   },
+   "shots": [
+    {
+     "id": "cold",
+     "src": "boss-tinea-entrance",
+     "in": 4.2,
+     "to": "open",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "ramp": [
+      [
+       0,
+       0.4
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "cards": [
+      {
+       "card": "c_unravel",
+       "at": 0.1,
+       "dur": 3.2
+      }
+     ],
+     "note": "the seam bursts, the moth pushes through"
+    },
+    {
+     "id": "needle",
+     "src": "gameplay-stage-1",
+     "in": 0.0,
+     "to": "h2",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.97
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "ramp": [
+      [
+       0,
+       0.5
+      ]
+     ],
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "flash",
+       "dur": 0.12
+      }
+     ],
+     "cards": [
+      {
+       "card": "c_needle",
+       "at": 0.1,
+       "dur": 1.8,
+       "out": "cut"
+      },
+      {
+       "card": "c_mend",
+       "at": 2.0,
+       "dur": 1.45
+      }
+     ],
+     "note": "the needle ship firing into the swarm"
+    },
+    {
+     "id": "dive",
+     "src": "gameplay-dive",
+     "in": 0.0,
+     "to": "h2+1.4",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.97
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "ramp": [
+      [
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "id": "wave",
+     "src": "gameplay-formation-entry-portrait",
+     "in": 3.0,
+     "to": "h3-0.95",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.97
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "chain",
+     "src": "weapon-chain",
+     "in": 0.6,
+     "to": "h3",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.97
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "satin",
+     "src": "weapon-satin",
+     "in": 0.5,
+     "to": "h3+0.7",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.97
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "transition": {
+      "name": "thread-pull",
+      "dur": 0.25
+     }
+    },
+    {
+     "id": "backstitch",
+     "src": "weapon-backstitch",
+     "in": 0.6,
+     "to": "h3+1.4",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.97
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "tapestry",
+     "src": "special-tapestry",
+     "in": 0.8,
+     "to": "h3+2.15",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.97
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "herring",
+     "src": "weapon-herringbone",
+     "in": 0.6,
+     "to": "h4",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.97
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "s6",
+     "src": "gameplay-stage-6",
+     "in": 0.2,
+     "to": "h4+0.7",
+     "frame": {
+      "rect": [
+       560,
+       0,
+       800,
+       1080
+      ],
+      "fit": "contain",
+      "bg": "cloth"
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "punch",
+       "amp": 0.05
+      }
+     ]
+    },
+    {
+     "id": "running",
+     "src": "weapon-running",
+     "in": 0.6,
+     "to": "h4+1.4",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.97
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "s8",
+     "src": "gameplay-stage-8",
+     "in": 0.9,
+     "to": "h4+2.1",
+     "frame": {
+      "rect": [
+       560,
+       0,
+       800,
+       1080
+      ],
+      "fit": "contain",
+      "bg": "cloth"
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "blanket",
+     "src": "weapon-blanket",
+     "in": 0.4,
+     "to": "h4+2.75",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.97
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "pins",
+     "src": "weapon-pins",
+     "in": 0.6,
+     "to": "h5",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.97
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "thread",
+     "src": "title-film",
+     "in": 0.35,
+     "to": "title-0.3",
+     "frame": {
+      "rect": "title_lb",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "ramp": [
+      [
+       0,
+       0.45
+      ]
+     ],
+     "transition": {
+      "name": "stitch-wipe",
+      "dur": 0.3
+     },
+     "note": "the needle and thread, no letters yet"
+    },
+    {
+     "id": "dark",
+     "type": "black",
+     "to": "title",
+     "real": false,
+     "note": "0.3 s of black and silence before the title"
+    },
+    {
+     "id": "title",
+     "type": "card",
+     "ground": {
+      "mend": [
+       0.45,
+       0.6
+      ]
+     },
+     "to": "title+2.5",
+     "real": false,
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "shake",
+       "amp": 16,
+       "dur": 0.4
+      },
+      {
+       "at": 0.0,
+       "kind": "flash",
+       "dur": 0.18
+      }
+     ],
+     "cards": [
+      {
+       "card": "title_slam",
+       "at": 0.0,
+       "dur": 2.5,
+       "out": "cut"
+      }
+     ]
+    },
+    {
+     "id": "s8b",
+     "src": "gameplay-stage-8",
+     "in": 1.6,
+     "to": "h7",
+     "frame": {
+      "rect": [
+       560,
+       0,
+       800,
+       1080
+      ],
+      "fit": "contain",
+      "bg": "cloth"
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "boss_dark",
+     "src": "gameplay-formation-entry-portrait",
+     "in": 1.0,
+     "to": "wall-0.45",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.2
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "fx": [
+      {
+       "name": "mendnight-silhouette"
+      }
+     ],
+     "cards": [
+      {
+       "card": "c_bosses",
+       "at": 0.15,
+       "dur": 2.4
+      }
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "note": "the swarm as dark shapes"
+    },
+    {
+     "id": "lap_sil",
+     "src": "boss-greatlappet-entrance",
+     "in": 4.6,
+     "to": "wall",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "fx": [
+      {
+       "name": "mendnight-silhouette"
+      }
+     ]
+    },
+    {
+     "id": "lappet",
+     "src": "boss-greatlappet-entrance",
+     "in": 5.45,
+     "to": "w2-0.45",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "ramp": [
+      [
+       0,
+       1
+      ],
+      [
+       0.4,
+       0.6
+      ]
+     ],
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "impact"
+      }
+     ],
+     "cards": [
+      {
+       "card": "b_lappet",
+       "at": 0.0,
+       "dur": 1.75,
+       "out": "cut"
+      }
+     ]
+    },
+    {
+     "id": "unr_sil",
+     "src": "boss-unraveller-entrance",
+     "in": 4.9,
+     "to": "w2",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "fx": [
+      {
+       "name": "mendnight-silhouette"
+      }
+     ]
+    },
+    {
+     "id": "unrav",
+     "src": "boss-unraveller-entrance",
+     "in": 5.35,
+     "to": "w3",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "ramp": [
+      [
+       0,
+       0.6
+      ]
+     ],
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "impact"
+      }
+     ],
+     "cards": [
+      {
+       "card": "b_unrav",
+       "at": 0.0,
+       "dur": 1.45,
+       "out": "cut"
+      }
+     ]
+    },
+    {
+     "id": "s6b",
+     "src": "gameplay-stage-6",
+     "in": 0.9,
+     "to": "w4-0.45",
+     "frame": {
+      "rect": [
+       560,
+       0,
+       800,
+       1080
+      ],
+      "fit": "contain",
+      "bg": "cloth"
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "transition": {
+      "name": "thread-pull",
+      "dur": 0.25
+     }
+    },
+    {
+     "id": "wick_sil",
+     "src": "boss-greatwick-entrance",
+     "in": 4.85,
+     "to": "w4",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "fx": [
+      {
+       "name": "mendnight-silhouette"
+      },
+      {
+       "name": "exposure",
+       "stops": -0.8
+      }
+     ],
+     "ramp": [
+      [
+       0,
+       0.25
+      ]
+     ]
+    },
+    {
+     "id": "wick",
+     "src": "boss-greatwick-entrance",
+     "in": 4.95,
+     "to": "w4+1.82",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "ramp": [
+      [
+       0,
+       0.6
+      ]
+     ],
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "impact"
+      }
+     ],
+     "cards": [
+      {
+       "card": "b_wick",
+       "at": 0.0,
+       "dur": 1.77,
+       "out": "cut"
+      }
+     ]
+    },
+    {
+     "id": "dive2",
+     "src": "gameplay-dive-wide",
+     "in": 0.5,
+     "to": "w6",
+     "frame": {
+      "rect": [
+       560,
+       0,
+       800,
+       1080
+      ],
+      "fit": "contain",
+      "bg": "cloth"
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "atl_sil",
+     "src": "boss-atlas-entrance",
+     "in": 3.3,
+     "to": "w7",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "fx": [
+      {
+       "name": "mendnight-silhouette"
+      }
+     ],
+     "ramp": [
+      [
+       0,
+       0.8
+      ]
+     ],
+     "note": "the Atlas: a longer climb in the dark"
+    },
+    {
+     "id": "atlas",
+     "src": "boss-atlas-entrance",
+     "in": 4.9,
+     "to": "w8+0.85",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "ramp": [
+      [
+       0,
+       0.55
+      ]
+     ],
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "impact"
+      },
+      {
+       "at": 1.5,
+       "kind": "punch",
+       "amp": 0.06
+      }
+     ],
+     "cards": [
+      {
+       "card": "b_atlas",
+       "at": 0.0,
+       "dur": 2.6,
+       "out": "cut"
+      }
+     ]
+    },
+    {
+     "id": "formation",
+     "src": "gameplay-formation-entry-portrait",
+     "in": 4.0,
+     "to": "40.45",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.3
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "transition": {
+      "name": "moth-swarm",
+      "dur": 0.5
+     }
+    },
+    {
+     "id": "break",
+     "src": "boss-greatlappet-death",
+     "in": 2.72,
+     "to": "w9",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "ramp": [
+      [
+       0,
+       1
+      ],
+      [
+       0.25,
+       1
+      ],
+      [
+       0.3,
+       0.3
+      ],
+      [
+       1.2,
+       0.3
+      ],
+      [
+       1.35,
+       1
+      ]
+     ],
+     "hits": [
+      {
+       "at": 0.275,
+       "kind": "impact"
+      }
+     ],
+     "note": "a boss breaks: the Lappet's death, slowed on the burst"
+    },
+    {
+     "id": "bomb",
+     "src": "gameplay-bomb-wide",
+     "in": 0.6,
+     "to": "w9+1.1",
+     "frame": {
+      "rect": [
+       560,
+       0,
+       800,
+       1080
+      ],
+      "fit": "contain",
+      "bg": "cloth"
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "hits": [
+      {
+       "at": 0.4,
+       "kind": "flash",
+       "dur": 0.1
+      },
+      {
+       "at": 0.4,
+       "kind": "shake",
+       "amp": 14
+      }
+     ]
+    },
+    {
+     "id": "darner",
+     "src": "special-darner",
+     "in": 0.3,
+     "to": "w10",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.85
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "save",
+     "src": "gameplay-last-second-save",
+     "in": 1.95,
+     "to": "w10+1.2",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "rect": [
+      60,
+      300,
+      960,
+      1500
+     ],
+     "ramp": [
+      [
+       0,
+       1
+      ],
+      [
+       0.35,
+       1
+      ],
+      [
+       0.45,
+       0.3
+      ],
+      [
+       1.2,
+       0.3
+      ]
+     ],
+     "hits": [
+      {
+       "at": 0.45,
+       "kind": "impact"
+      }
+     ]
+    },
+    {
+     "id": "rescue",
+     "src": "gameplay-captive-rescue",
+     "in": 1.4,
+     "to": "w10+2.3",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.75
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "bonus",
+     "src": "gameplay-bonus-wave",
+     "in": 3.0,
+     "to": "acc2",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "transition": {
+      "name": "thread-pull",
+      "dur": 0.25
+     }
+    },
+    {
+     "id": "stage3",
+     "src": "gameplay-stage-3",
+     "in": 0.4,
+     "to": "acc2+1.1",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "elite",
+     "src": "gameplay-elite-moth",
+     "in": 1.9,
+     "to": "acc2+2.25",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.75
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "unr_death",
+     "src": "boss-unraveller-death",
+     "in": 3.4,
+     "to": "fall",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "ramp": [
+      [
+       0,
+       0.7
+      ]
+     ]
+    },
+    {
+     "id": "breath",
+     "src": "gameplay-stage-5",
+     "in": 2.2,
+     "to": "build",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.75
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "ramp": [
+      [
+       0,
+       0.35
+      ]
+     ],
+     "interp": "blend",
+     "fade_out": 0.9,
+     "note": "the breather: slow and close on the needle"
+    },
+    {
+     "id": "beetle",
+     "src": "boss-beetle-entrance",
+     "in": 3.75,
+     "to": "build+0.6",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "impact"
+      }
+     ]
+    },
+    {
+     "id": "s3b",
+     "src": "gameplay-stage-3",
+     "in": 1.6,
+     "to": "build+1.2",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "darner2",
+     "src": "special-darner",
+     "in": 1.0,
+     "to": "b2",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "herring2",
+     "src": "weapon-herringbone",
+     "in": 1.6,
+     "to": "b2+0.64",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "beetle_d",
+     "src": "boss-beetle-death",
+     "in": 3.2,
+     "to": "b2+1.28",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "punch",
+       "amp": 0.08
+      }
+     ]
+    },
+    {
+     "id": "beading",
+     "src": "special-beading",
+     "in": 1.0,
+     "to": "b3",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "backstitch2",
+     "src": "weapon-backstitch",
+     "in": 1.8,
+     "to": "b3+0.6",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "transition": {
+      "name": "thread-pull",
+      "dur": 0.2
+     }
+    },
+    {
+     "id": "sail",
+     "src": "special-sail",
+     "in": 0.7,
+     "to": "b3+1.2",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "flash",
+       "dur": 0.05
+      }
+     ]
+    },
+    {
+     "id": "atlas_d",
+     "src": "boss-atlas-death",
+     "in": 2.4,
+     "to": "b3+1.8",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     }
+    },
+    {
+     "id": "chenille",
+     "src": "special-chenille",
+     "in": 0.8,
+     "to": "b3+2.4",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "elite2",
+     "src": "gameplay-elite-moth",
+     "in": 2.6,
+     "to": "b4",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "running2",
+     "src": "weapon-running",
+     "in": 1.8,
+     "to": "b4+0.65",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "tapestry2",
+     "src": "special-tapestry",
+     "in": 1.6,
+     "to": "b4+1.3",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "quilter",
+     "src": "special-quilter",
+     "in": 0.8,
+     "to": "b5",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "s6c",
+     "src": "gameplay-stage-6",
+     "in": 1.6,
+     "to": "b5+0.64",
+     "frame": {
+      "rect": [
+       560,
+       0,
+       800,
+       1080
+      ],
+      "fit": "contain",
+      "bg": "cloth"
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "wick_d",
+     "src": "boss-greatwick-death",
+     "in": 2.4,
+     "to": "b5+1.28",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "impact"
+      }
+     ]
+    },
+    {
+     "id": "embroidery",
+     "src": "special-embroidery",
+     "in": 0.8,
+     "to": "b6",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "f1",
+     "src": "gameplay-bomb",
+     "in": 1.0,
+     "to": "b6+0.45",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "f2",
+     "src": "weapon-pins",
+     "in": 1.5,
+     "to": "b6+0.9",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "f3",
+     "src": "weapon-blanket",
+     "in": 1.6,
+     "to": "b6+1.34",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "f4",
+     "src": "gameplay-dive-wide",
+     "in": 1.4,
+     "to": "b6+1.78",
+     "frame": {
+      "rect": [
+       560,
+       0,
+       800,
+       1080
+      ],
+      "fit": "contain",
+      "bg": "cloth"
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "f5",
+     "src": "weapon-knot",
+     "in": 0.6,
+     "to": "b6+2.22",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "f6",
+     "src": "weapon-chain",
+     "in": 2.0,
+     "to": "b6+2.66",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "f7",
+     "src": "gameplay-stage-7",
+     "in": 1.0,
+     "to": "b6+3.1",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "f8",
+     "src": "weapon-satin",
+     "in": 2.0,
+     "to": "drop",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "king",
+     "src": "boss-king-entrance",
+     "in": 2.2,
+     "to": "s1",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "ramp": [
+      [
+       0,
+       0.85
+      ]
+     ],
+     "cards": [
+      {
+       "card": "c_eclipse",
+       "at": 0.22,
+       "dur": 1.38,
+       "out": "cut"
+      }
+     ],
+     "transition": {
+      "name": "iris-stitch",
+      "dur": 0.5
+     }
+    },
+    {
+     "id": "k1",
+     "src": "gameplay-stage-1",
+     "in": 0.9,
+     "to": "s2",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "flash",
+       "dur": 0.1
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "src": "boss-king-entrance",
+     "in": 5.6,
+     "to": "s3",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "fx": [
+      {
+       "name": "mendnight-silhouette"
+      }
+     ],
+     "events": {
+      "gain_db": -10
+     }
+    },
+    {
+     "id": "k3",
+     "src": "weapon-backstitch",
+     "in": 2.4,
+     "to": "s4",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.9
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "flash",
+       "dur": 0.1
+      }
+     ]
+    },
+    {
+     "id": "king_sil",
+     "src": "boss-king-entrance",
+     "in": 4.5,
+     "to": "s7",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "fx": [
+      {
+       "name": "mendnight-silhouette"
+      }
+     ],
+     "cards": [
+      {
+       "card": "b_king",
+       "at": 0.0,
+       "dur": 1.28,
+       "out": "cut"
+      }
+     ],
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "impact"
+      }
+     ],
+     "note": "the King only as a silhouette"
+    },
+    {
+     "id": "pierce",
+     "src": "boss-king-death",
+     "in": 0.25,
+     "to": "slate",
+     "frame": {
+      "rect": [
+       700,
+       100,
+       520,
+       292
+      ],
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -8,
+      "only": [
+       "hit",
+       "xstitch"
+      ]
+     },
+     "ramp": [
+      [
+       0,
+       1
+      ],
+      [
+       0.733,
+       1
+      ],
+      [
+       0.75,
+       0
+      ]
+     ],
+     "zoom": [
+      [
+       0,
+       1.0
+      ],
+      [
+       0.75,
+       1.15
+      ]
+     ],
+     "hits": [
+      {
+       "at": 0.75,
+       "kind": "impact",
+       "frames": 2
+      },
+      {
+       "at": 0.783,
+       "kind": "flash-color",
+       "color": "0xF5B83C",
+       "dur": 0.6,
+       "amount": 0.45
+      },
+      {
+       "at": 0.75,
+       "kind": "punch",
+       "amp": 0.1
+      }
+     ],
+     "fade_out": 0.2,
+     "note": "the needle's last stitches into the King; freeze and impact frame on the pierce, before any collapse",
+     "fx": [
+      {
+       "name": "saturation",
+       "amount": 1.5
+      },
+      {
+       "name": "contrast-pop",
+       "amount": 1.15
+      }
+     ]
+    },
+    {
+     "id": "slate",
+     "type": "card",
+     "ground": {
+      "mend": [
+       0.8,
+       1.0
+      ]
+     },
+     "to": "end",
+     "cards": [
+      {
+       "card": "slate",
+       "at": 0.05,
+       "dur": 3.4,
+       "fade": 0.4
+      }
+     ],
+     "fade_out": 0.5,
+     "real": false
+    }
+   ],
+   "beats": [
+    [
+     "0",
+     "Cold open: the cloth is unravelling",
+     "score: a single hit, near silence; the film's seam sounds"
+    ],
+    [
+     "open",
+     "Gameplay: the first wave",
+     "score: the first hit; a hit every ~3.4 s (h2-h7), each a new beat"
+    ],
+    [
+     "h2",
+     "You are the needle",
+     "score hit h2 (big)"
+    ],
+    [
+     "h3",
+     "Weapons",
+     "score hit h3"
+    ],
+    [
+     "h4",
+     "Mend it",
+     "score hit h4 (big)"
+    ],
+    [
+     "h5",
+     "The needle sews the title",
+     "score hit h5; the title film's own needle and thread sounds"
+    ],
+    [
+     "title",
+     "Title",
+     "score's big hit; title pierce, sub drop"
+    ],
+    [
+     "h7",
+     "The bosses rise",
+     "score hit h7"
+    ],
+    [
+     "wall",
+     "Boss parade",
+     "the full-orchestra wall starts; reveals on its strongest onsets"
+    ],
+    [
+     "w9",
+     "Fights",
+     "the wall at full level"
+    ],
+    [
+     "fall",
+     "Breather",
+     "the score falls to near silence"
+    ],
+    [
+     "build",
+     "Final build",
+     "reversed needle streak into the restart; fastest cuts"
+    ],
+    [
+     "drop",
+     "The Moth King eclipses the sun",
+     "the score drops away; eight rising strikes"
+    ],
+    [
+     "final_hit",
+     "Final hit",
+     "the score's last boom, needle pierce, sub drop"
+    ],
+    [
+     "slate",
+     "End slate",
+     "the score's resolving tail"
+    ]
+   ]
+  },
+  "loop": {
+   "size": [
+    1080,
+    1920
+   ],
+   "fps": "60",
+   "score": "loop",
+   "shots": [
+    {
+     "id": "hook",
+     "src": "boss-tinea-entrance",
+     "in": 4.2,
+     "to": "bar2",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "cards": [
+      {
+       "card": "v_moths",
+       "at": 0.0,
+       "dur": 2.9
+      }
+     ],
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "punch",
+       "amp": 0.06
+      }
+     ],
+     "ramp": [
+      [
+       0,
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "dive",
+     "src": "gameplay-dive",
+     "in": 0.8,
+     "to": "b3",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.6
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "wave",
+     "src": "gameplay-formation-entry-portrait",
+     "in": 1.5,
+     "to": "b5",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.6
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "cards": [
+      {
+       "card": "v_needle",
+       "at": 0.1,
+       "dur": 2.7
+      }
+     ],
+     "transition": {
+      "name": "stitch-wipe-down",
+      "dur": 0.3
+     }
+    },
+    {
+     "id": "chain",
+     "src": "weapon-chain",
+     "in": 0.4,
+     "to": "b5+1.5",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.6
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     }
+    },
+    {
+     "id": "special",
+     "src": "special-tapestry",
+     "in": 0.6,
+     "to": "sil1",
+     "frame": {
+      "rect": "pf",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.6
+      ]
+     },
+     "events": {
+      "gain_db": -11,
+      "max_per_s": 10
+     },
+     "transition": {
+      "name": "thread-pull",
+      "dur": 0.25
+     }
+    },
+    {
+     "id": "lappet",
+     "src": "boss-greatlappet-entrance",
+     "in": 5.6,
+     "to": "sil2",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "impact"
+      }
+     ],
+     "cards": [
+      {
+       "card": "v_lappet",
+       "at": 0.0,
+       "dur": 1.5,
+       "out": "cut"
+      }
+     ],
+     "ramp": [
+      [
+       0,
+       0.7
+      ]
+     ]
+    },
+    {
+     "id": "wick",
+     "src": "boss-greatwick-entrance",
+     "in": 4.7,
+     "to": "sil3",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "impact"
+      }
+     ],
+     "cards": [
+      {
+       "card": "v_wick",
+       "at": 0.0,
+       "dur": 1.5,
+       "out": "cut"
+      }
+     ],
+     "ramp": [
+      [
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "id": "king",
+     "src": "boss-king-entrance",
+     "in": 4.5,
+     "to": "t_in",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "impact"
+      }
+     ],
+     "cards": [
+      {
+       "card": "v_king",
+       "at": 0.0,
+       "dur": 1.5,
+       "out": "cut"
+      }
+     ],
+     "fx": [
+      {
+       "name": "mendnight-silhouette"
+      }
+     ]
+    },
+    {
+     "id": "sew",
+     "src": "title-film",
+     "in": 0.35,
+     "to": "title",
+     "frame": {
+      "rect": "title_lb",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "events": {
+      "gain_db": -10
+     },
+     "ramp": [
+      [
+       0,
+       0.45
+      ]
+     ]
+    },
+    {
+     "id": "title",
+     "type": "card",
+     "ground": {
+      "src": "gameplay-bonus-wave",
+      "in": 2.0,
+      "blur": 10,
+      "dim": 0.35
+     },
+     "to": "kill",
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "shake",
+       "amp": 14,
+       "dur": 0.4
+      },
+      {
+       "at": 0.0,
+       "kind": "flash",
+       "dur": 0.15
+      }
+     ],
+     "cards": [
+      {
+       "card": "v_title",
+       "at": 0.0,
+       "dur": 2.9,
+       "out": "cut"
+      }
+     ],
+     "real": true,
+     "film": false,
+     "note": "the title page behind the stitched title"
+    },
+    {
+     "id": "kill",
+     "src": "boss-greatlappet-death",
+     "in": 2.6,
+     "to": "mend",
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.55,
+       0.5
+      ]
+     },
+     "events": {
+      "gain_db": -10
+     },
+     "ramp": [
+      [
+       0,
+       1
+      ],
+      [
+       0.35,
+       1
+      ],
+      [
+       0.4,
+       0.25
+      ],
+      [
+       1.483,
+       0.25
+      ],
+      [
+       1.5,
+       0
+      ],
+      [
+       2.1,
+       0
+      ],
+      [
+       2.117,
+       1
+      ]
+     ],
+     "hits": [
+      {
+       "at": 0.0,
+       "kind": "impact"
+      },
+      {
+       "at": 1.5,
+       "kind": "flash",
+       "dur": 0.2
+      }
+     ],
+     "transition": {
+      "name": "needle-pierce",
+      "dur": 0.16
+     },
+     "film": true
+    },
+    {
+     "id": "mend",
+     "type": "card",
+     "ground": {
+      "mend": [
+       0.0,
+       1.0
+      ],
+      "y": 1500
+     },
+     "to": "end-0.5",
+     "cards": [
+      {
+       "card": "v_mend",
+       "at": 0.0,
+       "dur": 10,
+       "out": "cut"
+      }
+     ],
+     "real": false,
+     "transition": {
+      "name": "stitch-wipe",
+      "dur": 0.3
+     }
+    },
+    {
+     "id": "loopback",
+     "src": "boss-tinea-entrance",
+     "in": 4.0,
+     "to": "end",
+     "ramp": [
+      [
+       0,
+       0.4
+      ]
+     ],
+     "frame": {
+      "rect": "film",
+      "fit": "cover",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     "film": true,
+     "transition": {
+      "name": "cross-dissolve",
+      "dur": 0.5
+     },
+     "cards": [
+      {
+       "card": "v_moths",
+       "at": 0.0,
+       "dur": 1
+      }
+     ],
+     "note": "dissolves into the hook's first frame so the loop is seamless"
+    }
+   ],
+   "beats": [
+    [
+     "hook",
+     "Hook: moths ate the cloth",
+     "loop hit"
+    ],
+    [
+     "b3",
+     "The loop: you are the needle",
+     "160 bpm groove"
+    ],
+    [
+     "sil1",
+     "Three bosses on the beat",
+     "bar accents"
+    ],
+    [
+     "t_in",
+     "The title sewn",
+     "held breath before the drop"
+    ],
+    [
+     "title",
+     "Title on the drop",
+     "pierce, sub"
+    ],
+    [
+     "kill",
+     "Hero kill: slow, freeze, impact",
+     "tearing hit, sub"
+    ],
+    [
+     "mend",
+     "The tear sewn shut (loops to the first frame)",
+     "groove to the loop point"
+    ]
+   ]
+  },
+  "play": {
+   "base": "launch",
+   "replace": {
+    "slate": {
+     "cards": [
+      {
+       "card": "slate_play",
+       "at": 0.05,
+       "dur": 3.4,
+       "fade": 0.4
+      }
+     ]
+    }
+   }
+  }
+ },
+ "deliverables": {
+  "launch": {
+   "edit": "launch",
+   "out": "/home/claude/trailer-out/StringTheory_LaunchTrailer_1080p60.mp4",
+   "lufs": -14,
+   "true_peak": -1.5,
+   "crf": 16,
+   "preset": "medium",
+   "size": [
+    1920,
+    1080
+   ],
+   "fps": "60",
+   "length": [
+    75,
+    90
+   ],
+   "black_ok": [
+    [
+     20.3,
+     20.8
+    ],
+    [
+     77.2,
+     77.9
+    ]
+   ],
+   "metadata": {
+    "title": "String Theory - Launch Trailer",
+    "artist": "RLM Cloud"
+   }
+  },
+  "play": {
+   "edit": "play",
+   "out": "/home/claude/trailer-out/StringTheory_GooglePlay_1080p60.mp4",
+   "lufs": -14,
+   "true_peak": -1.5,
+   "crf": 16,
+   "preset": "medium",
+   "size": [
+    1920,
+    1080
+   ],
+   "fps": "60",
+   "length": [
+    75,
+    90
+   ],
+   "store": "play",
+   "black_ok": [
+    [
+     20.3,
+     20.8
+    ],
+    [
+     77.2,
+     77.9
+    ]
+   ],
+   "metadata": {
+    "title": "String Theory",
+    "artist": "RLM Cloud"
+   }
+  },
+  "loop": {
+   "edit": "loop",
+   "out": "/home/claude/trailer-out/StringTheory_Loop_9x16_1080x1920.mp4",
+   "lufs": -14,
+   "true_peak": -1.5,
+   "crf": 17,
+   "preset": "medium",
+   "size": [
+    1080,
+    1920
+   ],
+   "fps": "60",
+   "length": [
+    20,
+    30
+   ],
+   "safe": [
+    0.14,
+    0.35,
+    0.06,
+    0.06
+   ],
+   "metadata": {
+    "title": "String Theory",
+    "artist": "RLM Cloud"
+   }
+  },
+  "thumb": {
+   "kind": "thumbnail",
+   "out": "/home/claude/trailer-out/StringTheory_Thumbnail_1280x720.jpg",
+   "grab": {
+    "src": "boss-king-entrance",
+    "t": 8.3
+   },
+   "crop": [
+    398,
+    300,
+    1100,
+    619
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "saturation": 1.35,
+   "contrast": 1.1,
+   "gradient": 1.0,
+   "gradient_from": 0.45,
+   "title_card": "thumb_title",
+   "title_box": [
+    0.03,
+    0.5,
+    0.6,
+    0.48
+   ],
+   "overlays": [
+    {
+     "src": "gameplay-stage-1",
+     "t": 0.5,
+     "crop": [
+      690,
+      1180,
+      280,
+      640
+     ],
+     "w": 215,
+     "pos": [
+      990,
+      250
+     ],
+     "feather": 20,
+     "mask": "rect",
+     "blend": "screen",
+     "black": 70
+    }
+   ],
+   "haze": {
+    "center": [
+     0.5,
+     0.35
+    ],
+    "radius": 0.38,
+    "color": "#FF9A3C",
+    "alpha": 0.65
+   },
+   "moths": {
+    "rows": [
+     [
+      150,
+      950,
+      1230,
+      5
+     ],
+     [
+      200,
+      980,
+      1200,
+      4
+     ]
+    ],
+    "size": 20,
+    "color": "#0F1428"
+   }
+  },
+  "review": {
+   "kind": "review",
+   "from": "launch",
+   "out": "/home/claude/trailer-out/StringTheory_LaunchTrailer_REVIEW_540p.mp4",
+   "width": 960,
+   "vbitrate": "1200k",
+   "label": "REVIEW String Theory launch trailer"
+  }
+ }
+}
