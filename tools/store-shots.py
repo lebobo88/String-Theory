@@ -6,8 +6,8 @@
 
 Sets (CSS size x device scale = pixels written, in store/screenshots/<set>/):
   phone      405x720  x 2.667 = 1080x1920  (9:16)
-  tablet7    600x960  x 2     = 1200x1920
-  tablet10   800x1280 x 2     = 1600x2560
+  tablet7    720x1280 x 1.5   = 1080x1920  (9:16, as Play's tablet rule asks)
+  tablet10   900x1600 x 1.6   = 1440x2560  (9:16)
   tablet169  1280x720 x 2     = 2560x1440  (16:9 landscape: Play's tablet rule asks for 16:9 or 9:16, so this is the safe tablet set)
   phoneland  889x500  x 2.16  = 1920x1080  (16:9 landscape phone; 500 CSS px tall is the sideways phone layout)
 Moments: title, flight (a formation), boss (a boss with its film still), hideout (the Weapons tab), find (the find choice),
@@ -25,8 +25,8 @@ OUT = os.path.join(ROOT, 'store', 'screenshots')
 PORT = int(os.environ.get('STORE_PORT', '8872'))
 SETS = {  # name: (css w, css h, scale, moments)
     'phone': (405, 720, 2 + 2 / 3, ['title', 'flight', 'boss', 'hideout', 'find', 'sampler', 'victory']),
-    'tablet7': (600, 960, 2, ['title', 'flight', 'boss', 'hideout', 'victory']),
-    'tablet10': (800, 1280, 2, ['title', 'flight', 'boss', 'hideout', 'victory']),
+    'tablet7': (720, 1280, 1.5, ['title', 'flight', 'boss', 'hideout', 'victory']),
+    'tablet10': (900, 1600, 1.6, ['title', 'flight', 'boss', 'hideout', 'victory']),
     'tablet169': (1280, 720, 2, ['title', 'flight', 'boss', 'hideout', 'victory']),
     'phoneland': (889, 500, 2.16, ['title', 'flight', 'boss', 'hideout']),
 }
