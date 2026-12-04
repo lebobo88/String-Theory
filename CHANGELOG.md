@@ -18,6 +18,5 @@ What is in the game:
 - **Three difficulty settings.** Normal, then Hard and Nightmare once you finish a run. A dial raises how tough the moths and bosses are.
 - **Three save slots**, a records screen, and a run that saves at the start of every wave, so you can close the game and carry on.
 - **Made for phones and tablets.** Touch steering by drag or follow, auto-fire, a left-handed layout, large text, colour-blind-safe shots, vibration you can turn off, and graphics that adjust to your device.
-- **Music and sound** made with ElevenLabs.
 - **Plays offline and collects nothing.** Your progress stays on your device. There are no accounts, no ads and no purchases.
 - **Settings has an About section** with the version, credits and licences.

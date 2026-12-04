@@ -12,7 +12,7 @@ ol,ul{padding-left:22px}li{margin:7px 0}code{font-size:14px;background:var(--pap
 </style></head><body><main>
 <p class="k">String Theory 1.0.0 · Google Play · December 2026</p>
 <h1>Release plan</h1>
-<p class="sub">The game and the repo are ready. What's left is yours: an account, a key, three choices and a test period.</p>
+<p class="sub">The game and the repo are ready, and the developer account is open. What's left is yours: a key, two choices and a test period.</p>
 <div class="note">Step-by-step commands are in <code>tools/release/README.md</code>. Store text and images are in <code>store/</code>. Play's rules, with sources, were checked on 4 December 2026.</div>
 
 <h2>Already done</h2>
@@ -20,23 +20,22 @@ ol,ul{padding-left:22px}li{margin:7px 0}code{font-size:14px;background:var(--pap
 <dt>Android</dt><dd>Targets Android 16 (API 36), which Play has required since 31 August 2026. Minimum Android 7. No native libraries, so the 16 KB page rule and the 64-bit rule are already met. It is marked as a game, so phones keep portrait and tablets can turn. It handles the new back gesture and edge-to-edge screens. The CI build compiles with every change.</dd>
 <dt>Release build</dt><dd>Pushing a <code>v1.0.0</code> tag builds a signed app bundle (.aab) and leaves it as a download on the workflow run. It is never pushed to a branch. The version is set once, in <code>package.json</code>, and the version code is the build's run number, so it always goes up.</dd>
 <dt>Data</dt><dd>The game makes no network requests and collects nothing. Progress stays on the phone and comes back through Android backup on a new phone.</dd>
-<dt>In the game</dt><dd>About in Settings shows the version, credits, licences and the privacy statement. Game audio pauses for calls and other apps. There is a themed icon for Android 13 and up.</dd>
+<dt>In the game</dt><dd>About in Settings shows the version, the credit "Developed by RLM Cloud", licences and the privacy statement. Game audio pauses for calls and other apps. There is a themed icon for Android 13 and up.</dd>
 <dt>Store listing</dt><dd>The listing text, a 512 px icon and a 1024×500 feature graphic are done. Screenshots: 7 for phones, plus 7-inch and 10-inch tablet sets at 9:16 and a landscape tablet set. Also done: the content-rating answers and a privacy policy page.</dd>
-<dt>Rights</dt><dd>Fonts are OFL and three.js is MIT, both credited in the game. The audio was made on an ElevenLabs Creator plan, which covers commercial use.</dd>
+<dt>Rights</dt><dd>Fonts are OFL and three.js is MIT, both credited in the game. The sound and music are licensed for commercial use.</dd>
 <dt>Docs</dt><dd>The README, design doc and living docs are current, the finished working notes are archived, and the changelog starts at 1.0.0.</dd>
 </dl>
 
-<h2>Three choices, with my recommendation</h2>
+<h2>Choices, with my recommendation</h2>
 <dl>
-<dt>Account type</dt><dd><b>An organization account under Rob Lee Media, if the business is registered.</b> It needs a D-U-N-S number (free, takes days to weeks) and the business website, and it skips the 12-tester, 14-day closed test. A personal account is quicker to open but adds that test, about three weeks or more before you can apply for production.</dd>
+<dt>Account</dt><dd><b>Open (done).</b> If it is a personal account created after November 2023, plan for the closed test: at least 12 testers for 14 days in a row before you can apply for production. An organization account skips it.</dd>
 <dt>Price</dt><dd><b>Paid, at a modest price.</b> The choice is one-way: a paid game can later be made free, but a free game can never become paid without a new listing. The game has no ads or in-game purchases, so paid is the only way it earns. Paid needs a payments profile and tax details in Play Console. If reach matters more to you than revenue, go free. Just know that free is permanent.</dd>
 <dt>Audience</dt><dd><b>13 and over.</b> The game is fine for children, but listing anyone under 13 brings in Play's Families policy and its extra requirements. Pick 13+, and don't aim the listing at children. The rating questionnaire should come out at about E or E10+ (cartoon violence against insects).</dd>
 </dl>
 
 <h2>Your steps, in order</h2>
 <ol>
-<li><b>Open the developer account</b> ($25, once). For a personal account, also verify an Android phone through the Play Console app.</li>
-<li><b>Host the privacy policy.</b> Put your contact email in place of <code>CONTACT_EMAIL</code> in <code>store/privacy.html</code>. Host it at a public https address: the Rob Lee Media site, or GitHub Pages. Send me the address and I'll set it in the game.</li>
+<li><b>Host the privacy policy.</b> Put your contact email in place of <code>CONTACT_EMAIL</code> in <code>store/privacy.html</code>. Host it at a public https address: your own site, or GitHub Pages. Send me the address and I'll set it in the game.</li>
 <li><b>Make the upload key</b> with the one <code>keytool</code> command in <code>tools/release/README.md</code>. Add the four <code>UPLOAD_*</code> secrets in GitHub. Keep the keystore file and its password somewhere safe; Play App Signing holds the real signing key.</li>
 <li><b>Create the app in Play Console:</b> String Theory, game, free or paid. Then fill in App content from <code>store/content-rating.md</code>:
  <ul>

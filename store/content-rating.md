@@ -39,6 +39,6 @@ No data collected. No data shared. No account. Nothing to delete. Data is encryp
 
 ## Licences and rights (for the record)
 
-- Sound and music: generated with ElevenLabs on a Creator plan, which licenses them for commercial use (confirmed by the owner). Credited in the game under Settings, About: "Sound and music made with ElevenLabs".
+- Sound and music: licensed for commercial use (see tools/release/README.md).
 - Typefaces: Atkinson Hyperlegible Next, Atkinson Hyperlegible Mono and Jacquard 24, all under the SIL Open Font License 1.1. Full text ships in the game (`fonts/OFL-*.txt`) and is readable in Settings, About, Licences.
 - three.js: MIT License (`vendor/THREE-LICENSE`), shipped and readable in the same place.

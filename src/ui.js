@@ -928,7 +928,7 @@
         <h1>Run complete</h1><p class="fsub">All eight stages cleared. Every boss defeated.</p>
         <div class="fscore"><span class="lab">Final score${mode !== 'normal' && s.mode ? ' · ' + esc(s.mode.name) : ''}</span><b class="score">${num(s.stitches !== undefined ? s.stitches : res.stitches)}</b>${s.newBest ? '<em>A new best</em>' : ''}</div>
         ${this.rowsHtml(rows)}
-        <dl class="credits" aria-label="Credits"><div><dt>Design and direction</dt><dd>Rob Lee</dd></div><div><dt>Built with</dt><dd>Claude</dd></div><div><dt>Music and sound</dt><dd>made with ElevenLabs</dd></div></dl>
+        <dl class="credits" aria-label="Credits"><div><dt>Developed by</dt><dd>RLM Cloud</dd></div></dl>
         <div class="row"><button class="btn primary" data-act="continue" data-focus>To the hideout</button></div></div>`, 'night veil res', 'victory');
       this.stitchOn();
     }
@@ -976,7 +976,7 @@
     aboutHtml() {
       const v = ST.version || 'dev';
       return `<div class="about"><p class="abname"><b>String Theory</b><span class="mono">Version ${esc(v)}</span></p>
-        <dl class="abcred" aria-label="Credits"><div><dt>Made by</dt><dd>Rob Lee Media</dd></div><div><dt>Design and direction</dt><dd>Rob Lee</dd></div><div><dt>Built with</dt><dd>Claude</dd></div><div><dt>Sound and music</dt><dd>made with ElevenLabs</dd></div></dl>
+        <dl class="abcred" aria-label="Credits"><div><dt>Developed by</dt><dd>RLM Cloud</dd></div></dl>
         <p class="abnote">String Theory collects no data. Your progress stays on this device.</p></div>`
         + `<button class="setrow" data-act="privacy"><span><b>Privacy</b><span>${ST.PRIVACY_URL ? 'Opens the privacy policy in your browser' : 'What String Theory keeps, and where'}</span></span><i class="sw on">${ST.PRIVACY_URL ? 'Open' : 'Read'}</i></button>`
         + `<button class="setrow" data-act="licences"><span><b>Licences</b><span>The typefaces and three.js, with their full text</span></span><i class="sw on">Read</i></button>`;

@@ -153,10 +153,10 @@ The short version: land the change, update `CHANGELOG.md`, run the tests above, 
 
 ## Credits and licences
 
-- Sound and music: everything in `audio/` was generated with ElevenLabs on a Creator plan and is licensed for commercial use. The prompts are in `audio/PROMPTS.md`.
+- Sound and music: everything in `audio/` is licensed for commercial use. The prompts are in `audio/PROMPTS.md`.
 - Typefaces: Atkinson Hyperlegible Next and Mono and Jacquard 24, under the SIL Open Font License (licence texts in `fonts/`).
 - Three.js r170: MIT licence (`vendor/THREE-LICENSE`; also shown in Settings, About, Licences).
-- Made by Rob Lee Media. Settings, About shows the version, credits and licences. Look and vocabulary follow the MENDNIGHT art bible.
+- Developed by RLM Cloud. Settings, About shows the version, credits and licences. Look and vocabulary follow the MENDNIGHT art bible.
 
 ## Names in the code
 

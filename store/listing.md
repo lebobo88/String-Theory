@@ -46,7 +46,7 @@ Steer by dragging, or let the ship follow your finger. Fire automatically or hol
 PLAYS OFFLINE, COLLECTS NOTHING
 String Theory needs no account and no connection. It has no ads and no purchases. It collects no data, and your progress stays on your device. Your three save slots and records are kept for you, and a run in progress is saved at the start of every wave, so you can close the game and carry on later.
 
-Music and sound were made with ElevenLabs. String Theory is made by Rob Lee Media.
+String Theory is developed by RLM Cloud.
 ```
 
 (About 2,800 characters.)
