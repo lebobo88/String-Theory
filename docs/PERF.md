@@ -3,9 +3,11 @@
 Owner: the performance workstream (B2). Code: `src/perf.js` (the frame test, calibration, warm-up), `src/render.js`, `src/fx.js`,
 `src/shaders.js`. Test: `python3 test/perf.py`.
 
+Tier names: the code names are `high`, `medium`, `lite` and `low` (`src/perf.js`); the player sees "Light" for `lite`. Where this file says Light it means `lite`.
+
 ## The frame test (on the phone)
 
-Settings, Graphics, **Test this phone** (`ST.Perf.open()`). It plays the same seeded scene on each graphics tier, with the
+Settings, Display tab, **Test this phone** (`ST.Perf.open()`), under the Graphics, Shadows and Frame rate rows. It plays the same seeded scene on each graphics tier, with the
 player's input ignored, and records the time between every pair of animation frames. On a phone that time is the only honest
 measure: the graphics chip's work shows up there and nowhere else (`gl.finish()` does not wait under ANGLE, and Android has no
 GPU timer). About forty-five seconds a tier, about four minutes in all.
@@ -130,10 +132,7 @@ between steps (interpolation), which the renderer is not built for. **Keep askin
 the graphics chip does a third less work, which keeps the phone cool (a hot Tensor G2 slows down, which looks exactly like
 "worse as the stages go on"). Do not offer 90 Hz on High.
 
-What to change in `android/.../MainActivity.java` (the lead's file): `preferredRefreshRate = 60f` is a hint some phones and
-"Smooth display" ignore. Pick the display mode instead: from `getWindowManager().getDefaultDisplay().getSupportedModes()` take
-the mode with the same physical size whose refresh rate is closest to 60, and set `lp.preferredDisplayModeId` to its id (keep
-`preferredRefreshRate = 60f` too). The frame test prints the refresh it measured, which shows whether it worked.
+Done (2026-12): `android/app/src/main/java/com/robleemedia/stringtheory/MainActivity.java` sets `preferredRefreshRate = 60f` and also picks the display mode at the current resolution whose refresh rate is closest to 60 Hz (`getSupportedModes()`, `preferredDisplayModeId`). The frame test prints the refresh it measured, which shows whether it worked.
 
 ## Results
 

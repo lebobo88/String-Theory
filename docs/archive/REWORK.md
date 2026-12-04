@@ -1,3 +1,5 @@
+> Archived 2026-12-04: the combat and progression rework is merged (release-prep). Paths and branch names below are from when it ran; /tmp/plan2/ research is not in the repo. Strict balance is on. Living docs: docs/BALANCE.md, docs/DEPARTURES.md.
+
 # Combat and progression rework: the contract every agent follows
 
 The approved design is `docs/progression-plan.html`. Read it first and build exactly what it says. Where the plan is silent, make the soundest call in its spirit and record it in `docs/DEPARTURES.md` under your own "## Rework: <your stream>" section, with the reason. Where the plan meets reality (code that makes a part impossible or wrong), investigate the cause, choose a fix grounded in the plan's goals, and record it the same way.

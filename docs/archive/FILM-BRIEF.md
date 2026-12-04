@@ -1,3 +1,5 @@
+> Archived 2026-12-04: working note for a finished stream. Kept for history; the living reference is in docs/README.md.
+
 # Boss film brief
 
 The lead fills in the first block and hands this file to one engineer per boss. Everything else is the same for all eight.

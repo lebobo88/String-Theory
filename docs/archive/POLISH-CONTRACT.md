@@ -1,3 +1,5 @@
+> Archived 2026-12-04: working note for a finished stream. Kept for history; the living reference is in docs/README.md.
+
 # Finishing pass: who owns what
 
 Three streams work at once on files that do not overlap. No git commands; the lead commits. If you need a change in a file you do not own, do not make it: list the exact change in your final report.

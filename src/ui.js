@@ -3,6 +3,11 @@
 (function (ST) {
   'use strict';
   const C = ST.content, PAL = C.PAL, S = ST.shop;
+  /* The release version, from package.json: tools/build.js swaps the token below; run from source it reads "dev". */
+  /* The public address of the privacy policy (store/privacy.html once it is hosted). Set it here, in this one place, before release; see tools/release/README.md.
+     Google Play wants the policy linked inside the app. While this is empty, About > Privacy shows the policy's short text in the game instead. */
+  ST.PRIVACY_URL = '';
+  ST.version = /^\d/.test('__VERSION__') ? '__VERSION__' : 'dev';
   const $ = (sel, root) => (root || document).querySelector(sel);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const num = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
@@ -233,6 +238,9 @@
           if (arg === 'haptics' && st.haptics && c.buzz) c.buzz(20); this.settings(); break; }
         case 'textsize': st.textSize = st.textSize === 'large' ? 'normal' : 'large'; c.saved(); c.applySettings(); this.settings(); break;
         case 'settings': this.settings(); break;
+        case 'licences': this.licences(); break;
+        case 'privacy': this.privacy(); break;
+        case 'lictext': this.licText(arg); break;
         case 'stab': this.setTab = arg; this.settings(); break;
         case 'back': if (c.state === 'paused') this.pause(); else this.menu(); break;
         case 'lview': this.ledgerView = arg; this.ledger(); break;
@@ -273,6 +281,7 @@
         case 'title': case 'fail': return false;
         case 'menu': if (this.newArm) { this.newArm = false; this.menu(); return true; } return false;
         case 'settings': if (c.state === 'paused') this.pause(); else this.menu(); return true;
+        case 'about': if ((this.shown || '').split(':')[1] === 'text') this.licences(); else if ((this.shown || '').split(':')[1] === 'privacy') { this.setTab = 'about'; this.settings(); } else { this.setTab = 'about'; this.settings(); } return true;
         case 'pause': c.resume(); return true;
         case 'how': case 'ledger': c.toTitle(); return true;
         case 'pockets': if (this.unpickArm >= 0) { this.unpickArm = -1; this.pockets(); } else if (c.slot >= 0) c.toTitle(); else this.title(); return true;
@@ -940,13 +949,13 @@
     settings() {
       const st = Object.assign({ liftSlow: true, controls: 'drag', haptics: true, musicVol: 0.6, sfxVol: 0.8, leftHand: false, textSize: 'normal', cbShots: false }, this.p.settings);
       for (const k of ['musicVol', 'sfxVol']) if (typeof st[k] !== 'number') st[k] = k === 'musicVol' ? 0.6 : 0.8;
-      const tab = ['sound', 'controls', 'display'].indexOf(this.setTab) >= 0 ? this.setTab : 'sound';
+      const tab = ['sound', 'controls', 'display', 'about'].indexOf(this.setTab) >= 0 ? this.setTab : 'sound';
       const row = (k, name, note) => `<button class="setrow" data-act="toggle" data-arg="${k}" role="switch" aria-checked="${!!st[k]}"><span><b>${name}</b><span>${note}</span></span><i class="sw ${st[k] ? 'on' : ''}">${st[k] ? 'On' : 'Off'}</i></button>`;
       const cyc = (act, name, note, val) => `<button class="setrow" data-act="${act}"><span><b>${name}</b><span>${note}</span></span><i class="sw on">${val}</i></button>`;
       const slider = (k, name, note) => { const v = Math.round(st[k] * 100);
         return `<label class="setrow slide"><span><b>${name}</b><span>${note}</span></span><output class="mono" data-out="${k}">${v}%</output>
           <input type="range" min="0" max="100" step="5" value="${v}" data-set="${k}" style="--v:${v}%" aria-label="${name}"></label>`; };
-      const body = tab === 'sound'
+      const body = tab === 'about' ? this.aboutHtml() : tab === 'sound'
         ? row('sound', 'Sound', 'Music and effects') + slider('musicVol', 'Music volume', 'Changes as you drag') + slider('sfxVol', 'Effects volume', 'Plays a tap when you let go') + row('haptics', 'Vibration', 'A short buzz when you are hit, dash or fire a special')
         : tab === 'controls'
           ? cyc('ctl', 'Steering', st.controls === 'follow' ? 'The ship flies to your finger' : 'The ship moves as far as your finger moves', st.controls === 'follow' ? 'Follow' : 'Drag')
@@ -957,11 +966,54 @@
             + cyc('gfx', 'Graphics', ({ auto: 'The game picks, and adjusts while you play', low: 'Fastest: no glow, no shadows', lite: 'Glow, no shadows', medium: 'Glow, shadows, lens effects', high: 'Everything, at full sharpness' })[st.graphics || 'auto'], ({ auto: 'Auto', low: 'Low', lite: 'Light', medium: 'Medium', high: 'High' })[st.graphics || 'auto'])
             + row('shadows', 'Shadows', 'Turn off if the game runs slowly') + row('showFps', 'Frame rate readout', 'Frames a second and where the time goes')
             + (ST.Perf && typeof ST.Perf.open === 'function' ? cyc('perf', 'Test this phone', 'Plays a short reel and measures the frame rate', 'Start') : '');   // src/perf.js, when it is in the build
-      const tabs = [['sound', 'Sound'], ['controls', 'Controls'], ['display', 'Display']];
+      const tabs = [['sound', 'Sound'], ['controls', 'Controls'], ['display', 'Display'], ['about', 'About']];
       this.show(`<div class="sheet narrow settings"><div class="shead rhead"><h2>Settings</h2><p class="sub">Saved with your game</p></div>
         <nav class="stabs" aria-label="Settings">${tabs.map(t => `<button class="tabb ${t[0] === tab ? 'on' : ''}" aria-pressed="${t[0] === tab}" data-act="stab" data-arg="${t[0]}"><b>${t[1]}</b></button>`).join('')}</nav>
         <div class="setlist">${body}</div>
         <div class="row sfoot"><button class="btn primary" data-act="back" data-focus>Back</button></div></div>`, 'paper' + (this.ctl.state === 'paused' ? ' veil' : ''), 'settings:' + tab);
+    }
+    /* About tab (Settings): the name and version, who made it, credits, the privacy line, and a way in to the licences. Kept short so it fits a phone. */
+    aboutHtml() {
+      const v = ST.version || 'dev';
+      return `<div class="about"><p class="abname"><b>String Theory</b><span class="mono">Version ${esc(v)}</span></p>
+        <dl class="abcred" aria-label="Credits"><div><dt>Made by</dt><dd>Rob Lee Media</dd></div><div><dt>Design and direction</dt><dd>Rob Lee</dd></div><div><dt>Built with</dt><dd>Claude</dd></div><div><dt>Sound and music</dt><dd>made with ElevenLabs</dd></div></dl>
+        <p class="abnote">String Theory collects no data. Your progress stays on this device.</p></div>`
+        + `<button class="setrow" data-act="privacy"><span><b>Privacy</b><span>${ST.PRIVACY_URL ? 'Opens the privacy policy in your browser' : 'What String Theory keeps, and where'}</span></span><i class="sw on">${ST.PRIVACY_URL ? 'Open' : 'Read'}</i></button>`
+        + `<button class="setrow" data-act="licences"><span><b>Licences</b><span>The typefaces and three.js, with their full text</span></span><i class="sw on">Read</i></button>`;
+    }
+    /* The licences the game ships with. `file` is read from the game's own folder (no network); fonts/ and vendor/ are copied into the build. */
+    static get LICENCES() {
+      return [['atkinson-next', 'Atkinson Hyperlegible Next', 'Typeface, SIL Open Font License 1.1', 'fonts/OFL-atkinson-hyperlegible-next.txt'],
+        ['atkinson-mono', 'Atkinson Hyperlegible Mono', 'Typeface, SIL Open Font License 1.1', 'fonts/OFL-atkinson-hyperlegible-mono.txt'],
+        ['jacquard', 'Jacquard 24', 'Typeface, SIL Open Font License 1.1', 'fonts/OFL-jacquard-24.txt'],
+        ['three', 'three.js', 'Graphics library, MIT License', 'vendor/THREE-LICENSE']];
+    }
+    licences() {
+      const L = UI.LICENCES;
+      this.show(`<div class="sheet narrow settings"><div class="shead rhead"><h2>Licences</h2><p class="sub">The game's own typefaces and graphics library</p></div>
+        <div class="setlist">${L.map(l => `<button class="setrow" data-act="lictext" data-arg="${l[0]}"><span><b>${esc(l[1])}</b><span>${esc(l[2])}</span></span><i class="sw on">Read</i></button>`).join('')}</div>
+        <div class="row sfoot"><button class="btn primary" data-act="back" data-focus>Back</button></div></div>`, 'paper' + (this.ctl.state === 'paused' ? ' veil' : ''), 'about:licences');
+    }
+    /* Privacy: the policy's address when there is one (Capacitor hands it to the phone's browser), otherwise the same facts in the game. */
+    privacy() {
+      if (ST.PRIVACY_URL) { window.open(ST.PRIVACY_URL, '_blank', 'noopener'); return; }
+      this.show(`<div class="sheet narrow settings lic"><div class="shead rhead"><h2>Privacy</h2><p class="sub">String Theory collects no data</p></div>
+        <div class="lictext privtext" tabindex="0" aria-label="Privacy"><p>String Theory collects no data. Your progress stays on this device.</p>
+        <p>The game works offline. It has no accounts, no ads and no purchases, and it sends nothing anywhere.</p>
+        <p>Your saves and settings are kept on the device. If Android backup is on for your phone, Android may keep a copy of them in your own Google account so they come back on a new phone.</p>
+        <p>The game uses vibration for a short buzz when you are hit. You can turn it off in Settings.</p></div>
+        <div class="row sfoot"><button class="btn primary" data-act="back" data-focus>Back</button></div></div>`, 'paper' + (this.ctl.state === 'paused' ? ' veil' : ''), 'about:privacy');
+    }
+    /* One licence's full text, read from the game's own files. */
+    licText(id) {
+      const l = UI.LICENCES.find(x => x[0] === id); if (!l) return;
+      this.show(`<div class="sheet narrow settings lic"><div class="shead rhead"><h2>${esc(l[1])}</h2><p class="sub">${esc(l[2])}</p></div>
+        <pre class="lictext" tabindex="0" aria-label="Licence text">Loading</pre>
+        <div class="row sfoot"><button class="btn primary" data-act="back" data-focus>Back</button></div></div>`, 'paper' + (this.ctl.state === 'paused' ? ' veil' : ''), 'about:text:' + id);
+      const pre = this.el.overlay.querySelector('.lictext');
+      fetch(l[3]).then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+        .then(t => { if (pre && pre.isConnected) pre.textContent = t.trim(); })
+        .catch(() => { if (pre && pre.isConnected) pre.textContent = 'The text could not be opened here. It is kept in the game files as ' + l[3] + '.'; });
     }
     /* A volume thread moved: live while dragging, saved when let go. */
     slide(t, done) {

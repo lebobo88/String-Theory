@@ -5,9 +5,8 @@
      node test/balance.js                   everything (about 2 to 3 minutes)
      node test/balance.js --report          print only, never fail
      node test/balance.js --only weapons    one part: weapons | bosses | uptime | specials | bomb   (comma-separated list works)
-
-   It exits 0 while strict is off (BALANCE_STRICT unset and no file test/balance.strict), so today's failures are expected; once
-   strict is on, any check outside its band exits 1. Harness faults (a bot throwing, a fight that errors) exit 2 in either mode.
+   It exits 0 only while strict is off (BALANCE_STRICT unset and no file test/balance.strict);
+   strict is on now (the file exists), so any check outside its band exits 1. Harness faults (a bot throwing, a fight that errors) exit 2 in either mode.
    Everything is read from content at run time: weapons from C.THREADS (any number of levels and forks), ships from C.NEEDLES,
    bosses from C.PANELS. The sim is deterministic (fixed seeds), so two runs print the same numbers.
 
@@ -323,7 +322,7 @@ function partBomb() {
   bands.check('bomb', 'new bullets in the next 0.5 s (worst wave)', Math.max(...W.concat(FW).map(w => w.fresh)), null, bm.freshMax, 'bullets' + (FW.length ? ' (incl. a firefly wave: dying fireflies must not throw a ring)' : ' (no firefly wave found)'));
   bands.check('bomb', 'boss damage (median)', K.median(B.map(b => b.dmg)), bm.bossFrac[0], bm.bossFrac[1], 'share of boss health', 'pct');
   bands.check('bomb', 'boss fray gained (median)', K.median(B.map(b => b.fray)), bm.frayMin, null, 'of the meter', 'pct');
-  bands.flag('bomb', 'held stock exists (bombMax >= ' + bm.stockMin + ')', stock && K.newSim(K.fullProfile('running'), 1).player.bombMax >= bm.stockMin, 'REWORK.md: sim.player.bombs / bombMax');
+  bands.flag('bomb', 'held stock exists (bombMax >= ' + bm.stockMin + ')', stock && K.newSim(K.fullProfile('running'), 1).player.bombMax >= bm.stockMin, 'docs/archive/REWORK.md: sim.player.bombs / bombMax');
 }
 
 // =============================================================================================================================

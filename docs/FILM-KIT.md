@@ -281,7 +281,7 @@ By hand: `k.cue(t, name, { gain, rate })` and `k.buzz(t, pattern)` (in `setup`, 
 
 ## 14. Budget
 
-The game is frozen during a film, so the film has the frame to itself, but the frame is still 16 ms on a Pixel 7. What each tier gets (`k.tier`; a Pixel 7 starts on **lite**):
+The game is frozen during a film, so the film has the frame to itself, but the frame is still 16 ms on a Pixel 7. What each tier gets (`k.tier`; the tier is whatever the phone's frame test settled on, or the player picked in Settings, Display: first launch calibrates from High down until a tier holds, see PERF.md):
 
 | | high | medium | lite | low |
 |---|---|---|---|---|

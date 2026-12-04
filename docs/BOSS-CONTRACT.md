@@ -1,6 +1,6 @@
 # Boss build contract
 
-Shared rules for the boss rebuild. Read `src/bosses.js` first: its header comment is the script API. The design for every boss and entrance is in `docs/boss-plan.html` (sections 2 to 4).
+Shared rules for the boss rebuild. Read `src/bosses.js` first: its header comment is the script API. The design for every boss and entrance is in `docs/archive/boss-plan.html` (sections 2 to 4).
 
 ## Who owns which files
 
@@ -66,6 +66,8 @@ Boss fields the drawing stream reads: `b.pose` (free string, document the values
 
 ## Fight length targets
 
+**Superseded.** The current targets are in `docs/BALANCE.md` (Bands): expected build 45 to 70 s for bosses 1 to 4, 70 to 100 s for bosses 5 to 7, 110 to 140 s for the Moth King; fully upgraded build 25 to 40, 40 to 60 and 65 to 85 s; each phase 20 to 40 s. They are measured by `node test/balance.js` (the `bosses` part) and enforced in strict mode, and boss health scales with the Fray dial, not with player upgrades (DEPARTURES.md, "Rework: bosses"). Do not set `def.hp` from the table below. It is kept as the original contract.
+
 Measured with `tools/bossbot.js` (level III Double + Single, mid upgrades), god mode, with a strategy that plays the mechanic properly:
 
 | Boss | Seconds |
@@ -75,7 +77,7 @@ Measured with `tools/bossbot.js` (level III Double + Single, mid upgrades), god 
 | Unraveller, Beetle, Empress | 90 to 130 |
 | King | 150 to 200 |
 
-A strategy that ignores the mechanic and only shoots should take at least twice as long but still finish inside 420 seconds. Set `def.hp` to hit these.
+A strategy that ignores the mechanic and only shoots should take at least twice as long but still finish inside 420 seconds. Set `def.hp` to hit these (superseded: see BALANCE.md).
 
 ## Tests each boss stream writes
 

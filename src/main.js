@@ -431,7 +431,7 @@
       try { if (a.stop) a.stop(); else if (a.pause) a.pause(); } catch (e) { /* already ended */ }
     }
     sfx(name, gain, rate) {
-      const st = this.profile.settings; if (!st.sound) return;
+      const st = this.profile.settings; if (!st.sound || this.soundHeld) return;
       const v = (st.sfxVol === undefined ? 0.8 : st.sfxVol) / 0.8; if (v <= 0) return;
       const def = AUDIO.sfx[name]; let k = name;
       if (!audio.ok[k] && def && def[3]) k = def[3];
@@ -462,6 +462,7 @@
     buzz(pattern) { const ua = navigator.userActivation; if (ua && !ua.hasBeenActive) return;   // before the first tap the browser refuses (and logs it)
       if (this.profile.settings.haptics !== false && navigator.vibrate) { try { navigator.vibrate(pattern); } catch (e) { /* not allowed here */ } } }
     music() {   // pick the track for where the player is
+      if (this.soundHeld) return;
       const s = this.sim, st = this.state;
       const boss = s && s.boss ? (s.panel >= 7 ? 'final' : s.panel >= 4 ? 'boss2' : 'boss') : null;
       const t = !this.profile.settings.sound ? null : (st === 'flight' || st === 'paused' || st === 'tally') && s ? (boss || (s.sampler ? 'bonus' : 'flight')) : (st === 'hem' || st === 'route' || st === 'finds') ? 'hideout' : 'menu';
@@ -543,7 +544,7 @@
 
     // ---------- input ----------
     bind() {
-      const wake = () => { if (!ac) { try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { ac = null; } } else if (ac.state === 'suspended') ac.resume(); decodeAudio(); };
+      const wake = () => { if (!ac) { try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { ac = null; } } else if (ac.state === 'suspended' && !this.soundHeld) ac.resume(); decodeAudio(); };
       window.addEventListener('keydown', e => {
         wake();
         if (this.state !== 'flight' && this.state !== 'paused') return;
@@ -621,10 +622,26 @@
       for (const k in audio.pool) for (const a of audio.pool[k]) { try { a.pause(); } catch (e) { /* never played */ } }
       if (ac && ac.state === 'running' && ac.suspend) ac.suspend();
     }
+    /* Sound only. Another app took the audio for a moment (an assistant, a navigation prompt, an alarm; MainActivity asks Android for audio focus):
+       the music and effects stop and play carries on, since a spoken prompt is no reason to drop a flight. They return when Android gives the audio back.
+       (sleep() is for the screen going away: it also stops play.) */
+    soundHold(on) {
+      on = !!on; if (on === !!this.soundHeld) return; this.soundHeld = on;
+      if (on) {
+        for (const m of [audio.cur, audio.old]) if (m && !m.paused) { m.pause(); m._held = true; }
+        for (const k in audio.pool) for (const a of audio.pool[k]) { try { a.pause(); } catch (e) { /* never played */ } }
+        if (ac && ac.state === 'running' && ac.suspend) ac.suspend();
+      } else if (this.asleep) {   // the screen is off as well: wake() brings the music back
+        for (const m of [audio.cur, audio.old]) if (m && m._held) { m._held = false; m._slept = true; }
+      } else {
+        if (ac && ac.state === 'suspended') ac.resume();
+        for (const m of [audio.cur, audio.old]) if (m && m._held) { m._held = false; const p = m.play(); if (p && p.catch) p.catch(() => { /* needs a tap */ }); }
+      }
+    }
     wake() {
       if (!this.asleep) return; this.asleep = false; this.last = 0;
-      if (ac && ac.state === 'suspended') ac.resume();
-      for (const m of [audio.cur, audio.old]) if (m && m._slept) { m._slept = false; const p = m.play(); if (p && p.catch) p.catch(() => { /* needs a tap */ }); }
+      if (ac && ac.state === 'suspended' && !this.soundHeld) ac.resume();
+      for (const m of [audio.cur, audio.old]) if (m && m._slept && !this.soundHeld) { m._slept = false; const p = m.play(); if (p && p.catch) p.catch(() => { /* needs a tap */ }); }
       requestAnimationFrame(t => this.loop(t));
     }
     loop(ts) {

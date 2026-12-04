@@ -1,5 +1,18 @@
 apply plugin: 'com.android.application'
 
+// ---- Version: one source of truth ----
+// versionName is "version" in the repo's package.json (../../package.json from here).
+// versionCode must go up with every upload to Play. In CI it is the workflow's run number (GITHUB_RUN_NUMBER, which only ever
+// increases); -PversionCode=N overrides it; a local build falls back to 1 (local builds are never uploaded).
+def stPackage = new groovy.json.JsonSlurper().parse(file('../../package.json'))
+def stVersionName = stPackage.version.toString()
+def stVersionCode = (project.findProperty('versionCode') ?: System.getenv('GITHUB_RUN_NUMBER') ?: '1').toString().toInteger()
+
+// ---- Release signing: the upload key, read from the environment (CI sets these from GitHub secrets; see tools/release/README.md) ----
+// With none of them set (local and debug builds) the release type is left unsigned and nothing here is touched.
+def stKeystoreFile = System.getenv('UPLOAD_KEYSTORE_FILE')
+def stSigned = stKeystoreFile && System.getenv('UPLOAD_KEYSTORE_PASSWORD') && System.getenv('UPLOAD_KEY_ALIAS') && System.getenv('UPLOAD_KEY_PASSWORD')
+
 android {
     namespace = "com.robleemedia.stringtheory"
     compileSdk = rootProject.ext.compileSdkVersion
@@ -7,8 +20,8 @@ android {
         applicationId "com.robleemedia.stringtheory"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
-        versionName "1.0"
+        versionCode stVersionCode
+        versionName stVersionName
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -16,8 +29,19 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    signingConfigs {
+        if (stSigned) {
+            release {
+                storeFile file(stKeystoreFile)
+                storePassword System.getenv('UPLOAD_KEYSTORE_PASSWORD')
+                keyAlias System.getenv('UPLOAD_KEY_ALIAS')
+                keyPassword System.getenv('UPLOAD_KEY_PASSWORD')
+            }
+        }
+    }
     buildTypes {
         release {
+            if (stSigned) signingConfig signingConfigs.release
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
