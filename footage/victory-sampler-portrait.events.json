@@ -1,0 +1,43 @@
+{
+ "shot": "victory-sampler-portrait",
+ "resolution": "1080x1920",
+ "fps": 60,
+ "frames": 360,
+ "duration_s": 6.0,
+ "hud": false,
+ "start": "victory",
+ "wall_seconds": 326.3,
+ "setup_seconds": 13.7,
+ "seconds_per_frame": 0.868,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {
+  "lead": [
+   {
+    "step": {
+     "seconds": 1.0,
+     "skipFilm": true
+    },
+    "frames": 60,
+    "wall": 0.8
+   }
+  ]
+ },
+ "films": [],
+ "scripted": [],
+ "sounds": [],
+ "sim_events": [],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 360,
+  "sim_steps": 0,
+  "bad_sim": 0,
+  "film_frames": 0,
+  "film_bad": 0,
+  "film_held": 0,
+  "film_exact": 0,
+  "film_eased": 0,
+  "min_frame_diff": 0.095,
+  "mean_frame_diff": 0.101
+ }
+}

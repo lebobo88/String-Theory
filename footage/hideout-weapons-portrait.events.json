@@ -1,0 +1,62 @@
+{
+ "shot": "hideout-weapons-portrait",
+ "resolution": "1080x1920",
+ "fps": 60,
+ "frames": 420,
+ "duration_s": 7.0,
+ "hud": false,
+ "start": "hideout",
+ "wall_seconds": 227.3,
+ "setup_seconds": 8.8,
+ "seconds_per_frame": 0.52,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {},
+ "films": [],
+ "scripted": [
+  {
+   "t": 2,
+   "action": "ui",
+   "arg": [
+    "pick",
+    "chain"
+   ]
+  },
+  {
+   "t": 4,
+   "action": "ui",
+   "arg": [
+    "pick",
+    "herringbone"
+   ]
+  }
+ ],
+ "sounds": [
+  {
+   "t": 2,
+   "name": "ui_tap",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 4,
+   "name": "ui_tap",
+   "gain": 1,
+   "rate": 1
+  }
+ ],
+ "sim_events": [],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 420,
+  "sim_steps": 0,
+  "bad_sim": 0,
+  "film_frames": 0,
+  "film_bad": 0,
+  "film_held": 0,
+  "film_exact": 0,
+  "film_eased": 0,
+  "min_frame_diff": 0.002,
+  "mean_frame_diff": 0.447
+ }
+}

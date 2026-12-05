@@ -1,0 +1,91 @@
+{
+ "shot": "title-film",
+ "resolution": "1920x1080",
+ "fps": 60,
+ "frames": 532,
+ "duration_s": 8.8667,
+ "hud": false,
+ "start": "title",
+ "wall_seconds": 406.0,
+ "setup_seconds": 5.0,
+ "seconds_per_frame": 0.754,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {
+  "title": true
+ },
+ "films": [
+  {
+   "id": "title",
+   "kind": "entrance",
+   "start": 0,
+   "len": 6.45,
+   "end": 6.867
+  }
+ ],
+ "scripted": [],
+ "sounds": [
+  {
+   "t": 0,
+   "name": "title_sting",
+   "gain": 0.95,
+   "rate": 1
+  },
+  {
+   "t": 0.05,
+   "name": "title_glint",
+   "gain": 0.5,
+   "rate": 1
+  },
+  {
+   "t": 0.617,
+   "name": "title_thread",
+   "gain": 0.7,
+   "rate": 1
+  },
+  {
+   "t": 1.7,
+   "name": "title_pierce",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 1.85,
+   "name": "title_sew",
+   "gain": 0.7,
+   "rate": 1
+  },
+  {
+   "t": 4.083,
+   "name": "title_pull",
+   "gain": 0.8,
+   "rate": 1
+  },
+  {
+   "t": 5.05,
+   "name": "title_snap",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 5.117,
+   "name": "title_settle",
+   "gain": 0.45,
+   "rate": 1
+  }
+ ],
+ "sim_events": [],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 532,
+  "sim_steps": 0,
+  "bad_sim": 0,
+  "film_frames": 412,
+  "film_bad": 0,
+  "film_held": 0,
+  "film_exact": 367,
+  "film_eased": 44,
+  "min_frame_diff": 0.075,
+  "mean_frame_diff": 4.572
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "shot": "ending-film",
+ "resolution": "1920x1080",
+ "fps": 60,
+ "frames": 1019,
+ "duration_s": 16.9833,
+ "hud": false,
+ "start": "victory",
+ "wall_seconds": 1047.5,
+ "setup_seconds": 7.5,
+ "seconds_per_frame": 1.021,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {},
+ "films": [
+  {
+   "id": "ending",
+   "kind": "entrance",
+   "start": 0,
+   "len": 13,
+   "end": 12.983
+  }
+ ],
+ "scripted": [],
+ "sounds": [
+  {
+   "t": 0,
+   "name": "ending_morning",
+   "gain": 0.4,
+   "rate": 1
+  },
+  {
+   "t": 0,
+   "name": "ending_sting",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 1.1,
+   "name": "ending_lift",
+   "gain": 0.55,
+   "rate": 1
+  },
+  {
+   "t": 2.283,
+   "name": "ending_sew",
+   "gain": 0.45,
+   "rate": 1
+  },
+  {
+   "t": 2.9,
+   "name": "ending_sew",
+   "gain": 0.45,
+   "rate": 1
+  },
+  {
+   "t": 3.5,
+   "name": "ending_sew",
+   "gain": 0.45,
+   "rate": 1
+  },
+  {
+   "t": 4.083,
+   "name": "ending_sew",
+   "gain": 0.45,
+   "rate": 1
+  },
+  {
+   "t": 4.683,
+   "name": "ending_sew",
+   "gain": 0.45,
+   "rate": 1
+  },
+  {
+   "t": 5.3,
+   "name": "ending_sew",
+   "gain": 0.45,
+   "rate": 1
+  },
+  {
+   "t": 5.9,
+   "name": "ending_sew",
+   "gain": 0.45,
+   "rate": 1
+  },
+  {
+   "t": 6.567,
+   "name": "ending_last",
+   "gain": 0.55,
+   "rate": 1
+  },
+  {
+   "t": 7.917,
+   "name": "ending_knot",
+   "gain": 0.6,
+   "rate": 1
+  },
+  {
+   "t": 8.983,
+   "name": "ending_letters",
+   "gain": 0.35,
+   "rate": 1
+  },
+  {
+   "t": 10.1,
+   "name": "ending_letters",
+   "gain": 0.35,
+   "rate": 1
+  },
+  {
+   "t": 11.383,
+   "name": "ending_gold",
+   "gain": 0.5,
+   "rate": 1
+  }
+ ],
+ "sim_events": [],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 1019,
+  "sim_steps": 0,
+  "bad_sim": 0,
+  "film_frames": 779,
+  "film_bad": 0,
+  "film_held": 0,
+  "film_exact": 778,
+  "film_eased": 0,
+  "min_frame_diff": 0.101,
+  "mean_frame_diff": 1.725
+ }
+}
