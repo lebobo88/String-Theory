@@ -7,17 +7,17 @@
  ],
  "style": "base",
  "dirs": {
-  "fonts": "/home/claude/trailer-out/work/fonts",
-  "gfx_out": "/home/claude/trailer-out/work/gfx",
-  "renders": "/home/claude/trailer-out/work/renders",
-  "tmp": "/home/claude/trailer-out/work/tmp",
-  "qc": "/home/claude/trailer-out/qc"
+  "fonts": "fonts",
+  "gfx_out": "build/work/gfx",
+  "renders": "build/work/renders",
+  "tmp": "build/work/tmp",
+  "qc": "build/qc"
  },
  "brand": {
   "pack": "string-theory"
  },
  "footage": {
-  "dir": "/home/claude/trailer-footage",
+  "dir": "footage",
   "audio_dir": "../audio",
   "sounds": {
    "fire_backstitch": "fire_double",
@@ -70,7 +70,7 @@
   "launch": {
    "length": "end",
    "bpm": 140,
-   "out": "/home/claude/trailer-out/work/score/launch.wav",
+   "out": "build/work/score/launch.wav",
    "source": "composed: /tmp/trailer-music/launch_a.mp3 (copied to work/music); cue times are its measured attacks (10 ms RMS rise)",
    "cues": {
     "cold": 0.29,
@@ -117,7 +117,7 @@
     {
      "id": "score",
      "role": "music",
-     "file": "/home/claude/trailer-out/work/music/launch_a.mp3",
+     "file": "music/launch_a.mp3",
      "in": 0.0,
      "out": 81.84,
      "at": 0.0,
@@ -234,7 +234,7 @@
   "loop": {
    "length": "end",
    "bpm": 160,
-   "out": "/home/claude/trailer-out/work/score/loop.wav",
+   "out": "build/work/score/loop.wav",
    "source": "composed: loop_a.mp3, cut at bar 16 (24.0 s) so the loop point is a downbeat",
    "cues": {
     "hook": 0.0,
@@ -262,7 +262,7 @@
     {
      "id": "score",
      "role": "music",
-     "file": "/home/claude/trailer-out/work/music/loop_a.mp3",
+     "file": "music/loop_a.mp3",
      "in": 0.0,
      "out": 24.0,
      "at": 0.0,
@@ -2939,7 +2939,7 @@
  "deliverables": {
   "launch": {
    "edit": "launch",
-   "out": "/home/claude/trailer-out/StringTheory_LaunchTrailer_1080p60.mp4",
+   "out": "build/StringTheory_LaunchTrailer_1080p60.mp4",
    "lufs": -14,
    "true_peak": -1.5,
    "crf": 16,
@@ -2970,7 +2970,7 @@
   },
   "play": {
    "edit": "play",
-   "out": "/home/claude/trailer-out/StringTheory_GooglePlay_1080p60.mp4",
+   "out": "build/StringTheory_GooglePlay_1080p60.mp4",
    "lufs": -14,
    "true_peak": -1.5,
    "crf": 16,
@@ -3002,7 +3002,7 @@
   },
   "loop": {
    "edit": "loop",
-   "out": "/home/claude/trailer-out/StringTheory_Loop_9x16_1080x1920.mp4",
+   "out": "build/StringTheory_Loop_9x16_1080x1920.mp4",
    "lufs": -14,
    "true_peak": -1.5,
    "crf": 17,
@@ -3029,7 +3029,7 @@
   },
   "thumb": {
    "kind": "thumbnail",
-   "out": "/home/claude/trailer-out/StringTheory_Thumbnail_1280x720.jpg",
+   "out": "build/StringTheory_Thumbnail_1280x720.jpg",
    "grab": {
     "src": "boss-king-entrance",
     "t": 8.3
@@ -3108,7 +3108,7 @@
   "review": {
    "kind": "review",
    "from": "launch",
-   "out": "/home/claude/trailer-out/StringTheory_LaunchTrailer_REVIEW_540p.mp4",
+   "out": "build/StringTheory_LaunchTrailer_REVIEW_540p.mp4",
    "width": 960,
    "vbitrate": "1200k",
    "label": "REVIEW String Theory launch trailer"
