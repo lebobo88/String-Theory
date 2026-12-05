@@ -1,0 +1,490 @@
+{
+ "shot": "gameplay-stage-2",
+ "resolution": "1920x1080",
+ "fps": 60,
+ "frames": 240,
+ "duration_s": 4.0,
+ "hud": false,
+ "start": "stage",
+ "wall_seconds": 198.5,
+ "setup_seconds": 9.5,
+ "seconds_per_frame": 0.787,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {
+  "stage": {
+   "panel": 1,
+   "row": 0,
+   "boss": null,
+   "film": false
+  },
+  "lead": [
+   {
+    "step": {
+     "until": {
+      "what": "formed"
+     },
+     "max": 45
+    },
+    "frames": 488,
+    "wall": 1.9
+   },
+   {
+    "step": {
+     "seconds": 1.0
+    },
+    "frames": 60,
+    "wall": 0.2
+   }
+  ]
+ },
+ "films": [],
+ "scripted": [],
+ "sounds": [
+  {
+   "t": 0,
+   "name": "charm",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.017,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.067,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.083,
+   "name": "silk",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.117,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.167,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  }
+ ],
+ "sim_events": [
+  {
+   "id": "tack",
+   "name": "Tack Trap",
+   "desc": "Moths you destroy leave a pin behind that shoots for a few seconds.",
+   "up": false,
+   "lv": 1,
+   "t": "charm",
+   "t_sec": 0,
+   "sim": 8.874
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0,
+   "sim": 8.874
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0,
+   "sim": 8.874
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0,
+   "sim": 8.874
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0,
+   "sim": 8.874
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0,
+   "sim": 8.874
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0,
+   "sim": 8.874
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0,
+   "sim": 8.874
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0,
+   "sim": 8.874
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0,
+   "sim": 8.874
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.017,
+   "sim": 8.891
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.017,
+   "sim": 8.891
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.017,
+   "sim": 8.891
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.017,
+   "sim": 8.891
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.017,
+   "sim": 8.891
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.017,
+   "sim": 8.891
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.017,
+   "sim": 8.891
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.017,
+   "sim": 8.891
+  },
+  {
+   "id": "shears",
+   "name": "Pinking Shears",
+   "t": "packet",
+   "t_sec": 0.017,
+   "sim": 8.891
+  },
+  {
+   "v": 3,
+   "t": "dust",
+   "t_sec": 0.017,
+   "sim": 8.891
+  },
+  {
+   "v": 3,
+   "t": "dust",
+   "t_sec": 0.017,
+   "sim": 8.891
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.033,
+   "sim": 8.907
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.033,
+   "sim": 8.907
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.033,
+   "sim": 8.907
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.033,
+   "sim": 8.907
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.033,
+   "sim": 8.907
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.033,
+   "sim": 8.907
+  },
+  {
+   "v": 3,
+   "t": "dust",
+   "t_sec": 0.033,
+   "sim": 8.907
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.033,
+   "sim": 8.907
+  },
+  {
+   "v": 3,
+   "t": "dust",
+   "t_sec": 0.033,
+   "sim": 8.907
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.05,
+   "sim": 8.924
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.05,
+   "sim": 8.924
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.05,
+   "sim": 8.924
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.05,
+   "sim": 8.924
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.05,
+   "sim": 8.924
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.05,
+   "sim": 8.924
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.05,
+   "sim": 8.924
+  },
+  {
+   "v": 3,
+   "t": "dust",
+   "t_sec": 0.05,
+   "sim": 8.924
+  },
+  {
+   "v": 3,
+   "t": "dust",
+   "t_sec": 0.05,
+   "sim": 8.924
+  },
+  {
+   "v": 3,
+   "t": "dust",
+   "t_sec": 0.05,
+   "sim": 8.924
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.067,
+   "sim": 8.941
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.067,
+   "sim": 8.941
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.083,
+   "sim": 8.957
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.083,
+   "sim": 8.957
+  },
+  {
+   "v": 1,
+   "t": "silk",
+   "t_sec": 0.083,
+   "sim": 8.957
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.083,
+   "sim": 8.957
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.083,
+   "sim": 8.957
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.083,
+   "sim": 8.957
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.083,
+   "sim": 8.957
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.1,
+   "sim": 8.974
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.1,
+   "sim": 8.974
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.117,
+   "sim": 8.991
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.117,
+   "sim": 8.991
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.117,
+   "sim": 8.991
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.133,
+   "sim": 9.007
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.133,
+   "sim": 9.007
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.133,
+   "sim": 9.007
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.133,
+   "sim": 9.007
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.15,
+   "sim": 9.024
+  },
+  {
+   "v": 3,
+   "t": "dust",
+   "t_sec": 0.15,
+   "sim": 9.024
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 0.167,
+   "sim": 9.041
+  },
+  {
+   "v": 3,
+   "t": "dust",
+   "t_sec": 0.167,
+   "sim": 9.041
+  },
+  {
+   "kind": "clear",
+   "keeper": false,
+   "last": false,
+   "stitches": 13535,
+   "dust": 254,
+   "silk": 3,
+   "dustAll": 369,
+   "silkAll": 3,
+   "nightSilk": 3,
+   "nightDust": 369,
+   "bestCombo": 55,
+   "offer": false,
+   "t": "stageclear",
+   "t_sec": 0.617,
+   "sim": 9.491
+  }
+ ],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 240,
+  "sim_steps": 37,
+  "bad_sim": 0,
+  "film_frames": 0,
+  "film_bad": 0,
+  "film_held": 0,
+  "film_exact": 0,
+  "film_eased": 0,
+  "min_frame_diff": 0.047,
+  "mean_frame_diff": 0.914
+ }
+}

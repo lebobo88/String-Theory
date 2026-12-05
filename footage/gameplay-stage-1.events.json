@@ -1,0 +1,720 @@
+{
+ "shot": "gameplay-stage-1",
+ "resolution": "1080x1920",
+ "fps": 60,
+ "frames": 240,
+ "duration_s": 4.0,
+ "hud": false,
+ "start": "stage",
+ "wall_seconds": 255.2,
+ "setup_seconds": 9.9,
+ "seconds_per_frame": 1.022,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {
+  "stage": {
+   "panel": 0,
+   "row": 0,
+   "boss": null,
+   "film": false
+  },
+  "lead": [
+   {
+    "step": {
+     "until": {
+      "what": "formed"
+     },
+     "max": 45
+    },
+    "frames": 369,
+    "wall": 0.8
+   },
+   {
+    "step": {
+     "seconds": 1.0
+    },
+    "frames": 60,
+    "wall": 0.2
+   }
+  ]
+ },
+ "films": [],
+ "scripted": [],
+ "sounds": [
+  {
+   "t": 0.033,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.067,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.133,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.981
+  },
+  {
+   "t": 0.133,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.291
+  },
+  {
+   "t": 0.133,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.283,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.024
+  },
+  {
+   "t": 0.283,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.265
+  },
+  {
+   "t": 0.433,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.973
+  },
+  {
+   "t": 0.433,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.325
+  },
+  {
+   "t": 0.45,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.45,
+   "name": "charm",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.5,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.55,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.583,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.971
+  },
+  {
+   "t": 0.583,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.263
+  },
+  {
+   "t": 0.6,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.617,
+   "name": "xstitch",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.617,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.65,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.733,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.003
+  },
+  {
+   "t": 0.733,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.268
+  },
+  {
+   "t": 0.883,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.005
+  },
+  {
+   "t": 0.883,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.319
+  },
+  {
+   "t": 1.017,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.317,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.367,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.417,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.5,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.583,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.633,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.65,
+   "name": "silk",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.683,
+   "name": "charm",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.683,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.733,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.8,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.883,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.883,
+   "name": "charm",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.883,
+   "name": "silk",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.933,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.033,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  }
+ ],
+ "sim_events": [
+  {
+   "x": 1.413,
+   "y": 10.577,
+   "type": "nibbler",
+   "pts": 250,
+   "mult": 2.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 0.033,
+   "sim": 7.108
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.067,
+   "sim": 7.141
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.133,
+   "sim": 7.208
+  },
+  {
+   "id": "tangle",
+   "name": "Slow Motion",
+   "desc": "Enemies and their shots move at half speed.",
+   "up": false,
+   "lv": 1,
+   "t": "charm",
+   "t_sec": 0.45,
+   "sim": 7.525
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.5,
+   "sim": 7.575
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.55,
+   "sim": 7.625
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.6,
+   "sim": 7.675
+  },
+  {
+   "x": 2.771,
+   "y": 7.526,
+   "t": "xstitch",
+   "t_sec": 0.617,
+   "sim": 7.691
+  },
+  {
+   "x": 2.771,
+   "y": 7.526,
+   "type": "nibbler",
+   "pts": 250,
+   "mult": 2.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 0.617,
+   "sim": 7.691
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.65,
+   "sim": 7.725
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 0.65,
+   "sim": 7.725
+  },
+  {
+   "x": 4.028,
+   "y": 12.052,
+   "type": "nibbler",
+   "pts": 125,
+   "mult": 2.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 1.017,
+   "sim": 8.091
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.317,
+   "sim": 8.391
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.317,
+   "sim": 8.391
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.35,
+   "sim": 8.425
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.35,
+   "sim": 8.425
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.367,
+   "sim": 8.441
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.4,
+   "sim": 8.475
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.4,
+   "sim": 8.475
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.417,
+   "sim": 8.491
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.45,
+   "sim": 8.525
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.5,
+   "sim": 8.575
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.5,
+   "sim": 8.575
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.583,
+   "sim": 8.658
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.6,
+   "sim": 8.675
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.633,
+   "sim": 8.708
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.633,
+   "sim": 8.708
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.65,
+   "sim": 8.725
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.65,
+   "sim": 8.725
+  },
+  {
+   "v": 1,
+   "t": "silk",
+   "t_sec": 1.65,
+   "sim": 8.725
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.65,
+   "sim": 8.725
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.65,
+   "sim": 8.725
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.65,
+   "sim": 8.725
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.667,
+   "sim": 8.741
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.667,
+   "sim": 8.741
+  },
+  {
+   "id": "twin",
+   "name": "Twin Ship",
+   "desc": "A second ship flies and fires beside you until it is hit.",
+   "up": false,
+   "lv": 0,
+   "t": "charm",
+   "t_sec": 1.683,
+   "sim": 8.758
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.683,
+   "sim": 8.758
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.7,
+   "sim": 8.775
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.7,
+   "sim": 8.775
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.7,
+   "sim": 8.775
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.717,
+   "sim": 8.791
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.733,
+   "sim": 8.808
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.733,
+   "sim": 8.808
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.75,
+   "sim": 8.825
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.75,
+   "sim": 8.825
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.75,
+   "sim": 8.825
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.8,
+   "sim": 8.875
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.8,
+   "sim": 8.875
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.883,
+   "sim": 8.958
+  },
+  {
+   "id": "tack",
+   "name": "Tack Trap",
+   "desc": "Moths you destroy leave a pin behind that shoots for a few seconds.",
+   "up": false,
+   "lv": 1,
+   "t": "charm",
+   "t_sec": 1.883,
+   "sim": 8.958
+  },
+  {
+   "v": 1,
+   "t": "silk",
+   "t_sec": 1.883,
+   "sim": 8.958
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.883,
+   "sim": 8.958
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.883,
+   "sim": 8.958
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.883,
+   "sim": 8.958
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.9,
+   "sim": 8.975
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.9,
+   "sim": 8.975
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.9,
+   "sim": 8.975
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.933,
+   "sim": 9.008
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.95,
+   "sim": 9.025
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 1.95,
+   "sim": 9.025
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.033,
+   "sim": 9.108
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.05,
+   "sim": 9.125
+  },
+  {
+   "kind": "clear",
+   "keeper": false,
+   "last": false,
+   "stitches": 4345,
+   "dust": 58,
+   "silk": 2,
+   "dustAll": 100,
+   "silkAll": 2,
+   "nightSilk": 2,
+   "nightDust": 100,
+   "bestCombo": 30,
+   "offer": false,
+   "t": "stageclear",
+   "t_sec": 2.633,
+   "sim": 9.708
+  }
+ ],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 240,
+  "sim_steps": 158,
+  "bad_sim": 0,
+  "film_frames": 0,
+  "film_bad": 0,
+  "film_held": 0,
+  "film_exact": 0,
+  "film_eased": 0,
+  "min_frame_diff": 0.124,
+  "mean_frame_diff": 2.427
+ }
+}

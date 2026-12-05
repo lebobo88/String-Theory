@@ -1,0 +1,1904 @@
+{
+ "shot": "gameplay-stage-3",
+ "resolution": "1080x1920",
+ "fps": 60,
+ "frames": 240,
+ "duration_s": 4.0,
+ "hud": false,
+ "start": "stage",
+ "wall_seconds": 301.9,
+ "setup_seconds": 10.9,
+ "seconds_per_frame": 1.213,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {
+  "stage": {
+   "panel": 2,
+   "row": 0,
+   "boss": null,
+   "film": false
+  },
+  "lead": [
+   {
+    "step": {
+     "seconds": 5.0
+    },
+    "frames": 300,
+    "wall": 0.6
+   }
+  ]
+ },
+ "films": [],
+ "scripted": [],
+ "sounds": [
+  {
+   "t": 0.033,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.117,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.993
+  },
+  {
+   "t": 0.117,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.327
+  },
+  {
+   "t": 0.15,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.217,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.267,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.009
+  },
+  {
+   "t": 0.267,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.319
+  },
+  {
+   "t": 0.367,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.4,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.467,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.984
+  },
+  {
+   "t": 0.5,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.284
+  },
+  {
+   "t": 0.65,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.008
+  },
+  {
+   "t": 0.65,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.261
+  },
+  {
+   "t": 0.667,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.7,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.8,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.013
+  },
+  {
+   "t": 0.8,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.297
+  },
+  {
+   "t": 0.917,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.95,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.997
+  },
+  {
+   "t": 0.95,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.32
+  },
+  {
+   "t": 1.033,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.067,
+   "name": "xstitch",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.067,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.1,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.018
+  },
+  {
+   "t": 1.1,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.289
+  },
+  {
+   "t": 1.1,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.133,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.167,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.233,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.25,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.02
+  },
+  {
+   "t": 1.25,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.267
+  },
+  {
+   "t": 1.283,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.433,
+   "name": "sp_ready",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.433,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.45,
+   "name": "sp_sharps",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.483,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.994
+  },
+  {
+   "t": 1.483,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.273
+  },
+  {
+   "t": 1.483,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.517,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.55,
+   "name": "xstitch",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.55,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.633,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.029
+  },
+  {
+   "t": 1.633,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.271
+  },
+  {
+   "t": 1.7,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.733,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.783,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.975
+  },
+  {
+   "t": 1.783,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.315
+  },
+  {
+   "t": 1.917,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.933,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.021
+  },
+  {
+   "t": 1.933,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.271
+  },
+  {
+   "t": 2.017,
+   "name": "charm",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.083,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.98
+  },
+  {
+   "t": 2.083,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.316
+  },
+  {
+   "t": 2.083,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.1,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.1,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.15,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.167,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.183,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.2,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.233,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.977
+  },
+  {
+   "t": 2.233,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.279
+  },
+  {
+   "t": 2.267,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.317,
+   "name": "kill",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.617,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.667,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.717,
+   "name": "charm",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.733,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.8,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.85,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.867,
+   "name": "charm",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.9,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.95,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.017,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.017,
+   "name": "silk",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.067,
+   "name": "sp_ready",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.067,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.067,
+   "name": "recharge",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.167,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.217,
+   "name": "charm",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.217,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.267,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.317,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.317,
+   "name": "charm",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.367,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.367,
+   "name": "charm",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.4,
+   "name": "charm",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.417,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.433,
+   "name": "recharge",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.433,
+   "name": "charm",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.517,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  }
+ ],
+ "sim_events": [
+  {
+   "x": -1.381,
+   "y": 12.161,
+   "type": "casebearer",
+   "pts": 320,
+   "mult": 2,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 0.033,
+   "sim": 4.866
+  },
+  {
+   "x": -1.31,
+   "y": 11.734,
+   "type": "nibbler",
+   "pts": 125,
+   "mult": 2.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 0.15,
+   "sim": 4.983
+  },
+  {
+   "x": -1.727,
+   "y": 15.341,
+   "type": "spinner",
+   "pts": 375,
+   "mult": 2.5,
+   "big": 2,
+   "held": true,
+   "t": "kill",
+   "t_sec": 0.4,
+   "sim": 5.233
+  },
+  {
+   "x": -2.47,
+   "y": 11.126,
+   "type": "wick",
+   "pts": 500,
+   "mult": 2.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 0.7,
+   "sim": 5.441
+  },
+  {
+   "x": -2.759,
+   "y": 11.218,
+   "t": "xstitch",
+   "t_sec": 1.067,
+   "sim": 5.807
+  },
+  {
+   "x": -2.759,
+   "y": 11.218,
+   "type": "nibbler",
+   "pts": 125,
+   "mult": 2.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 1.067,
+   "sim": 5.807
+  },
+  {
+   "x": -3.27,
+   "y": 12.683,
+   "type": "nibbler",
+   "pts": 125,
+   "mult": 2.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 1.067,
+   "sim": 5.807
+  },
+  {
+   "x": -3.041,
+   "y": 13.285,
+   "type": "nibbler",
+   "pts": 125,
+   "mult": 2.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 1.083,
+   "sim": 5.824
+  },
+  {
+   "x": -3.757,
+   "y": 12.434,
+   "type": "wick",
+   "pts": 500,
+   "mult": 2.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 1.133,
+   "sim": 5.874
+  },
+  {
+   "x": -4.149,
+   "y": 6.961,
+   "type": "casebearer",
+   "pts": 400,
+   "mult": 2.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 1.167,
+   "sim": 5.907
+  },
+  {
+   "x": -3.734,
+   "y": 14.237,
+   "type": "casebearer",
+   "pts": 240,
+   "mult": 3,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 1.233,
+   "sim": 5.974
+  },
+  {
+   "x": -3.058,
+   "y": 15.316,
+   "type": "spinner",
+   "pts": 450,
+   "mult": 3,
+   "big": 2,
+   "held": true,
+   "t": "kill",
+   "t_sec": 1.283,
+   "sim": 6.024
+  },
+  {
+   "x": -4.19,
+   "y": 12.133,
+   "type": "nibbler",
+   "pts": 150,
+   "mult": 3,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 1.433,
+   "sim": 6.082
+  },
+  {
+   "id": "sharps",
+   "name": "Tie Off",
+   "x": -4.4,
+   "y": -1.9,
+   "boss": false,
+   "t": "special",
+   "t_sec": 1.45,
+   "sim": 6.099
+  },
+  {
+   "x": -3.878,
+   "y": 16.536,
+   "type": "hawk",
+   "pts": 720,
+   "mult": 3,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 1.483,
+   "sim": 6.132
+  },
+  {
+   "x": -4.445,
+   "y": 13.441,
+   "type": "lappet",
+   "pts": 300,
+   "mult": 3,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 1.5,
+   "sim": 6.149
+  },
+  {
+   "x": -3.796,
+   "y": 13.106,
+   "t": "xstitch",
+   "t_sec": 1.55,
+   "sim": 6.199
+  },
+  {
+   "x": -3.796,
+   "y": 13.106,
+   "type": "nibbler",
+   "pts": 300,
+   "mult": 3,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 1.55,
+   "sim": 6.199
+  },
+  {
+   "x": -4.281,
+   "y": 12.216,
+   "type": "nibbler",
+   "pts": 150,
+   "mult": 3,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 1.7,
+   "sim": 6.349
+  },
+  {
+   "x": -1.563,
+   "y": 2.636,
+   "t": "snip",
+   "t_sec": 1.7,
+   "sim": 6.349
+  },
+  {
+   "x": -5.234,
+   "y": 12.32,
+   "type": "nibbler",
+   "pts": 150,
+   "mult": 3,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 1.733,
+   "sim": 6.382
+  },
+  {
+   "x": -4.632,
+   "y": 4.447,
+   "t": "snip",
+   "t_sec": 1.75,
+   "sim": 6.399
+  },
+  {
+   "x": -5.475,
+   "y": 10.651,
+   "type": "nibbler",
+   "pts": 350,
+   "mult": 3.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 1.917,
+   "sim": 6.565
+  },
+  {
+   "type": "lappet",
+   "t": "dive",
+   "t_sec": 1.967,
+   "sim": 6.615
+  },
+  {
+   "id": "beeswax",
+   "name": "Beeswax",
+   "t": "packet",
+   "t_sec": 2.017,
+   "sim": 6.665
+  },
+  {
+   "x": -5.857,
+   "y": 9.115,
+   "t": "snip",
+   "t_sec": 2.033,
+   "sim": 6.682
+  },
+  {
+   "x": -5.767,
+   "y": 13.424,
+   "type": "lappet",
+   "pts": 700,
+   "mult": 3.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 2.083,
+   "sim": 6.732
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 2.1,
+   "sim": 6.749
+  },
+  {
+   "x": -5.445,
+   "y": 11.971,
+   "type": "wick",
+   "pts": 700,
+   "mult": 3.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 2.167,
+   "sim": 6.815
+  },
+  {
+   "x": -4.946,
+   "y": 12.755,
+   "type": "nibbler",
+   "pts": 350,
+   "mult": 3.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 2.183,
+   "sim": 6.832
+  },
+  {
+   "x": 0.784,
+   "y": 11.12,
+   "type": "wick",
+   "pts": 700,
+   "mult": 3.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 2.183,
+   "sim": 6.832
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 2.183,
+   "sim": 6.832
+  },
+  {
+   "x": 2.303,
+   "y": 10.793,
+   "type": "wick",
+   "pts": 700,
+   "mult": 3.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 2.2,
+   "sim": 6.849
+  },
+  {
+   "x": -6.784,
+   "y": 12.58,
+   "type": "nibbler",
+   "pts": 175,
+   "mult": 3.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 2.217,
+   "sim": 6.865
+  },
+  {
+   "x": -6.511,
+   "y": 12.531,
+   "type": "nibbler",
+   "pts": 350,
+   "mult": 3.5,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 2.217,
+   "sim": 6.865
+  },
+  {
+   "x": -3.878,
+   "y": 12.353,
+   "t": "snip",
+   "t_sec": 2.233,
+   "sim": 6.882
+  },
+  {
+   "x": 3.67,
+   "y": 11.157,
+   "type": "nibbler",
+   "pts": 200,
+   "mult": 4,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 2.267,
+   "sim": 6.915
+  },
+  {
+   "x": 2.908,
+   "y": 11.836,
+   "type": "nibbler",
+   "pts": 200,
+   "mult": 4,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 2.267,
+   "sim": 6.915
+  },
+  {
+   "x": 3.508,
+   "y": 12.369,
+   "type": "wick",
+   "pts": 800,
+   "mult": 4,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 2.317,
+   "sim": 6.965
+  },
+  {
+   "x": 4.725,
+   "y": 11.882,
+   "type": "nibbler",
+   "pts": 200,
+   "mult": 4,
+   "big": 0,
+   "held": false,
+   "t": "kill",
+   "t_sec": 2.333,
+   "sim": 6.982
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.617,
+   "sim": 7.265
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.633,
+   "sim": 7.282
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.667,
+   "sim": 7.315
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.683,
+   "sim": 7.332
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.7,
+   "sim": 7.349
+  },
+  {
+   "id": "button",
+   "name": "Brass Button",
+   "t": "packet",
+   "t_sec": 2.717,
+   "sim": 7.365
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.733,
+   "sim": 7.382
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.733,
+   "sim": 7.382
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.75,
+   "sim": 7.399
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.75,
+   "sim": 7.399
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.8,
+   "sim": 7.449
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.8,
+   "sim": 7.449
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.817,
+   "sim": 7.465
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.817,
+   "sim": 7.465
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.817,
+   "sim": 7.465
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.85,
+   "sim": 7.499
+  },
+  {
+   "id": "button",
+   "name": "Brass Button",
+   "t": "packet",
+   "t_sec": 2.867,
+   "sim": 7.515
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.883,
+   "sim": 7.532
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.883,
+   "sim": 7.532
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.883,
+   "sim": 7.532
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.883,
+   "sim": 7.532
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.883,
+   "sim": 7.532
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.9,
+   "sim": 7.549
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.917,
+   "sim": 7.565
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.917,
+   "sim": 7.565
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.917,
+   "sim": 7.565
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.933,
+   "sim": 7.582
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.933,
+   "sim": 7.582
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.933,
+   "sim": 7.582
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.933,
+   "sim": 7.582
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.95,
+   "sim": 7.599
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.95,
+   "sim": 7.599
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.95,
+   "sim": 7.599
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.967,
+   "sim": 7.615
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.967,
+   "sim": 7.615
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.967,
+   "sim": 7.615
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.983,
+   "sim": 7.632
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.983,
+   "sim": 7.632
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.983,
+   "sim": 7.632
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 2.983,
+   "sim": 7.632
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.017,
+   "sim": 7.665
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.017,
+   "sim": 7.665
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.017,
+   "sim": 7.665
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 3.017,
+   "sim": 7.665
+  },
+  {
+   "v": 1,
+   "t": "silk",
+   "t_sec": 3.017,
+   "sim": 7.665
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.017,
+   "sim": 7.665
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.017,
+   "sim": 7.665
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.017,
+   "sim": 7.665
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.033,
+   "sim": 7.682
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.067,
+   "sim": 7.715
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.067,
+   "sim": 7.715
+  },
+  {
+   "id": "recharge",
+   "name": "Recharge",
+   "desc": "Fills your special.",
+   "up": false,
+   "lv": 0,
+   "t": "charm",
+   "t_sec": 3.067,
+   "sim": 7.715
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.083,
+   "sim": 7.732
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.083,
+   "sim": 7.732
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.083,
+   "sim": 7.732
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.083,
+   "sim": 7.732
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.1,
+   "sim": 7.749
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 3.167,
+   "sim": 7.815
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.167,
+   "sim": 7.815
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.183,
+   "sim": 7.832
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.183,
+   "sim": 7.832
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.183,
+   "sim": 7.832
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.2,
+   "sim": 7.849
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.2,
+   "sim": 7.849
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.2,
+   "sim": 7.849
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 3.2,
+   "sim": 7.849
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.2,
+   "sim": 7.849
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.2,
+   "sim": 7.849
+  },
+  {
+   "id": "gold",
+   "name": "Double Coins",
+   "desc": "Coins are worth double.",
+   "up": false,
+   "lv": 1,
+   "t": "charm",
+   "t_sec": 3.217,
+   "sim": 7.865
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.217,
+   "sim": 7.865
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 3.217,
+   "sim": 7.865
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.217,
+   "sim": 7.865
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 3.217,
+   "sim": 7.865
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.217,
+   "sim": 7.865
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.217,
+   "sim": 7.865
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.233,
+   "sim": 7.882
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.233,
+   "sim": 7.882
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.233,
+   "sim": 7.882
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.233,
+   "sim": 7.882
+  },
+  {
+   "id": "bobbin",
+   "name": "Rapid Fire",
+   "desc": "Fire 60% faster.",
+   "up": false,
+   "lv": 1,
+   "t": "charm",
+   "t_sec": 3.233,
+   "sim": 7.882
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.233,
+   "sim": 7.882
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.233,
+   "sim": 7.882
+  },
+  {
+   "id": "twin",
+   "name": "Twin Ship",
+   "desc": "A second ship flies and fires beside you until it is hit.",
+   "up": false,
+   "lv": 0,
+   "t": "charm",
+   "t_sec": 3.233,
+   "sim": 7.882
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.233,
+   "sim": 7.882
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.25,
+   "sim": 7.899
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.267,
+   "sim": 7.915
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.267,
+   "sim": 7.915
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.267,
+   "sim": 7.915
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.267,
+   "sim": 7.915
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 3.267,
+   "sim": 7.915
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.283,
+   "sim": 7.932
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.283,
+   "sim": 7.932
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.283,
+   "sim": 7.932
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.3,
+   "sim": 7.949
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.3,
+   "sim": 7.949
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.3,
+   "sim": 7.949
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.317,
+   "sim": 7.965
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.317,
+   "sim": 7.965
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.317,
+   "sim": 7.965
+  },
+  {
+   "id": "twin",
+   "name": "Twin Ship",
+   "desc": "A second ship flies and fires beside you until it is hit.",
+   "up": false,
+   "lv": 0,
+   "t": "charm",
+   "t_sec": 3.317,
+   "sim": 7.965
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.317,
+   "sim": 7.965
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.333,
+   "sim": 7.982
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.333,
+   "sim": 7.982
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.333,
+   "sim": 7.982
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.333,
+   "sim": 7.982
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.333,
+   "sim": 7.982
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.333,
+   "sim": 7.982
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 3.35,
+   "sim": 7.999
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.35,
+   "sim": 7.999
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.367,
+   "sim": 8.015
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.367,
+   "sim": 8.015
+  },
+  {
+   "id": "egg",
+   "name": "Shield +1",
+   "desc": "Restores one shield.",
+   "up": false,
+   "lv": 0,
+   "t": "charm",
+   "t_sec": 3.367,
+   "sim": 8.015
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.367,
+   "sim": 8.015
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.367,
+   "sim": 8.015
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.367,
+   "sim": 8.015
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 3.367,
+   "sim": 8.015
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 3.383,
+   "sim": 8.032
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 3.383,
+   "sim": 8.032
+  },
+  {
+   "id": "drone",
+   "name": "Bobbin Drone",
+   "desc": "A drone flies beside you and fires with you.",
+   "up": false,
+   "lv": 1,
+   "t": "charm",
+   "t_sec": 3.4,
+   "sim": 8.049
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.4,
+   "sim": 8.049
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.4,
+   "sim": 8.049
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.4,
+   "sim": 8.049
+  },
+  {
+   "v": 2,
+   "t": "dust",
+   "t_sec": 3.4,
+   "sim": 8.049
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.417,
+   "sim": 8.065
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.417,
+   "sim": 8.065
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.417,
+   "sim": 8.065
+  },
+  {
+   "id": "recharge",
+   "name": "Recharge",
+   "desc": "Fills your special.",
+   "up": false,
+   "lv": 0,
+   "t": "charm",
+   "t_sec": 3.433,
+   "sim": 8.082
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.433,
+   "sim": 8.082
+  },
+  {
+   "id": "tack",
+   "name": "Tack Trap",
+   "desc": "Moths you destroy leave a pin behind that shoots for a few seconds.",
+   "up": false,
+   "lv": 1,
+   "t": "charm",
+   "t_sec": 3.433,
+   "sim": 8.082
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.433,
+   "sim": 8.082
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.433,
+   "sim": 8.082
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.433,
+   "sim": 8.082
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.433,
+   "sim": 8.082
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.45,
+   "sim": 8.099
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.45,
+   "sim": 8.099
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.517,
+   "sim": 8.165
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.533,
+   "sim": 8.182
+  },
+  {
+   "v": 1,
+   "t": "dust",
+   "t_sec": 3.533,
+   "sim": 8.182
+  },
+  {
+   "kind": "clear",
+   "keeper": false,
+   "last": false,
+   "stitches": 13510,
+   "dust": 151,
+   "silk": 1,
+   "dustAll": 238,
+   "silkAll": 1,
+   "nightSilk": 1,
+   "nightDust": 238,
+   "bestCombo": 51,
+   "offer": false,
+   "t": "stageclear",
+   "t_sec": 3.95,
+   "sim": 8.599
+  }
+ ],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 240,
+  "sim_steps": 237,
+  "bad_sim": 0,
+  "film_frames": 0,
+  "film_bad": 0,
+  "film_held": 0,
+  "film_exact": 0,
+  "film_eased": 0,
+  "min_frame_diff": 0.321,
+  "mean_frame_diff": 4.37
+ }
+}
