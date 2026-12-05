@@ -1,0 +1,120 @@
+{
+ "shot": "boss-tinea-entrance",
+ "resolution": "1920x1080",
+ "fps": 60,
+ "frames": 586,
+ "duration_s": 9.7667,
+ "hud": false,
+ "start": "stage",
+ "wall_seconds": 815.7,
+ "setup_seconds": 6.3,
+ "seconds_per_frame": 1.381,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {
+  "stage": {
+   "panel": 1,
+   "row": 4,
+   "boss": "tinea",
+   "film": true
+  }
+ },
+ "films": [
+  {
+   "id": "tinea",
+   "kind": "entrance",
+   "start": 0,
+   "len": 7.6,
+   "end": 8.767
+  }
+ ],
+ "scripted": [],
+ "sounds": [
+  {
+   "t": 0,
+   "name": "tinea_in_sting",
+   "gain": 0.9,
+   "rate": 1
+  },
+  {
+   "t": 0.5,
+   "name": "tinea_weave",
+   "gain": 0.7,
+   "rate": 1
+  },
+  {
+   "t": 1.7,
+   "name": "tinea_breath",
+   "gain": 0.8,
+   "rate": 1
+  },
+  {
+   "t": 2.4,
+   "name": "tinea_breath",
+   "gain": 0.8,
+   "rate": 1
+  },
+  {
+   "t": 2.95,
+   "name": "tinea_feel",
+   "gain": 0.6,
+   "rate": 1
+  },
+  {
+   "t": 3.25,
+   "name": "tinea_snap",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 3.583,
+   "name": "tinea_snap",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 3.967,
+   "name": "tinea_snap",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 4.15,
+   "name": "tinea_snap",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 4.25,
+   "name": "tinea_unzip",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 4.45,
+   "name": "tinea_burst",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 6.217,
+   "name": "tinea_settle",
+   "gain": 0.6,
+   "rate": 1
+  }
+ ],
+ "sim_events": [],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 586,
+  "sim_steps": 59,
+  "bad_sim": 1,
+  "film_frames": 526,
+  "film_bad": 0,
+  "film_held": 0,
+  "film_exact": 417,
+  "film_eased": 108,
+  "min_frame_diff": 0.0,
+  "mean_frame_diff": 2.057
+ }
+}

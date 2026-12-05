@@ -1,0 +1,144 @@
+{
+ "shot": "boss-empress-entrance",
+ "resolution": "1920x1080",
+ "fps": 60,
+ "frames": 589,
+ "duration_s": 9.8167,
+ "hud": false,
+ "start": "stage",
+ "wall_seconds": 535.1,
+ "setup_seconds": 4.2,
+ "seconds_per_frame": 0.901,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {
+  "stage": {
+   "panel": 6,
+   "row": 4,
+   "boss": "empress",
+   "film": true
+  }
+ },
+ "films": [
+  {
+   "id": "empress",
+   "kind": "entrance",
+   "start": 0,
+   "len": 7.9,
+   "end": 8.817
+  }
+ ],
+ "scripted": [],
+ "sounds": [
+  {
+   "t": 0,
+   "name": "empress_in_sting",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 0.15,
+   "name": "empress_moon",
+   "gain": 0.45,
+   "rate": 1
+  },
+  {
+   "t": 0.617,
+   "name": "empress_drop",
+   "gain": 0.6,
+   "rate": 1
+  },
+  {
+   "t": 1.467,
+   "name": "empress_taut",
+   "gain": 0.9,
+   "rate": 1
+  },
+  {
+   "t": 3.283,
+   "name": "empress_pluck",
+   "gain": 0.7,
+   "rate": 1
+  },
+  {
+   "t": 3.65,
+   "name": "empress_pluck",
+   "gain": 0.7,
+   "rate": 1
+  },
+  {
+   "t": 3.667,
+   "name": "empress_catch",
+   "gain": 0.55,
+   "rate": 1
+  },
+  {
+   "t": 3.883,
+   "name": "empress_catch",
+   "gain": 0.55,
+   "rate": 1
+  },
+  {
+   "t": 3.95,
+   "name": "empress_pluck",
+   "gain": 0.7,
+   "rate": 1
+  },
+  {
+   "t": 4.1,
+   "name": "empress_catch",
+   "gain": 0.55,
+   "rate": 1
+  },
+  {
+   "t": 4.767,
+   "name": "empress_catch",
+   "gain": 0.55,
+   "rate": 1
+  },
+  {
+   "t": 4.867,
+   "name": "empress_lay",
+   "gain": 0.55,
+   "rate": 1
+  },
+  {
+   "t": 5.267,
+   "name": "empress_dew",
+   "gain": 0.4,
+   "rate": 1
+  },
+  {
+   "t": 5.617,
+   "name": "empress_descend",
+   "gain": 0.6,
+   "rate": 1
+  },
+  {
+   "t": 7.1,
+   "name": "empress_snap",
+   "gain": 0.9,
+   "rate": 1
+  },
+  {
+   "t": 7.15,
+   "name": "empress_bloom",
+   "gain": 0.8,
+   "rate": 1
+  }
+ ],
+ "sim_events": [],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 589,
+  "sim_steps": 59,
+  "bad_sim": 1,
+  "film_frames": 529,
+  "film_bad": 0,
+  "film_held": 0,
+  "film_exact": 427,
+  "film_eased": 101,
+  "min_frame_diff": 0.0,
+  "mean_frame_diff": 1.873
+ }
+}

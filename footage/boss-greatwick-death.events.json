@@ -1,0 +1,1151 @@
+{
+ "shot": "boss-greatwick-death",
+ "resolution": "1920x1080",
+ "fps": 60,
+ "frames": 640,
+ "duration_s": 10.6667,
+ "hud": false,
+ "start": "stage",
+ "wall_seconds": 800.4,
+ "setup_seconds": 7.9,
+ "seconds_per_frame": 1.238,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {
+  "stage": {
+   "panel": 2,
+   "row": 4,
+   "boss": "greatwick",
+   "film": true
+  },
+  "lead": [
+   {
+    "step": {
+     "until": {
+      "what": "boss-live"
+     },
+     "max": 60,
+     "skipFilm": true
+    },
+    "frames": 109,
+    "wall": 0.2
+   },
+   {
+    "step": {
+     "seconds": 1.5
+    },
+    "frames": 90,
+    "wall": 0.2
+   }
+  ]
+ },
+ "films": [
+  {
+   "id": "greatwick",
+   "kind": "death",
+   "start": 1.2,
+   "len": 6.9,
+   "end": 9.167
+  }
+ ],
+ "scripted": [
+  {
+   "t": 1.2,
+   "action": "finish",
+   "arg": null
+  }
+ ],
+ "sounds": [
+  {
+   "t": 0.033,
+   "name": "xstitch",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.033,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.083,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.133,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.002
+  },
+  {
+   "t": 0.133,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.285
+  },
+  {
+   "t": 0.183,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.233,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.283,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.027
+  },
+  {
+   "t": 0.283,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.328
+  },
+  {
+   "t": 0.333,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.383,
+   "name": "xstitch",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.383,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.433,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.433,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.3
+  },
+  {
+   "t": 0.483,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.533,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.583,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.989
+  },
+  {
+   "t": 0.583,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.263
+  },
+  {
+   "t": 0.633,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.683,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.7,
+   "name": "xstitch",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.717,
+   "name": "sp_ready",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.733,
+   "name": "sp_sharps",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.733,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.981
+  },
+  {
+   "t": 0.733,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.268
+  },
+  {
+   "t": 0.783,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.833,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.883,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.972
+  },
+  {
+   "t": 0.883,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.309
+  },
+  {
+   "t": 0.883,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.933,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.983,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.983,
+   "name": "wick_swell",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.017,
+   "name": "xstitch",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.033,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.033,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.324
+  },
+  {
+   "t": 1.033,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.083,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.083,
+   "name": "loose",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.15,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.183,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.006
+  },
+  {
+   "t": 1.183,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.271
+  },
+  {
+   "t": 1.2,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.2,
+   "name": "out_wick",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.2,
+   "name": "keepsake",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.2,
+   "name": "wick_down_sting",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 1.217,
+   "name": "wick_gasp",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.35,
+   "name": "wick_melt",
+   "gain": 0.7,
+   "rate": 1
+  },
+  {
+   "t": 4.533,
+   "name": "wick_gutter",
+   "gain": 0.8,
+   "rate": 1
+  },
+  {
+   "t": 4.683,
+   "name": "wick_gutter",
+   "gain": 0.8,
+   "rate": 1
+  },
+  {
+   "t": 4.833,
+   "name": "wick_gutter",
+   "gain": 0.8,
+   "rate": 1
+  },
+  {
+   "t": 4.983,
+   "name": "wick_drown",
+   "gain": 0.9,
+   "rate": 1
+  },
+  {
+   "t": 5.117,
+   "name": "wick_smoke",
+   "gain": 0.5,
+   "rate": 1
+  },
+  {
+   "t": 6.317,
+   "name": "wick_choke",
+   "gain": 0.75,
+   "rate": 1
+  },
+  {
+   "t": 6.567,
+   "name": "wick_choke",
+   "gain": 0.75,
+   "rate": 1
+  },
+  {
+   "t": 6.783,
+   "name": "wick_choke",
+   "gain": 0.75,
+   "rate": 1
+  },
+  {
+   "t": 7.517,
+   "name": "wick_breaker",
+   "gain": 0.95,
+   "rate": 1
+  },
+  {
+   "t": 7.817,
+   "name": "wick_breaker",
+   "gain": 0.95,
+   "rate": 1
+  },
+  {
+   "t": 8.117,
+   "name": "wick_breaker",
+   "gain": 0.95,
+   "rate": 1
+  },
+  {
+   "t": 8.467,
+   "name": "wick_breaker",
+   "gain": 0.95,
+   "rate": 1
+  },
+  {
+   "t": 9.183,
+   "name": "fw_ring",
+   "gain": 0.6,
+   "rate": 0.989
+  },
+  {
+   "t": 9.4,
+   "name": "fw_launch",
+   "gain": 0.5,
+   "rate": 1.04
+  },
+  {
+   "t": 9.65,
+   "name": "fw_launch",
+   "gain": 0.5,
+   "rate": 1.1
+  },
+  {
+   "t": 9.933,
+   "name": "fw_pop",
+   "gain": 0.6,
+   "rate": 1.091
+  },
+  {
+   "t": 9.95,
+   "name": "fw_launch",
+   "gain": 0.5,
+   "rate": 0.92
+  },
+  {
+   "t": 10.183,
+   "name": "fw_cross",
+   "gain": 0.6,
+   "rate": 1
+  },
+  {
+   "t": 10.233,
+   "name": "fw_launch",
+   "gain": 0.5,
+   "rate": 0.98
+  },
+  {
+   "t": 10.267,
+   "name": "bomb_get",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 10.317,
+   "name": "silk",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 10.317,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 10.467,
+   "name": "fw_launch",
+   "gain": 0.5,
+   "rate": 1.04
+  },
+  {
+   "t": 10.483,
+   "name": "fw_willow",
+   "gain": 0.6,
+   "rate": 1
+  }
+ ],
+ "sim_events": [
+  {
+   "x": 0.143,
+   "y": 13.148,
+   "t": "xstitch",
+   "t_sec": 0.033,
+   "sim": 3.367
+  },
+  {
+   "x": 0.143,
+   "y": 13.148,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.033,
+   "sim": 3.367
+  },
+  {
+   "x": 0.338,
+   "y": 13.145,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.083,
+   "sim": 3.417
+  },
+  {
+   "x": -0.182,
+   "y": 13.145,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.083,
+   "sim": 3.417
+  },
+  {
+   "x": 2.036,
+   "y": 13.145,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.1,
+   "sim": 3.433
+  },
+  {
+   "x": -1.88,
+   "y": 13.145,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.1,
+   "sim": 3.433
+  },
+  {
+   "x": 0.338,
+   "y": 13.144,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.117,
+   "sim": 3.45
+  },
+  {
+   "x": -0.182,
+   "y": 13.144,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.117,
+   "sim": 3.45
+  },
+  {
+   "x": -1.902,
+   "y": 13.144,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.117,
+   "sim": 3.45
+  },
+  {
+   "x": 0.15,
+   "y": 13.142,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.183,
+   "sim": 3.517
+  },
+  {
+   "x": 0.58,
+   "y": 13.141,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.233,
+   "sim": 3.567
+  },
+  {
+   "x": 0.06,
+   "y": 13.141,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.233,
+   "sim": 3.567
+  },
+  {
+   "x": -1.638,
+   "y": 13.141,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.25,
+   "sim": 3.583
+  },
+  {
+   "x": 0.58,
+   "y": 13.14,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.267,
+   "sim": 3.6
+  },
+  {
+   "x": 0.06,
+   "y": 13.14,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.267,
+   "sim": 3.6
+  },
+  {
+   "x": -1.661,
+   "y": 13.14,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.267,
+   "sim": 3.6
+  },
+  {
+   "x": 0.147,
+   "y": 13.14,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.333,
+   "sim": 3.667
+  },
+  {
+   "x": 0.307,
+   "y": 13.14,
+   "t": "xstitch",
+   "t_sec": 0.383,
+   "sim": 3.717
+  },
+  {
+   "x": 0.307,
+   "y": 13.14,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.383,
+   "sim": 3.717
+  },
+  {
+   "x": -0.213,
+   "y": 13.14,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.383,
+   "sim": 3.717
+  },
+  {
+   "x": -1.911,
+   "y": 13.14,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.4,
+   "sim": 3.733
+  },
+  {
+   "x": 0.307,
+   "y": 13.141,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.417,
+   "sim": 3.75
+  },
+  {
+   "x": -0.213,
+   "y": 13.141,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.417,
+   "sim": 3.75
+  },
+  {
+   "x": -1.933,
+   "y": 13.141,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.417,
+   "sim": 3.75
+  },
+  {
+   "x": 0.134,
+   "y": 13.142,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.483,
+   "sim": 3.817
+  },
+  {
+   "x": 0.556,
+   "y": 13.144,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.533,
+   "sim": 3.867
+  },
+  {
+   "x": 0.036,
+   "y": 13.144,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.533,
+   "sim": 3.867
+  },
+  {
+   "x": -1.662,
+   "y": 13.144,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.55,
+   "sim": 3.883
+  },
+  {
+   "x": 0.556,
+   "y": 13.145,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.567,
+   "sim": 3.9
+  },
+  {
+   "x": 0.036,
+   "y": 13.145,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.567,
+   "sim": 3.9
+  },
+  {
+   "x": -1.684,
+   "y": 13.145,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.567,
+   "sim": 3.9
+  },
+  {
+   "x": 0.112,
+   "y": 13.148,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.633,
+   "sim": 3.967
+  },
+  {
+   "x": 0.283,
+   "y": 13.15,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.683,
+   "sim": 4.017
+  },
+  {
+   "x": -0.237,
+   "y": 13.15,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.683,
+   "sim": 4.017
+  },
+  {
+   "x": -1.935,
+   "y": 13.151,
+   "t": "xstitch",
+   "t_sec": 0.7,
+   "sim": 4.033
+  },
+  {
+   "x": -1.935,
+   "y": 13.151,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.7,
+   "sim": 4.033
+  },
+  {
+   "x": 0.283,
+   "y": 13.152,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.717,
+   "sim": 4.05
+  },
+  {
+   "x": -0.237,
+   "y": 13.152,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.717,
+   "sim": 4.05
+  },
+  {
+   "x": -1.958,
+   "y": 13.152,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.717,
+   "sim": 4.05
+  },
+  {
+   "id": "sharps",
+   "name": "Tie Off",
+   "x": -0.095,
+   "y": -1.9,
+   "boss": true,
+   "t": "special",
+   "t_sec": 0.733,
+   "sim": 4.067
+  },
+  {
+   "x": 0.084,
+   "y": 13.157,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.783,
+   "sim": 4.117
+  },
+  {
+   "x": 0.526,
+   "y": 13.161,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.833,
+   "sim": 4.167
+  },
+  {
+   "x": 0.006,
+   "y": 13.161,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.833,
+   "sim": 4.167
+  },
+  {
+   "x": -1.693,
+   "y": 13.162,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.85,
+   "sim": 4.183
+  },
+  {
+   "x": 0.526,
+   "y": 13.163,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.867,
+   "sim": 4.2
+  },
+  {
+   "x": 0.006,
+   "y": 13.163,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.867,
+   "sim": 4.2
+  },
+  {
+   "x": -1.737,
+   "y": 13.165,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.883,
+   "sim": 4.217
+  },
+  {
+   "x": 0.05,
+   "y": 13.169,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.933,
+   "sim": 4.267
+  },
+  {
+   "x": 0.244,
+   "y": 13.173,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.983,
+   "sim": 4.317
+  },
+  {
+   "x": -0.276,
+   "y": 13.173,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.983,
+   "sim": 4.317
+  },
+  {
+   "id": 157,
+   "kind": "ball",
+   "x": 1.364,
+   "y": 12.975,
+   "t": "prop",
+   "t_sec": 0.983,
+   "sim": 4.317
+  },
+  {
+   "boss": "greatwick",
+   "cue": "swell",
+   "x": 1.364,
+   "y": 12.975,
+   "t": "cue",
+   "t_sec": 0.983,
+   "sim": 4.317
+  },
+  {
+   "x": -1.974,
+   "y": 13.175,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 1,
+   "sim": 4.333
+  },
+  {
+   "x": 0.244,
+   "y": 13.176,
+   "t": "xstitch",
+   "t_sec": 1.017,
+   "sim": 4.35
+  },
+  {
+   "x": 0.244,
+   "y": 13.176,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 1.017,
+   "sim": 4.35
+  },
+  {
+   "x": -0.276,
+   "y": 13.176,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 1.017,
+   "sim": 4.35
+  },
+  {
+   "x": -2.019,
+   "y": 13.178,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 1.033,
+   "sim": 4.367
+  },
+  {
+   "x": 0.012,
+   "y": 13.183,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 1.083,
+   "sim": 4.417
+  },
+  {
+   "x": -0.144,
+   "y": 14.283,
+   "t": "loose",
+   "t_sec": 1.083,
+   "sim": 4.417
+  },
+  {
+   "x": 0.478,
+   "y": 13.189,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 1.15,
+   "sim": 4.483
+  },
+  {
+   "x": -0.042,
+   "y": 13.189,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 1.15,
+   "sim": 4.483
+  },
+  {
+   "x": -1.74,
+   "y": 13.189,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 1.15,
+   "sim": 4.483
+  },
+  {
+   "x": 0.478,
+   "y": 13.191,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 1.167,
+   "sim": 4.5
+  },
+  {
+   "x": -0.042,
+   "y": 13.191,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 1.167,
+   "sim": 4.5
+  },
+  {
+   "x": -1.785,
+   "y": 13.193,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 1.183,
+   "sim": 4.517
+  },
+  {
+   "x": -0.15,
+   "y": 13.196,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 1.2,
+   "sim": 4.533
+  },
+  {
+   "id": "greatwick",
+   "name": "The Great Wick",
+   "sprite": "wick",
+   "x": -0.15,
+   "y": 14.296,
+   "t": "keeperdown",
+   "t_sec": 1.2,
+   "sim": 4.533
+  },
+  {
+   "id": "k_wick",
+   "name": "Wick Stub",
+   "desc": "Bombs hit 50% harder.",
+   "t": "keepsake",
+   "t_sec": 1.2,
+   "sim": 4.533
+  },
+  {
+   "kind": "boss",
+   "secs": 2.8,
+   "last": false,
+   "x": -0.15,
+   "y": 14.296,
+   "sprite": "wick",
+   "t": "celebrate",
+   "t_sec": 9.183,
+   "sim": 4.55
+  },
+  {
+   "id": "bomb",
+   "name": "Bomb",
+   "desc": "Adds one bomb to your stock.",
+   "up": false,
+   "lv": 0,
+   "t": "charm",
+   "t_sec": 10.267,
+   "sim": 5.633
+  },
+  {
+   "v": 7,
+   "t": "silk",
+   "t_sec": 10.317,
+   "sim": 5.683
+  },
+  {
+   "v": 7,
+   "t": "dust",
+   "t_sec": 10.317,
+   "sim": 5.683
+  },
+  {
+   "v": 7,
+   "t": "dust",
+   "t_sec": 10.317,
+   "sim": 5.683
+  },
+  {
+   "v": 7,
+   "t": "dust",
+   "t_sec": 10.317,
+   "sim": 5.683
+  },
+  {
+   "v": 7,
+   "t": "dust",
+   "t_sec": 10.317,
+   "sim": 5.683
+  },
+  {
+   "v": 7,
+   "t": "dust",
+   "t_sec": 10.317,
+   "sim": 5.683
+  },
+  {
+   "v": 7,
+   "t": "dust",
+   "t_sec": 10.333,
+   "sim": 5.7
+  },
+  {
+   "v": 7,
+   "t": "dust",
+   "t_sec": 10.333,
+   "sim": 5.7
+  },
+  {
+   "v": 7,
+   "t": "dust",
+   "t_sec": 10.333,
+   "sim": 5.7
+  },
+  {
+   "v": 7,
+   "t": "dust",
+   "t_sec": 10.333,
+   "sim": 5.7
+  },
+  {
+   "v": 7,
+   "t": "dust",
+   "t_sec": 10.333,
+   "sim": 5.7
+  },
+  {
+   "v": 7,
+   "t": "dust",
+   "t_sec": 10.333,
+   "sim": 5.7
+  },
+  {
+   "v": 7,
+   "t": "dust",
+   "t_sec": 10.333,
+   "sim": 5.7
+  }
+ ],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 640,
+  "sim_steps": 161,
+  "bad_sim": 1,
+  "film_frames": 478,
+  "film_bad": 0,
+  "film_held": 0,
+  "film_exact": 375,
+  "film_eased": 102,
+  "min_frame_diff": 0.011,
+  "mean_frame_diff": 2.573
+ }
+}

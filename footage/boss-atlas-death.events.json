@@ -1,0 +1,1138 @@
+{
+ "shot": "boss-atlas-death",
+ "resolution": "1920x1080",
+ "fps": 60,
+ "frames": 600,
+ "duration_s": 10.0,
+ "hud": false,
+ "start": "stage",
+ "wall_seconds": 705.8,
+ "setup_seconds": 7.4,
+ "seconds_per_frame": 1.164,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {
+  "stage": {
+   "panel": 3,
+   "row": 4,
+   "boss": "atlas",
+   "film": true
+  },
+  "lead": [
+   {
+    "step": {
+     "until": {
+      "what": "boss-live"
+     },
+     "max": 60,
+     "skipFilm": true
+    },
+    "frames": 109,
+    "wall": 0.1
+   },
+   {
+    "step": {
+     "seconds": 1.5
+    },
+    "frames": 90,
+    "wall": 0.1
+   }
+  ]
+ },
+ "films": [
+  {
+   "id": "atlas",
+   "kind": "death",
+   "start": 1.2,
+   "len": 6.6,
+   "end": 8.5
+  }
+ ],
+ "scripted": [
+  {
+   "t": 1.2,
+   "action": "finish",
+   "arg": null
+  }
+ ],
+ "sounds": [
+  {
+   "t": 0,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.067,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.083,
+   "name": "atl_open",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.117,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.133,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.999
+  },
+  {
+   "t": 0.133,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.283
+  },
+  {
+   "t": 0.217,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.267,
+   "name": "xstitch",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.267,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.283,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.018
+  },
+  {
+   "t": 0.283,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.293
+  },
+  {
+   "t": 0.317,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.367,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.433,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.997
+  },
+  {
+   "t": 0.433,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.327
+  },
+  {
+   "t": 0.433,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.533,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.583,
+   "name": "sp_ready",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.583,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.992
+  },
+  {
+   "t": 0.583,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.271
+  },
+  {
+   "t": 0.583,
+   "name": "xstitch",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.583,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.6,
+   "name": "sp_sharps",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.683,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.733,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.007
+  },
+  {
+   "t": 0.733,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.302
+  },
+  {
+   "t": 0.733,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.833,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.883,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.883,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.321
+  },
+  {
+   "t": 0.883,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.9,
+   "name": "xstitch",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.933,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.983,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 0.983,
+   "name": "loose",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.033,
+   "name": "fire",
+   "gain": 1,
+   "rate": 1.01
+  },
+  {
+   "t": 1.033,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.296
+  },
+  {
+   "t": 1.05,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.05,
+   "name": "loose",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.15,
+   "name": "boss_stun",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.15,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.183,
+   "name": "fire",
+   "gain": 1,
+   "rate": 0.982
+  },
+  {
+   "t": 1.183,
+   "name": "fire_backstitch",
+   "gain": 0.6,
+   "rate": 1.288
+  },
+  {
+   "t": 1.2,
+   "name": "hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.2,
+   "name": "out_atlas",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.2,
+   "name": "keepsake",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.2,
+   "name": "atlas_down_sting",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 1.217,
+   "name": "atlas_hit",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.35,
+   "name": "atlas_search",
+   "gain": 0.7,
+   "rate": 1
+  },
+  {
+   "t": 3.533,
+   "name": "atlas_lock",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 4.35,
+   "name": "atlas_shut",
+   "gain": 0.8,
+   "rate": 1
+  },
+  {
+   "t": 4.85,
+   "name": "atlas_shut",
+   "gain": 0.8,
+   "rate": 1
+  },
+  {
+   "t": 5.25,
+   "name": "atlas_dust",
+   "gain": 0.8,
+   "rate": 1
+  },
+  {
+   "t": 6.9,
+   "name": "atlas_settle",
+   "gain": 0.5,
+   "rate": 1
+  },
+  {
+   "t": 8.517,
+   "name": "fw_ring",
+   "gain": 0.6,
+   "rate": 1.052
+  },
+  {
+   "t": 8.733,
+   "name": "fw_launch",
+   "gain": 0.5,
+   "rate": 1.04
+  },
+  {
+   "t": 8.983,
+   "name": "fw_launch",
+   "gain": 0.5,
+   "rate": 1.1
+  },
+  {
+   "t": 9.267,
+   "name": "fw_pop",
+   "gain": 0.6,
+   "rate": 1.093
+  },
+  {
+   "t": 9.283,
+   "name": "fw_launch",
+   "gain": 0.5,
+   "rate": 0.92
+  },
+  {
+   "t": 9.3,
+   "name": "charm",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 9.317,
+   "name": "bomb_get",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 9.35,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 9.367,
+   "name": "silk",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 9.4,
+   "name": "dust",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 9.517,
+   "name": "fw_cross",
+   "gain": 0.6,
+   "rate": 1
+  },
+  {
+   "t": 9.567,
+   "name": "fw_launch",
+   "gain": 0.5,
+   "rate": 0.98
+  },
+  {
+   "t": 9.8,
+   "name": "fw_launch",
+   "gain": 0.5,
+   "rate": 1.04
+  },
+  {
+   "t": 9.817,
+   "name": "fw_willow",
+   "gain": 0.6,
+   "rate": 1
+  }
+ ],
+ "sim_events": [
+  {
+   "x": 0.685,
+   "y": 8.359,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0,
+   "sim": 3.333
+  },
+  {
+   "x": -0.68,
+   "y": 8.359,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0,
+   "sim": 3.333
+  },
+  {
+   "x": -1.2,
+   "y": 8.359,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0,
+   "sim": 3.333
+  },
+  {
+   "x": -0.699,
+   "y": 8.455,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.067,
+   "sim": 3.4
+  },
+  {
+   "id": 100,
+   "kind": "cone",
+   "x": -0.042,
+   "y": 9.904,
+   "t": "prop",
+   "t_sec": 0.083,
+   "sim": 3.417
+  },
+  {
+   "boss": "atlas",
+   "cue": "open",
+   "x": 1.958,
+   "y": 9.504,
+   "eye": 0,
+   "t": "cue",
+   "t_sec": 0.083,
+   "sim": 3.417
+  },
+  {
+   "x": 0.47,
+   "y": 8.512,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.117,
+   "sim": 3.45
+  },
+  {
+   "x": -0.85,
+   "y": 8.512,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.117,
+   "sim": 3.45
+  },
+  {
+   "x": 0.514,
+   "y": 8.526,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.15,
+   "sim": 3.483
+  },
+  {
+   "x": -0.85,
+   "y": 8.526,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.15,
+   "sim": 3.483
+  },
+  {
+   "x": -0.52,
+   "y": 8.556,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.217,
+   "sim": 3.55
+  },
+  {
+   "x": -0.474,
+   "y": 8.579,
+   "t": "xstitch",
+   "t_sec": 0.267,
+   "sim": 3.6
+  },
+  {
+   "x": -0.474,
+   "y": 8.579,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.267,
+   "sim": 3.6
+  },
+  {
+   "x": -0.994,
+   "y": 8.579,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.267,
+   "sim": 3.6
+  },
+  {
+   "x": 0.869,
+   "y": 8.587,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.283,
+   "sim": 3.617
+  },
+  {
+   "x": -0.474,
+   "y": 8.594,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.3,
+   "sim": 3.633
+  },
+  {
+   "x": -0.994,
+   "y": 8.594,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.3,
+   "sim": 3.633
+  },
+  {
+   "x": 0.913,
+   "y": 8.602,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.317,
+   "sim": 3.65
+  },
+  {
+   "x": -0.345,
+   "y": 8.625,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.367,
+   "sim": 3.7
+  },
+  {
+   "x": 0.744,
+   "y": 8.656,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.433,
+   "sim": 3.767
+  },
+  {
+   "x": -0.599,
+   "y": 8.656,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.433,
+   "sim": 3.767
+  },
+  {
+   "x": -1.119,
+   "y": 8.656,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.433,
+   "sim": 3.767
+  },
+  {
+   "x": 0.788,
+   "y": 8.671,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.467,
+   "sim": 3.8
+  },
+  {
+   "x": -0.599,
+   "y": 8.671,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.467,
+   "sim": 3.8
+  },
+  {
+   "x": -1.119,
+   "y": 8.671,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.467,
+   "sim": 3.8
+  },
+  {
+   "x": -0.173,
+   "y": 8.702,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.533,
+   "sim": 3.867
+  },
+  {
+   "x": 1.15,
+   "y": 8.726,
+   "t": "xstitch",
+   "t_sec": 0.583,
+   "sim": 3.917
+  },
+  {
+   "x": 1.15,
+   "y": 8.726,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.583,
+   "sim": 3.917
+  },
+  {
+   "x": -0.192,
+   "y": 8.726,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.583,
+   "sim": 3.917
+  },
+  {
+   "x": -0.712,
+   "y": 8.726,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.583,
+   "sim": 3.917
+  },
+  {
+   "id": "sharps",
+   "name": "Tie Off",
+   "x": 0.123,
+   "y": -1.9,
+   "boss": true,
+   "t": "special",
+   "t_sec": 0.6,
+   "sim": 3.933
+  },
+  {
+   "x": 1.195,
+   "y": 8.741,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.617,
+   "sim": 3.95
+  },
+  {
+   "x": -0.192,
+   "y": 8.741,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.617,
+   "sim": 3.95
+  },
+  {
+   "x": -0.712,
+   "y": 8.741,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.617,
+   "sim": 3.95
+  },
+  {
+   "x": -0.031,
+   "y": 8.773,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.683,
+   "sim": 4.017
+  },
+  {
+   "x": 1.042,
+   "y": 8.797,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.733,
+   "sim": 4.067
+  },
+  {
+   "x": -0.3,
+   "y": 8.797,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.733,
+   "sim": 4.067
+  },
+  {
+   "x": -0.82,
+   "y": 8.797,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.733,
+   "sim": 4.067
+  },
+  {
+   "x": 1.087,
+   "y": 8.813,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.767,
+   "sim": 4.1
+  },
+  {
+   "x": -0.3,
+   "y": 8.813,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.767,
+   "sim": 4.1
+  },
+  {
+   "x": -0.82,
+   "y": 8.813,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.767,
+   "sim": 4.1
+  },
+  {
+   "x": 0.019,
+   "y": 8.845,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.833,
+   "sim": 4.167
+  },
+  {
+   "x": 0.089,
+   "y": 8.869,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.883,
+   "sim": 4.217
+  },
+  {
+   "x": -0.431,
+   "y": 8.869,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.883,
+   "sim": 4.217
+  },
+  {
+   "x": 1.454,
+   "y": 8.877,
+   "t": "xstitch",
+   "t_sec": 0.9,
+   "sim": 4.233
+  },
+  {
+   "x": 1.454,
+   "y": 8.877,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.9,
+   "sim": 4.233
+  },
+  {
+   "x": 0.089,
+   "y": 8.885,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 0.917,
+   "sim": 4.25
+  },
+  {
+   "x": -0.431,
+   "y": 8.885,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.917,
+   "sim": 4.25
+  },
+  {
+   "x": 1.499,
+   "y": 8.893,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 0.933,
+   "sim": 4.267
+  },
+  {
+   "x": 0.069,
+   "y": 8.917,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 0.983,
+   "sim": 4.317
+  },
+  {
+   "x": 2.247,
+   "y": 9.917,
+   "t": "loose",
+   "t_sec": 0.983,
+   "sim": 4.317
+  },
+  {
+   "x": 1.3,
+   "y": 8.95,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 1.05,
+   "sim": 4.383
+  },
+  {
+   "x": -0.065,
+   "y": 8.95,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 1.05,
+   "sim": 4.383
+  },
+  {
+   "x": -0.585,
+   "y": 8.95,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 1.05,
+   "sim": 4.383
+  },
+  {
+   "x": 2.268,
+   "y": 8.95,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 1.05,
+   "sim": 4.383
+  },
+  {
+   "x": 2.268,
+   "y": 9.95,
+   "t": "loose",
+   "t_sec": 1.05,
+   "sim": 4.383
+  },
+  {
+   "x": 1.344,
+   "y": 8.966,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 1.083,
+   "sim": 4.417
+  },
+  {
+   "x": -0.065,
+   "y": 8.966,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 1.083,
+   "sim": 4.417
+  },
+  {
+   "x": -0.585,
+   "y": 8.966,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 1.083,
+   "sim": 4.417
+  },
+  {
+   "boss": "atlas",
+   "cue": "stun",
+   "x": 2.3,
+   "y": 9.999,
+   "t": "cue",
+   "t_sec": 1.15,
+   "sim": 4.483
+  },
+  {
+   "boss": "atlas",
+   "sec": 5.625,
+   "t": "frayed",
+   "t_sec": 1.15,
+   "sim": 4.483
+  },
+  {
+   "x": 0.118,
+   "y": 8.999,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 1.15,
+   "sim": 4.483
+  },
+  {
+   "x": 1.648,
+   "y": 8.999,
+   "soft": false,
+   "t": "bosshit",
+   "t_sec": 1.2,
+   "sim": 4.533
+  },
+  {
+   "x": 0.283,
+   "y": 8.999,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 1.2,
+   "sim": 4.533
+  },
+  {
+   "x": -0.237,
+   "y": 8.999,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 1.2,
+   "sim": 4.533
+  },
+  {
+   "x": 2.3,
+   "y": 8.999,
+   "soft": true,
+   "t": "bosshit",
+   "t_sec": 1.2,
+   "sim": 4.533
+  },
+  {
+   "id": "atlas",
+   "name": "The Atlas",
+   "sprite": "atlas",
+   "x": 2.3,
+   "y": 9.999,
+   "t": "keeperdown",
+   "t_sec": 1.2,
+   "sim": 4.533
+  },
+  {
+   "id": "k_atlas",
+   "name": "Atlas's Map Pin",
+   "desc": "Your special fills 25% faster.",
+   "t": "keepsake",
+   "t_sec": 1.2,
+   "sim": 4.533
+  },
+  {
+   "kind": "boss",
+   "secs": 2.8,
+   "last": false,
+   "x": 2.3,
+   "y": 9.999,
+   "sprite": "atlas",
+   "t": "celebrate",
+   "t_sec": 8.517,
+   "sim": 4.55
+  },
+  {
+   "id": "staple",
+   "name": "Piercing Shots",
+   "desc": "Shots pass through every enemy.",
+   "up": false,
+   "lv": 1,
+   "t": "charm",
+   "t_sec": 9.3,
+   "sim": 5.333
+  },
+  {
+   "id": "bomb",
+   "name": "Bomb",
+   "desc": "Adds one bomb to your stock.",
+   "up": false,
+   "lv": 0,
+   "t": "charm",
+   "t_sec": 9.317,
+   "sim": 5.35
+  },
+  {
+   "v": 8,
+   "t": "dust",
+   "t_sec": 9.35,
+   "sim": 5.383
+  },
+  {
+   "v": 9,
+   "t": "dust",
+   "t_sec": 9.35,
+   "sim": 5.383
+  },
+  {
+   "v": 8,
+   "t": "dust",
+   "t_sec": 9.35,
+   "sim": 5.383
+  },
+  {
+   "v": 8,
+   "t": "dust",
+   "t_sec": 9.35,
+   "sim": 5.383
+  },
+  {
+   "v": 8,
+   "t": "dust",
+   "t_sec": 9.35,
+   "sim": 5.383
+  },
+  {
+   "v": 9,
+   "t": "dust",
+   "t_sec": 9.35,
+   "sim": 5.383
+  },
+  {
+   "v": 14,
+   "t": "silk",
+   "t_sec": 9.367,
+   "sim": 5.4
+  },
+  {
+   "v": 8,
+   "t": "dust",
+   "t_sec": 9.367,
+   "sim": 5.4
+  },
+  {
+   "v": 8,
+   "t": "dust",
+   "t_sec": 9.383,
+   "sim": 5.417
+  },
+  {
+   "v": 8,
+   "t": "dust",
+   "t_sec": 9.383,
+   "sim": 5.417
+  },
+  {
+   "v": 8,
+   "t": "dust",
+   "t_sec": 9.4,
+   "sim": 5.433
+  },
+  {
+   "v": 8,
+   "t": "dust",
+   "t_sec": 9.4,
+   "sim": 5.433
+  },
+  {
+   "v": 9,
+   "t": "dust",
+   "t_sec": 9.4,
+   "sim": 5.433
+  }
+ ],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 600,
+  "sim_steps": 161,
+  "bad_sim": 1,
+  "film_frames": 438,
+  "film_bad": 0,
+  "film_held": 0,
+  "film_exact": 370,
+  "film_eased": 67,
+  "min_frame_diff": 0.196,
+  "mean_frame_diff": 3.667
+ }
+}

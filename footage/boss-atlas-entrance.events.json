@@ -1,0 +1,96 @@
+{
+ "shot": "boss-atlas-entrance",
+ "resolution": "1920x1080",
+ "fps": 60,
+ "frames": 552,
+ "duration_s": 9.2,
+ "hud": false,
+ "start": "stage",
+ "wall_seconds": 541.3,
+ "setup_seconds": 4.9,
+ "seconds_per_frame": 0.972,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {
+  "stage": {
+   "panel": 3,
+   "row": 4,
+   "boss": "atlas",
+   "film": true
+  }
+ },
+ "films": [
+  {
+   "id": "atlas",
+   "kind": "entrance",
+   "start": 0,
+   "len": 7.6,
+   "end": 8.2
+  }
+ ],
+ "scripted": [],
+ "sounds": [
+  {
+   "t": 0,
+   "name": "atlas_hush",
+   "gain": 0.5,
+   "rate": 1
+  },
+  {
+   "t": 0,
+   "name": "atlas_in_sting",
+   "gain": 0.9,
+   "rate": 1
+  },
+  {
+   "t": 0.5,
+   "name": "atlas_scales",
+   "gain": 0.7,
+   "rate": 1
+  },
+  {
+   "t": 3.283,
+   "name": "atlas_span",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 4.15,
+   "name": "atlas_open",
+   "gain": 0.9,
+   "rate": 1
+  },
+  {
+   "t": 4.5,
+   "name": "atlas_sweep",
+   "gain": 0.8,
+   "rate": 1
+  },
+  {
+   "t": 5.167,
+   "name": "atlas_flare",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 6.75,
+   "name": "atlas_blink",
+   "gain": 0.7,
+   "rate": 1
+  }
+ ],
+ "sim_events": [],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 552,
+  "sim_steps": 59,
+  "bad_sim": 1,
+  "film_frames": 492,
+  "film_bad": 0,
+  "film_held": 0,
+  "film_exact": 431,
+  "film_eased": 60,
+  "min_frame_diff": 0.0,
+  "mean_frame_diff": 2.862
+ }
+}

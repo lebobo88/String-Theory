@@ -1,0 +1,108 @@
+{
+ "shot": "boss-greatlappet-entrance",
+ "resolution": "1920x1080",
+ "fps": 60,
+ "frames": 585,
+ "duration_s": 9.75,
+ "hud": false,
+ "start": "stage",
+ "wall_seconds": 795.3,
+ "setup_seconds": 7.1,
+ "seconds_per_frame": 1.347,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {
+  "stage": {
+   "panel": 0,
+   "row": 4,
+   "boss": "greatlappet",
+   "film": true
+  }
+ },
+ "films": [
+  {
+   "id": "greatlappet",
+   "kind": "entrance",
+   "start": 0,
+   "len": 7.6,
+   "end": 8.75
+  }
+ ],
+ "scripted": [],
+ "sounds": [
+  {
+   "t": 0,
+   "name": "lappet_in_sting",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 0.15,
+   "name": "lappet_draught",
+   "gain": 0.55,
+   "rate": 1
+  },
+  {
+   "t": 0.5,
+   "name": "lappet_shaft",
+   "gain": 0.45,
+   "rate": 1
+  },
+  {
+   "t": 1.233,
+   "name": "lappet_flutter",
+   "gain": 0.5,
+   "rate": 1
+  },
+  {
+   "t": 1.783,
+   "name": "lappet_pass",
+   "gain": 0.9,
+   "rate": 1
+  },
+  {
+   "t": 3.85,
+   "name": "lappet_flutter",
+   "gain": 0.5,
+   "rate": 1
+  },
+  {
+   "t": 4.7,
+   "name": "lappet_land",
+   "gain": 0.6,
+   "rate": 1
+  },
+  {
+   "t": 5.15,
+   "name": "lappet_stir",
+   "gain": 0.45,
+   "rate": 1
+  },
+  {
+   "t": 5.45,
+   "name": "lappet_crack",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 5.9,
+   "name": "lappet_wings",
+   "gain": 0.85,
+   "rate": 1
+  }
+ ],
+ "sim_events": [],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 585,
+  "sim_steps": 59,
+  "bad_sim": 1,
+  "film_frames": 525,
+  "film_bad": 0,
+  "film_held": 7,
+  "film_exact": 407,
+  "film_eased": 110,
+  "min_frame_diff": 0.004,
+  "mean_frame_diff": 1.491
+ }
+}

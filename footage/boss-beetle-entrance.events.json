@@ -1,0 +1,102 @@
+{
+ "shot": "boss-beetle-entrance",
+ "resolution": "1920x1080",
+ "fps": 60,
+ "frames": 571,
+ "duration_s": 9.5167,
+ "hud": false,
+ "start": "stage",
+ "wall_seconds": 510.3,
+ "setup_seconds": 4.2,
+ "seconds_per_frame": 0.886,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {
+  "stage": {
+   "panel": 5,
+   "row": 4,
+   "boss": "beetle",
+   "film": true
+  }
+ },
+ "films": [
+  {
+   "id": "beetle",
+   "kind": "entrance",
+   "start": 0,
+   "len": 6.9,
+   "end": 8.517
+  }
+ ],
+ "scripted": [],
+ "sounds": [
+  {
+   "t": 0,
+   "name": "beetle_in_sting",
+   "gain": 0.95,
+   "rate": 1
+  },
+  {
+   "t": 0.05,
+   "name": "beetle_rumble",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 1.15,
+   "name": "beetle_pass",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.7,
+   "name": "beetle_rail",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 2.567,
+   "name": "beetle_rail",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 3.883,
+   "name": "beetle_rail_big",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 4.55,
+   "name": "beetle_skid",
+   "gain": 0.7,
+   "rate": 1
+  },
+  {
+   "t": 6.067,
+   "name": "beetle_slam",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 6.117,
+   "name": "beetle_stamp",
+   "gain": 0.7,
+   "rate": 1
+  }
+ ],
+ "sim_events": [],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 571,
+  "sim_steps": 59,
+  "bad_sim": 1,
+  "film_frames": 511,
+  "film_bad": 0,
+  "film_held": 64,
+  "film_exact": 388,
+  "film_eased": 58,
+  "min_frame_diff": 0.0,
+  "mean_frame_diff": 2.862
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "shot": "boss-unraveller-entrance",
+ "resolution": "1920x1080",
+ "fps": 60,
+ "frames": 566,
+ "duration_s": 9.4333,
+ "hud": false,
+ "start": "stage",
+ "wall_seconds": 691.8,
+ "setup_seconds": 4.0,
+ "seconds_per_frame": 1.215,
+ "time_unit": "seconds from the first captured frame",
+ "start_notes": {
+  "stage": {
+   "panel": 4,
+   "row": 4,
+   "boss": "unraveller",
+   "film": true
+  }
+ },
+ "films": [
+  {
+   "id": "unraveller",
+   "kind": "entrance",
+   "start": 0,
+   "len": 7.6,
+   "end": 8.433
+  }
+ ],
+ "scripted": [],
+ "sounds": [
+  {
+   "t": 0,
+   "name": "unraveller_in_sting",
+   "gain": 0.9,
+   "rate": 1
+  },
+  {
+   "t": 0.8,
+   "name": "unraveller_tug",
+   "gain": 0.7,
+   "rate": 1
+  },
+  {
+   "t": 1.2,
+   "name": "unraveller_tug",
+   "gain": 0.7,
+   "rate": 1
+  },
+  {
+   "t": 1.533,
+   "name": "unraveller_rip",
+   "gain": 1,
+   "rate": 1
+  },
+  {
+   "t": 1.6,
+   "name": "unraveller_run",
+   "gain": 0.8,
+   "rate": 1
+  },
+  {
+   "t": 2.8,
+   "name": "unraveller_knot",
+   "gain": 0.9,
+   "rate": 1
+  },
+  {
+   "t": 4.733,
+   "name": "unraveller_whip",
+   "gain": 0.7,
+   "rate": 1
+  },
+  {
+   "t": 5.233,
+   "name": "unraveller_jaws",
+   "gain": 0.85,
+   "rate": 1
+  },
+  {
+   "t": 5.833,
+   "name": "unraveller_gulp",
+   "gain": 0.9,
+   "rate": 1
+  },
+  {
+   "t": 6.183,
+   "name": "unraveller_snap",
+   "gain": 1,
+   "rate": 1
+  }
+ ],
+ "sim_events": [],
+ "page_errors": [],
+ "pacing": {
+  "dup": 0,
+  "frames": 566,
+  "sim_steps": 59,
+  "bad_sim": 1,
+  "film_frames": 506,
+  "film_bad": 0,
+  "film_held": 0,
+  "film_exact": 433,
+  "film_eased": 72,
+  "min_frame_diff": 0.0,
+  "mean_frame_diff": 5.46
+ }
+}
